@@ -99,14 +99,51 @@ def api(method, files=None, **params):
         return json.loads(r.read().decode())
 
 def download(file_id, dest):
-    info = api("getFile", file_id=file_id)["result"]
-    with urllib.request.urlopen(f"{FILE_API}/{info['file_path']}", timeout=180) as r, open(dest, "wb") as f:
-        while True:
-            chunk = r.read(1 << 20)
-            if not chunk:
-                break
-            f.write(chunk)
-    return dest
+    """Pull a file from Telegram, retrying a few times.
+
+    Free hosting gets a connection reset now and then, especially right after
+    the instance wakes up; a single reset used to kill the whole job.
+    """
+    last = None
+    for attempt in range(4):
+        try:
+            info = api("getFile", file_id=file_id)["result"]
+            with urllib.request.urlopen(f"{FILE_API}/{info['file_path']}", timeout=300) as r, open(dest, "wb") as f:
+                while True:
+                    chunk = r.read(1 << 20)
+                    if not chunk:
+                        break
+                    f.write(chunk)
+            size = os.path.getsize(dest)
+            if size > 0:
+                print(f"[dl] got {size} bytes on attempt {attempt + 1}", flush=True)
+                return dest
+            raise IOError("empty file")
+        except Exception as e:
+            last = e
+            print(f"[dl] attempt {attempt + 1} failed: {e}", flush=True)
+            try:
+                os.remove(dest)
+            except OSError:
+                pass
+            if attempt < 3:
+                time.sleep(2 * (attempt + 1))
+    raise last
+
+def send_video(chat_id, dst, attempts=3):
+    """Upload the finished clip, retrying a reset instead of losing the render."""
+    data = open(dst, "rb").read()
+    last = None
+    for i in range(attempts):
+        try:
+            api("sendVideo", files={"video": ("edit.mp4", data)}, chat_id=chat_id, caption="جاهز ✅")
+            return
+        except Exception as e:
+            last = e
+            print(f"[out] send attempt {i + 1} failed: {e}", flush=True)
+            if i < attempts - 1:
+                time.sleep(3 * (i + 1))
+    raise last
 
 def say(chat_id, text, keyboard=None, reply_to=None):
     extra = {}
@@ -278,8 +315,7 @@ def worker():
                         vertical=True, tmpdir=work)
             if os.path.getsize(dst) > 49 * 1024 * 1024:
                 raise RuntimeError("output over Telegram's 50 MB send limit")
-            api("sendVideo", files={"video": ("edit.mp4", open(dst, "rb").read())},
-                chat_id=chat_id, caption="جاهز ✅")
+            send_video(chat_id, dst)
             print(f"[out] sent video chat={chat_id} bytes={os.path.getsize(dst)}", flush=True)
         except fetch_link.LinkError as e:
             print(f"[link] error {e.code} {e.detail} chat={chat_id}", flush=True)
