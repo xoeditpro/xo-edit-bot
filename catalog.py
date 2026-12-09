@@ -60,7 +60,7 @@ async def _summaries(chat_id, hits):
     if i18n.lang(chat_id) != "ar":
         return [""] * len(hits)
     try:
-        return await translate.many([(h.get("description") or "") for h in hits])
+        return await translate.many([(h.get("project_id"), h.get("description") or "") for h in hits])
     except Exception:
         return [""] * len(hits)
 
@@ -142,7 +142,7 @@ async def open_item(cq: CallbackQuery):
     ar_desc = ""
     if i18n.lang(chat_id) == "ar":
         try:
-            ar_desc = await translate.to_arabic(raw_desc)
+            ar_desc = await translate.to_arabic(raw_desc, proj.get("id"))
         except Exception:
             ar_desc = ""
     lines = [f"<b>{html.escape((proj.get('title') or '').strip())}</b>",
