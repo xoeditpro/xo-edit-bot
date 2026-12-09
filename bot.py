@@ -131,12 +131,20 @@ def say(chat_id, text, keyboard=None):
     return api("sendMessage", chat_id=chat_id, text=text, disable_web_page_preview=True, **extra)
 
 
-def edit(chat_id, message_id, text):
-    try:
-        api("editMessageText", chat_id=chat_id, message_id=message_id, text=text,
-            disable_web_page_preview=True)
-    except Exception as e:
-        log(f"[edit] {e}", flush=True)
+def edit(chat_id, message_id, text, attempts=3):
+    last = None
+    for i in range(attempts):
+        try:
+            api("editMessageText", chat_id=chat_id, message_id=message_id, text=text,
+                disable_web_page_preview=True)
+            return True
+        except Exception as e:
+            last = e
+            log(f"[edit] attempt {i + 1}: {e}", flush=True)
+            if i < attempts - 1:
+                time.sleep(2 * (i + 1))
+    log(f"[edit] gave up: {last}", flush=True)
+    return False
 
 
 def send_jar(chat_id, path, caption, attempts=3):
