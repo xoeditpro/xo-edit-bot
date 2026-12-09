@@ -1,8 +1,10 @@
 FROM python:3.11-slim
 
 WORKDIR /app
-COPY bot.py mcpack.py ./
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+COPY *.py ./
 
 ENV PORT=10000 DATA_DIR=/tmp/craftmods
 EXPOSE 10000
-CMD ["python3", "bot.py"]
+CMD ["python3", "main.py"]
