@@ -68,12 +68,14 @@ async def versions(project_id, limit=6):
     return await _get(f"{API}/project/{project_id}/version", {"limit": limit}) or []
 
 
-def item_line(hit, i):
-    """One numbered line for a list page. Everything from Modrinth is escaped:
-    with HTML parse mode on, a stray < or & in a description would make
-    Telegram reject the whole message."""
+def item_line(hit, i, ar=""):
+    """One numbered line for a list page. The name stays in English because it is
+    the proper name people search for; the summary is the Arabic one when we
+    have it. Everything is escaped: with HTML parse mode on, a stray < or &
+    in a description would make Telegram reject the whole message."""
     title = html.escape((hit.get("title") or "").strip())
-    desc = html.escape((hit.get("description") or "").strip()[:110])
+    text = (ar or hit.get("description") or "").strip()
+    desc = html.escape(text[:160])
     return f"{i}. <b>{title}</b>\n   <i>{desc}</i>"
 
 
