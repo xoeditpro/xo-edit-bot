@@ -4,7 +4,9 @@ import logging
 import sys
 
 from aiogram import Bot, Dispatcher
+from aiogram.client.default import DefaultBotProperties
 from aiogram.client.session.aiohttp import AiohttpSession
+from aiogram.enums import ParseMode
 from aiogram.client.telegram import TelegramAPIServer
 from aiogram.types import Update
 from aiohttp import web
@@ -22,7 +24,8 @@ def make_bot():
     session = AiohttpSession()
     if config.API_BASE != "https://api.telegram.org":
         session = AiohttpSession(api=TelegramAPIServer.from_base(config.API_BASE))
-    return Bot(token=config.BOT_TOKEN, session=session)
+    return Bot(token=config.BOT_TOKEN, session=session,
+               default=DefaultBotProperties(parse_mode=ParseMode.HTML))
 
 
 async def main():
