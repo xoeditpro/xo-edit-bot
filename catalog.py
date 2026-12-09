@@ -5,6 +5,7 @@ import shutil
 import uuid
 
 from aiogram import F, Router
+from aiogram.exceptions import TelegramBadRequest
 from aiogram.filters import Command, CommandStart
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
@@ -28,6 +29,30 @@ def _pages(total, per):
     return max(1, math.ceil(total / per))
 
 
+async def _show(cq, text, kb, preview=False):
+    """Put a page on the message the button belongs to.
+
+    Item pages with an icon are photos, and Telegram refuses to edit a photo
+    into text ("there is no text in the message to edit"). That exception used
+    to kill the handler before the spinner was even cleared, so رجوع looked
+    dead. Here we delete the photo and send a fresh text page instead.
+    """
+    msg = cq.message
+    if not (msg.photo or msg.document or msg.video or msg.animation or msg.audio):
+        try:
+            await msg.edit_text(text, reply_markup=kb, disable_web_page_preview=preview)
+            return
+        except TelegramBadRequest as e:
+            if "message is not modified" in str(e):
+                return
+    try:
+        await msg.delete()
+    except Exception:
+        pass
+    await cq.bot.send_message(msg.chat.id, text, reply_markup=kb,
+                              disable_web_page_preview=preview)
+
+
 @router.message(CommandStart())
 async def start(message: Message):
     await message.answer(i18n.t(message.chat.id, "welcome"))
@@ -41,17 +66,17 @@ async def help_cmd(message: Message):
 
 @router.callback_query(F.data == "menu")
 async def back_to_menu(cq: CallbackQuery):
-    await cq.message.edit_text(i18n.t(cq.message.chat.id, "menu"),
-                               reply_markup=keyboards.main_menu(cq.message.chat.id))
     await cq.answer()
+    chat_id = cq.message.chat.id
+    await _show(cq, i18n.t(chat_id, "menu"), keyboards.main_menu(chat_id))
 
 
 @router.callback_query(F.data == "lang:toggle")
 async def toggle_lang(cq: CallbackQuery):
     chat_id = cq.message.chat.id
     i18n.USER_LANG[chat_id] = "en" if i18n.lang(chat_id) == "ar" else "ar"
-    await cq.message.edit_text(i18n.t(chat_id, "menu"), reply_markup=keyboards.main_menu(chat_id))
     await cq.answer(i18n.t(chat_id, "lang_switched"))
+    await _show(cq, i18n.t(chat_id, "menu"), keyboards.main_menu(chat_id))
 
 
 @router.callback_query(F.data.startswith("sec:"))
@@ -60,16 +85,16 @@ async def open_section(cq: CallbackQuery):
     page = int(page)
     chat_id = cq.message.chat.id
     if section in EMPTY:
-        await cq.message.edit_text(i18n.t(chat_id, EMPTY[section]),
-                                   reply_markup=keyboards.list_page(chat_id, section, 0, 1))
         await cq.answer()
+        await _show(cq, i18n.t(chat_id, EMPTY[section]),
+                    keyboards.list_page(chat_id, section, 0, 1))
         return
     project_type = modrinth.SECTIONS[section]
     await cq.answer(i18n.t(chat_id, "building"))
     hits, total = await modrinth.search(project_type, offset=page * 6, limit=6)
     if not hits:
-        await cq.message.edit_text(i18n.t(chat_id, "no_results"),
-                                   reply_markup=keyboards.list_page(chat_id, section, 0, 1))
+        await _show(cq, i18n.t(chat_id, "no_results"),
+                    keyboards.list_page(chat_id, section, 0, 1))
         return
     pages = _pages(total, 6)
     lines = [f"<b>{i18n.t(chat_id, f'sec_{section}')}</b>\n"]
@@ -79,7 +104,7 @@ async def open_section(cq: CallbackQuery):
     rows = keyboards.items(chat_id, hits, section, page)
     kb = keyboards.list_page(chat_id, section, page, pages)
     kb.inline_keyboard = rows + kb.inline_keyboard
-    await cq.message.edit_text("\n".join(lines), reply_markup=kb, disable_web_page_preview=True)
+    await _show(cq, "\n".join(lines), kb, preview=True)
 
 
 @router.callback_query(F.data.startswith("item:"))
@@ -117,23 +142,27 @@ async def open_item(cq: CallbackQuery):
     kb = keyboards.InlineKeyboardMarkup(inline_keyboard=rows)
     text = "\n".join(lines)
     icon = proj.get("icon_url")
+    await cq.answer()
     if icon:
         try:
             await cq.message.answer_photo(icon, caption=text[:1000], reply_markup=kb)
-            await cq.message.delete()
+            try:
+                await cq.message.delete()
+            except Exception:
+                pass
+            return
         except Exception:
-            await cq.message.edit_text(text, reply_markup=kb, disable_web_page_preview=True)
-    else:
-        await cq.message.edit_text(text, reply_markup=kb, disable_web_page_preview=True)
-    await cq.answer()
+            pass
+    await _show(cq, text, kb, preview=True)
 
 
 @router.callback_query(F.data == "search:menu")
 async def ask_search(cq: CallbackQuery, state: FSMContext):
     await state.set_state(Search.query)
-    await cq.message.edit_text(i18n.t(cq.message.chat.id, "ask_search"),
-                               reply_markup=keyboards.list_page(cq.message.chat.id, "mods", 0, 1))
+    chat_id = cq.message.chat.id
     await cq.answer()
+    await _show(cq, i18n.t(chat_id, "ask_search"),
+                keyboards.list_page(chat_id, "mods", 0, 1))
 
 
 @router.message(Command("search"))
