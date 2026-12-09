@@ -1,4 +1,5 @@
 """Thin async client for the public Modrinth API (https://docs.modrinth.com/api)."""
+import html
 import json
 import urllib.parse
 
@@ -68,7 +69,12 @@ async def versions(project_id, limit=6):
 
 
 def item_line(hit, i):
-    return f"{i}. <b>{hit.get('title', '')}</b>\n   <i>{(hit.get('description') or '')[:110]}</i>"
+    """One numbered line for a list page. Everything from Modrinth is escaped:
+    with HTML parse mode on, a stray < or & in a description would make
+    Telegram reject the whole message."""
+    title = html.escape((hit.get("title") or "").strip())
+    desc = html.escape((hit.get("description") or "").strip()[:110])
+    return f"{i}. <b>{title}</b>\n   <i>{desc}</i>"
 
 
 async def download_file(url, dest):
