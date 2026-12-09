@@ -153,7 +153,10 @@ async def server_back(cq: CallbackQuery):
 
 @router.callback_query(F.data.startswith("buy:"))
 async def buy(cq: CallbackQuery):
-    if not config.SALES_ENABLED or config.SERVER_PRICE_STARS <= 0:
+    # Sales stay off for everyone except the owner, who is the one testing the
+    # real Stars payment end to end. Flip SALES_ENABLED to open it for all.
+    if config.SERVER_PRICE_STARS <= 0 or not (
+            config.SALES_ENABLED or cq.message.chat.id == config.ADMIN_ID):
         await cq.answer("البيع هيفتح خلال دقايق 🙏", show_alert=True)
         return
     _, version, loader, style = cq.data.split(":")
@@ -175,7 +178,7 @@ async def buy(cq: CallbackQuery):
 @router.pre_checkout_query()
 async def pre_checkout(pq: PreCheckoutQuery):
     """Telegram gives us 10 seconds. Answer at once; build nothing here."""
-    if not config.SALES_ENABLED:
+    if not (config.SALES_ENABLED or pq.from_user.id == config.ADMIN_ID):
         await pq.answer(ok=False, error_message="البيع لسه مقفول")
         return
     if not (pq.invoice_payload or "").startswith(PAYLOAD_PREFIX + ":"):
