@@ -266,6 +266,7 @@ def handle_update(update):
         return
     chat_id = message["chat"]["id"]
     text = (message.get("text") or "").strip()
+    log(f"[in] text chat={chat_id} {text[:60]!r}", flush=True)
 
     if text.startswith("/start") or text.startswith("/pack"):
         STATE[chat_id] = {"step": "platform"}
@@ -294,6 +295,7 @@ def handle_callback(cq):
     chat_id = cq["message"]["chat"]["id"]
     message_id = cq["message"]["message_id"]
     data = cq.get("data", "")
+    log(f"[in] tap chat={chat_id} {data}", flush=True)
     try:
         api("answerCallbackQuery", callback_query_id=cq["id"])
     except Exception:
