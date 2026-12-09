@@ -15,6 +15,8 @@ import config
 import modrinth
 import catalog
 import pack
+import shop
+import translate
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("craftmods")
@@ -34,6 +36,7 @@ async def main():
     bot = make_bot()
     dp = Dispatcher()
     dp.include_router(pack.router)
+    dp.include_router(shop.router)
     dp.include_router(catalog.router)
     log.info("routers: pack_cb=%d catalog_cb=%d catalog_msg=%d",
              len(pack.router.callback_query.handlers),
@@ -45,6 +48,9 @@ async def main():
     # One line that proves what every send uses: with no parse_mode Telegram
     # shows <b> tags as literal text in the chat.
     log.info("default parse_mode: %s", bot.default.parse_mode)
+    log.info("shop: price=%s stars, sales_enabled=%s, affiliate=%s",
+             config.SERVER_PRICE_STARS, config.SALES_ENABLED,
+             "set" if config.AFFILIATE_URL else "empty")
     try:
         await bot.set_my_commands([
             {"command": "start", "description": "القائمة الرئيسية / Main menu"},
