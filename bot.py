@@ -35,8 +35,12 @@ STYLE_EMOJI = {"tech": "🏭", "building": "🏗", "horror": "👻", "cars": "�
                "magic": "🔮", "adventure": "🧭", "optimization": "⚡"}
 
 HELLO = ("أهلاً بيك في CraftMods 🧱\n\n"
-         "اختار نوع الباك ونسخة ماينكرافت، وأنا أجهزلك المودات وأبعتهالك ملفات .jar جاهزة "
-         "تحطها في فولدر mods.")
+         "اختار نسخة اللعبة، وبعدين نوع الباك ونسخة ماينكرافت، وأنا أجهزلك المودات "
+         "وأبعتهالك ملفات .jar جاهزة تحطها في فولدر mods.")
+ASK_PLATFORM = "نسخة اللعبة إيه؟"
+BEDROCK_SOON = ("البيدروك مش متاح في البوت لسه 🙏\n"
+                "دلوقتي بجهز مودات نسخة Java بس (ملفات .jar).\n"
+                "لو بتلعب Java اضغط تحت وأنا أبدأ.")
 ASK_VERSION = "اختار نسخة ماينكرافت:"
 ASK_LOADER = "تمام، ماينكرافت {v}.\nاختار اللودر اللي بتستخدمه:"
 ASK_STYLE = "آخر خطوة: نوع الباك؟"
@@ -154,6 +158,11 @@ def send_jar(chat_id, path, caption, attempts=3):
 
 
 # ---------- keyboards ----------
+def kb_platform():
+    return [[{"text": "☕ Java Edition", "callback_data": "p:java"}],
+            [{"text": "📱 Bedrock", "callback_data": "p:bedrock"}]]
+
+
 def kb_versions():
     rows, row = [], []
     for v in VERSIONS:
@@ -259,9 +268,9 @@ def handle_update(update):
     text = (message.get("text") or "").strip()
 
     if text.startswith("/start") or text.startswith("/pack"):
-        STATE[chat_id] = {"step": "version"}
+        STATE[chat_id] = {"step": "platform"}
         say(chat_id, HELLO)
-        say(chat_id, ASK_VERSION, keyboard=kb_versions())
+        say(chat_id, ASK_PLATFORM, keyboard=kb_platform())
         return
     if text.startswith("/help"):
         say(chat_id, HELP)
@@ -277,8 +286,8 @@ def handle_update(update):
         say(chat_id, ASK_LOADER.format(v=version), keyboard=kb_loaders(version))
         return
 
-    STATE[chat_id] = {"step": "version"}
-    say(chat_id, ASK_VERSION, keyboard=kb_versions())
+    STATE[chat_id] = {"step": "platform"}
+    say(chat_id, ASK_PLATFORM, keyboard=kb_platform())
 
 
 def handle_callback(cq):
@@ -290,6 +299,18 @@ def handle_callback(cq):
     except Exception:
         pass
     state = STATE.setdefault(chat_id, {})
+
+    if data == "p:bedrock":
+        STATE.pop(chat_id, None)
+        edit(chat_id, message_id, "Bedrock")
+        say(chat_id, BEDROCK_SOON, keyboard=[[{"text": "☕ Java Edition", "callback_data": "p:java"}]])
+        return
+
+    if data == "p:java":
+        STATE[chat_id] = {"step": "version"}
+        edit(chat_id, message_id, "Java Edition")
+        say(chat_id, ASK_VERSION, keyboard=kb_versions())
+        return
 
     if data.startswith("v:"):
         value = data[2:]
