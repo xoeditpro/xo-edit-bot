@@ -1,0 +1,80 @@
+"""CraftMods: aiogram 3 app served as a webhook on Render's free instance."""
+import asyncio
+import logging
+import sys
+
+from aiogram import Bot, Dispatcher
+from aiogram.client.session.aiohttp import AiohttpSession
+from aiogram.client.telegram import TelegramAPIServer
+from aiogram.types import Update
+from aiohttp import web
+
+import config
+import modrinth
+import catalog
+import pack
+
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+log = logging.getLogger("craftmods")
+
+
+def make_bot():
+    session = AiohttpSession()
+    if config.API_BASE != "https://api.telegram.org":
+        session = AiohttpSession(api=TelegramAPIServer.from_base(config.API_BASE))
+    return Bot(token=config.BOT_TOKEN, session=session)
+
+
+async def main():
+    if not config.BOT_TOKEN:
+        sys.exit("BOT_TOKEN missing")
+    bot = make_bot()
+    dp = Dispatcher()
+    dp.include_router(pack.router)
+    dp.include_router(catalog.router)
+
+    me = await bot.get_me()
+    log.info("me: %s", me.username)
+    try:
+        await bot.set_my_commands([
+            {"command": "start", "description": "القائمة الرئيسية / Main menu"},
+            {"command": "search", "description": "بحث / Search"},
+            {"command": "help", "description": "مساعدة / Help"},
+        ])
+    except Exception as e:
+        log.warning("set_my_commands: %s", e)
+
+    if config.WEBHOOK_URL:
+        hook = f"{config.WEBHOOK_URL}/{config.WEBHOOK_SECRET}"
+        await bot.set_webhook(hook, allowed_updates=["message", "callback_query"])
+        log.info("webhook %s", hook)
+
+    async def health(request):
+        return web.Response(text="CraftMods alive")
+
+    async def telegram(request):
+        try:
+            update = Update.model_validate(await request.json(), context={"bot": bot})
+            await dp.feed_update(bot, update)
+        except Exception:
+            log.exception("update failed")
+        return web.Response(text="ok")
+
+    app = web.Application()
+    app.router.add_get("/", health)
+    app.router.add_post(f"/{config.WEBHOOK_SECRET}", telegram)
+
+    runner = web.AppRunner(app)
+    await runner.setup()
+    site = web.TCPSite(runner, "0.0.0.0", config.PORT)
+    await site.start()
+    log.info("webhook server on %s", config.PORT)
+    while True:
+        await asyncio.sleep(3600)
+
+
+if __name__ == "__main__":
+    try:
+        asyncio.run(main())
+    finally:
+        asyncio.run(modrinth.close())
