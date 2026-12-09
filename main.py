@@ -32,6 +32,10 @@ async def main():
     dp = Dispatcher()
     dp.include_router(pack.router)
     dp.include_router(catalog.router)
+    log.info("routers: pack_cb=%d catalog_cb=%d catalog_msg=%d",
+             len(pack.router.callback_query.handlers),
+             len(catalog.router.callback_query.handlers),
+             len(catalog.router.message.handlers))
 
     me = await bot.get_me()
     log.info("me: %s", me.username)
