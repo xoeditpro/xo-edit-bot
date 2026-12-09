@@ -7,7 +7,9 @@ and hand back an empty string when anything goes wrong. The caller then shows
 the original English, which is always better than an error or a blank line.
 """
 import asyncio
+import json
 import logging
+import os
 import time
 import urllib.parse
 
@@ -28,7 +30,33 @@ BAD_MARKERS = ("MYMEMORY WARNING", "QUERY LENGTH LIMIT", "INVALID LANGUAGE PAIR"
 
 log = logging.getLogger("craftmods.tr")
 
+# The file is the point: arabic_map.json ships in the repo with the Arabic
+# summary of every project we could pre-translate offline, so a list page costs
+# zero network calls. Anything missing falls back to the live path below, then
+# to English.
+MAP_DIR = os.path.dirname(os.path.abspath(__file__))
+_map = None
+
+
+def preloaded():
+    """project id -> Arabic summary, loaded once."""
+    global _map
+    if _map is None:
+        _map = {}
+        files = sorted(f for f in os.listdir(MAP_DIR)
+                       if f.startswith("arabic_map") and f.endswith(".json"))
+        for name in files:
+            try:
+                with open(os.path.join(MAP_DIR, name), encoding="utf-8") as f:
+                    _map.update(json.load(f))
+            except Exception as e:
+                log.info("[tr] could not read %s (%s)", name, type(e).__name__)
+        log.info("[tr] arabic map: %d projects from %d files", len(_map), len(files))
+    return _map
+
 _cache = {}              # english -> arabic, only successes
+_strikes = 0             # consecutive live failures
+_down_until = 0.0        # when the live path is skipped after repeated failures
 _failed = {}             # english -> when we last gave up on it
 _session = None
 _lock = asyncio.Lock()
@@ -64,9 +92,14 @@ async def _google(text):
     return "".join(parts).strip()
 
 
-async def to_arabic(text):
+async def to_arabic(text, project_id=None):
     """Arabic version of one English line, or "" when we cannot get one."""
+    global _strikes, _down_until
     text = (text or "").strip()
+    if project_id:
+        ar = preloaded().get(str(project_id))
+        if ar:
+            return ar
     if not text:
         return ""
     if text in _cache:
@@ -74,6 +107,8 @@ async def to_arabic(text):
     seen = _failed.get(text)
     if seen and time.time() - seen < RETRY_AFTER:
         return ""
+    if time.time() < _down_until:
+        return ""            # the free services are refusing us; do not wait on them
     params = {"q": _clip(text), "langpair": "en|ar"}
     url = f"{API}?{urllib.parse.urlencode(params)}"
     try:
@@ -88,7 +123,12 @@ async def to_arabic(text):
             out = await _google(text)
             if not out:
                 _failed[text] = time.time()
+                _strikes += 1
+                if _strikes >= 3:
+                    _down_until = time.time() + 600
+                    log.info("[tr] live translation paused for 10 minutes after %d failures", _strikes)
                 return ""
+        _strikes = 0
         _cache[text] = out
         return out
     except Exception as e:
@@ -98,21 +138,28 @@ async def to_arabic(text):
         except Exception:
             out = ""
         if out:
+            _strikes = 0
             _cache[text] = out
             return out
         _failed[text] = time.time()
+        _strikes += 1
+        if _strikes >= 3:
+            _down_until = time.time() + 600
+            log.info("[tr] live translation paused for 10 minutes after %d failures", _strikes)
         return ""
 
 
-async def many(texts):
-    """Translate a page of summaries, politely: at most two requests at a time."""
+async def many(items):
+    """items: (project_id, english text) pairs. Returns Arabic or "" per item."""
     sem = asyncio.Semaphore(2)
+    items = list(items)
 
-    async def one(t):
+    async def one(pid, text):
         async with sem:
-            return await to_arabic(t)
+            return await to_arabic(text, pid)
 
-    results = await asyncio.gather(*(one(t) for t in texts))
+    results = await asyncio.gather(*(one(pid, t) for pid, t in items))
     ok = sum(1 for r in results if r)
-    log.info("[tr] page: %d/%d translated, %d cached", ok, len(texts), len(_cache))
+    log.info("[tr] page: %d/%d translated (%d from map, %d cached)",
+             ok, len(items), len(preloaded()), len(_cache))
     return results
