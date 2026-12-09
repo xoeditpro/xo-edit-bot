@@ -1,3 +1,6 @@
+# The running service (xo-edit-bot, srv-dcckpd40916s7383p490) was created by hand
+# in the Render dashboard from this public repo, so this file documents it rather
+# than driving a Blueprint. Keep the env var names in sync with the dashboard.
 services:
   - type: web
     name: xo-edit-bot
@@ -8,11 +11,5 @@ services:
     envVars:
       - key: BOT_TOKEN
         sync: false
-      - key: WEBHOOK_URL
-        sync: false
       - key: WEBHOOK_SECRET
-        generateValue: true
-      - key: OUT_H
-        value: "1280"
-      - key: MAX_IN_MB
-        value: "19"
+        sync: false
