@@ -7,17 +7,29 @@ Only the standard library is needed. Token comes from the environment.
 import json, os, queue, re, threading, time, urllib.parse, urllib.request, traceback, sys
 
 import edit
+import fetch_link
 
 TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 API = f"https://api.telegram.org/bot{TOKEN}"
 FILE_API = f"https://api.telegram.org/file/bot{TOKEN}"
 ADMIN_ID = os.environ.get("ADMIN_ID", "").strip()
 MAX_IN_MB = float(os.environ.get("MAX_IN_MB", "19"))
+MAX_LINK_MB = float(os.environ.get("MAX_LINK_MB", "80"))
+MAX_SECONDS = float(os.environ.get("MAX_SECONDS", "90"))
 DATA = os.environ.get("DATA_DIR", "/tmp/xobot-data")
 PORT = int(os.environ.get("PORT", "8080"))
 WEBHOOK_URL = (os.environ.get("WEBHOOK_URL") or os.environ.get("RENDER_EXTERNAL_URL") or "").strip()
 WEBHOOK_SECRET = os.environ.get("WEBHOOK_SECRET", "xo-hook").strip()
 LOOK_LABELS = {"clean": "نضيف", "punch": "حاد", "cinema": "سينمائي", "warm": "دافي"}
+TOO_LONG = ("الفيديو أطول من المسموح 🙏\n"
+            f"أقصى طول {int(MAX_SECONDS)} ثانية. قصّه من الموبايل وابعت اللينك تاني.")
+LINK_ERRORS = {
+    "private": "مش قادر أفتح اللينك 🙈\nتأكد إن المشاركة (Anyone with the link) مفعّلة، وبعدين ابعت اللينك تاني.",
+    "notvideo": "اللينك ده مش فيديو. ابعت لينك فيديو من درايف أو دروبوكس.",
+    "toolarge": f"حجم الفيديو أكبر من {MAX_LINK_MB:.0f} ميجا. قلل الجودة أو ابعت كليب أقصر.",
+    "badlink": "اللينك مش شغال. افتح الفيديو في درايف، اضغط Share، وابعتلي اللينك.",
+    "failed": "حصلت مشكلة وأنا بجيب الفيديو من اللينك. جرّب تاني بعد شوية.",
+}
 
 os.makedirs(DATA, exist_ok=True)
 STATE = {}          # chat_id -> dict
@@ -122,13 +134,13 @@ FAQ = [
     ("howlong", ("كام وقت", "بتاخد وقت", "بتاخد قد ايه", "هيخلص امتي", "امتي هيخلص", "كام دقيقه", "how long", "delivery"),
      "الفيديو القصير غالباً بياخد من دقيقة لدقيقتين بعد ما يوصلني."),
     ("howto", ("ازاي ابعت", "ابعت ازاي", "طريقه الابع", "طريقة الابع", "how to send", "ازاي ارفع"),
-     "ابعت الفيديو نفسه من علامة 📎 واختار (فيديو)، مش لينك.\n"
-     "الحد 19 ميجا، ولو الفيديو أكبر قلل جودة التصدير من الموبايل."),
+     "ابعت الفيديو نفسه من علامة 📎 واختار (فيديو)، الحد 19 ميجا.\n"
+     "ولو أكبر من كده ابعته لينك درايف أو دروبوكس (مشاركة Anyone with the link)."),
     ("price", ("بكام", "السعر", "سعر", "كام", "تكلفه", "التكلفه", "فلوس", "price", "cost", "how much"),
      "السعر بيتحدد حسب طول الفيديو والشكل اللي تختاره.\n"
      "ابعت الفيديو وهنقولك السعر قبل ما نبدأ، ومفيش دفع من غير موافقتك."),
     ("size", ("ميجا", "حجم", "كبير", "mb", "size"),
-     "الحد 19 ميجا للفيديو. لو أكبر من كده قلل جودة التصدير أو ابعت لينك درايف أو دروبوكس مباشر."),
+     f"الحد 19 ميجا لو بعت الفيديو نفسه، أو لينك درايف/دروبوكس لحد {MAX_LINK_MB:.0f} ميجا وأقصى طول {int(MAX_SECONDS)} ثانية."),
     ("thanks", ("شكرا", "تسلم", "متشكر", "thanks", "thank you", "thx"),
      "تسلم 🙏 مستني الفيديو بتاعك."),
 ]
@@ -158,7 +170,8 @@ WELCOME = ("أهلاً بيك في Edit Pro 🎬\n"
            "1. ابعت الفيديو نفسه هنا (تحت 19 ميجا)\n"
            "2. اختار الشكل اللي يعجبك\n"
            "3. ابعتلي الكابشننز نص\n\n"
-           "أو ابعت الفيديو والكابشننز في رسالة واحدة وأنا أظبطه على طول.")
+           "أو ابعت الفيديو والكابشننز في رسالة واحدة وأنا أظبطه على طول.\n\n"
+           "فيديو أكبر من 19 ميجا؟ ابعته لينك درايف أو دروبوكس (مشاركة Anyone with the link).")
 
 def on_video(chat_id, msg):
     vid = msg.get("video") or msg.get("document") or {}
@@ -214,9 +227,10 @@ def on_text(chat_id, msg):
         say(chat_id, WELCOME); return
     if text == "/cancel":
         STATE.pop(chat_id, None); say(chat_id, "اتلغى."); return
-    if re.search(r"https?://", text):   # not-yet-supported link reply
-        say(chat_id, "اللينكات لسه مش مدعومة في النسخة دي.\n"
-                     "ابعت الفيديو نفسه كملف (تحت 19 ميجا)، أو لينك درايف/دروبوكس مباشر.")
+    url = re.search(r"https?://\S+", text)
+    if url:                              # big files come in as a share link
+        say(chat_id, "بجيب الفيديو من اللينك، استنى شوية… ⏳")
+        enqueue({"chat_id": chat_id, "url": url.group(0), "msg_id": msg["message_id"]})
         return
     if not st:
         if not answer(chat_id, text):
@@ -241,8 +255,24 @@ def worker():
         os.makedirs(work, exist_ok=True)
         src = job.get("path") or os.path.join(work, "in.mp4")
         dst = os.path.join(work, "out.mp4")
+        keep = False
         try:
-            if not os.path.exists(src):
+            if job.get("url"):
+                src = os.path.join(work, "link.mp4")
+                provider, nbytes = fetch_link.download(job["url"], src, int(MAX_LINK_MB * 1024 * 1024))
+                print(f"[link] {provider} {nbytes} bytes chat={chat_id}", flush=True)
+                if edit.probe(src)["dur"] > MAX_SECONDS:
+                    say(chat_id, TOO_LONG)
+                    continue
+                if not job.get("captions"):
+                    STATE[chat_id] = {"stage": "look", "path": src, "msg_id": job.get("msg_id")}
+                    save_state()
+                    kb = [[{"text": label, "callback_data": f"look:{key}"} for key, label in LOOK_LABELS.items()]]
+                    kb.append([{"text": "زي ما هو (بدون لوك)", "callback_data": "look:none"}])
+                    say(chat_id, "وصل الفيديو من اللينك ✅ تحب الشكل يكون إيه؟", keyboard=kb)
+                    keep = True
+                    continue
+            elif not os.path.exists(src):
                 download(job["file_id"], src)
             edit.render(src, dst, look=job.get("look", "clean"), caption=job.get("captions", ""),
                         vertical=True, tmpdir=work)
@@ -251,6 +281,9 @@ def worker():
             api("sendVideo", files={"video": ("edit.mp4", open(dst, "rb").read())},
                 chat_id=chat_id, caption="جاهز ✅")
             print(f"[out] sent video chat={chat_id} bytes={os.path.getsize(dst)}", flush=True)
+        except fetch_link.LinkError as e:
+            print(f"[link] error {e.code} {e.detail} chat={chat_id}", flush=True)
+            say(chat_id, LINK_ERRORS.get(e.code, LINK_ERRORS["failed"]))
         except Exception as e:
             traceback.print_exc()
             say(chat_id, "حصلت مشكلة في الفيديو ده. جرّب تبعته تاني أو كلّم الإدارة.")
@@ -258,9 +291,10 @@ def worker():
                 try: say(ADMIN_ID, f"job failed: {e}")
                 except Exception: pass
         finally:
-            for p in (src, dst):
-                try: os.remove(p)
-                except OSError: pass
+            if not keep:
+                for p in (src, dst):
+                    try: os.remove(p)
+                    except OSError: pass
             drop_job(job)
             JOBS.task_done()
 
