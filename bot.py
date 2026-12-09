@@ -15,7 +15,7 @@ ADMIN_ID = os.environ.get("ADMIN_ID", "").strip()
 MAX_IN_MB = float(os.environ.get("MAX_IN_MB", "19"))
 DATA = os.environ.get("DATA_DIR", "/tmp/xobot-data")
 PORT = int(os.environ.get("PORT", "8080"))
-WEBHOOK_URL = os.environ.get("WEBHOOK_URL", "").strip()
+WEBHOOK_URL = (os.environ.get("WEBHOOK_URL") or os.environ.get("RENDER_EXTERNAL_URL") or "").strip()
 WEBHOOK_SECRET = os.environ.get("WEBHOOK_SECRET", "xo-hook").strip()
 LOOK_LABELS = {"clean": "نضيف", "punch": "حاد", "cinema": "سينمائي", "warm": "دافي"}
 
