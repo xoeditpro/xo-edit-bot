@@ -19,3 +19,11 @@ DATABASE_URL = os.environ.get("DATABASE_URL", "").strip() or (
     if PGHOST and PGUSER and PGPASSWORD else "")
 
 PAGE = 6          # items per page
+
+# --- سيرفر جاهز (Telegram Stars) ---
+# Price in Stars, read from the environment so it changes without a deploy.
+SERVER_PRICE_STARS = int(os.environ.get("SERVER_PRICE_STARS", "10") or "10")
+# The buy button stays hidden until this is explicitly turned on.
+SALES_ENABLED = (os.environ.get("SALES_ENABLED", "").strip().lower() in ("1", "true", "yes", "on"))
+# Hosting link that goes into the setup guide. Empty means the guide leaves it out.
+AFFILIATE_URL = os.environ.get("AFFILIATE_URL", "").strip()
