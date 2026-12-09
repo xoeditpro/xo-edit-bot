@@ -42,6 +42,9 @@ async def main():
 
     me = await bot.get_me()
     log.info("me: %s", me.username)
+    # One line that proves what every send uses: with no parse_mode Telegram
+    # shows <b> tags as literal text in the chat.
+    log.info("default parse_mode: %s", bot.default.parse_mode)
     try:
         await bot.set_my_commands([
             {"command": "start", "description": "القائمة الرئيسية / Main menu"},
