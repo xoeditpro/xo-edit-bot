@@ -1,4 +1,5 @@
 """Section browsing, paging, item pages and search, all backed by Modrinth."""
+import html
 import math
 import os
 import shutil
@@ -100,7 +101,13 @@ async def open_section(cq: CallbackQuery):
     lines = [f"<b>{i18n.t(chat_id, f'sec_{section}')}</b>\n"]
     for i, hit in enumerate(hits):
         lines.append(modrinth.item_line(hit, page * 6 + i + 1))
-    lines.append("\n" + i18n.t(chat_id, "page_of", page=page + 1, pages=pages, total=total))
+    # 80,568 results is 13,428 pages; printing that reads like a stray counter.
+    # Show the page and the result count, and the page total only when it is small.
+    total_fmt = f"{total:,}"
+    if pages > 999:
+        lines.append("\n" + i18n.t(chat_id, "page_of_short", page=page + 1, total=total_fmt))
+    else:
+        lines.append("\n" + i18n.t(chat_id, "page_of", page=page + 1, pages=pages, total=total_fmt))
     rows = keyboards.items(chat_id, hits, section, page)
     kb = keyboards.list_page(chat_id, section, page, pages)
     kb.inline_keyboard = rows + kb.inline_keyboard
@@ -116,15 +123,18 @@ async def open_item(cq: CallbackQuery):
         await cq.answer(i18n.t(chat_id, "no_results"), show_alert=True)
         return
     vers = await modrinth.versions(project_id, limit=3)
-    lines = [f"<b>{proj.get('title', '')}</b>",
-             f"<i>{(proj.get('description') or '')[:220]}</i>", ""]
+    # Everything from Modrinth is escaped: the messages are sent with HTML
+    # parse mode, so a stray < or & in a title or description would make
+    # Telegram reject the message instead of showing it.
+    lines = [f"<b>{html.escape((proj.get('title') or '').strip())}</b>",
+             f"<i>{html.escape((proj.get('description') or '').strip()[:220])}</i>", ""]
     if proj.get("categories"):
-        lines.append("🏷 " + ", ".join(proj["categories"][:6]))
+        lines.append("🏷 " + html.escape(", ".join(proj["categories"][:6])))
     lines.append(f"⬇️ {proj.get('downloads', 0):,}")
     for v in vers[:3]:
-        gv = ", ".join(v.get("game_versions", [])[-3:])
-        ld = ", ".join(v.get("loaders", []))
-        lines.append(f"• {v.get('version_number', '')} — {gv} — {ld}")
+        gv = html.escape(", ".join(v.get("game_versions", [])[-3:]))
+        ld = html.escape(", ".join(v.get("loaders", [])))
+        lines.append(f"• {html.escape(str(v.get('version_number', '')))} — {gv} — {ld}")
     rows = []
     if vers:
         f = modrinth.primary_file(vers[0])
@@ -189,7 +199,7 @@ async def run_search(message: Message, query):
     if not hits:
         await message.answer(i18n.t(chat_id, "no_results"))
         return
-    lines = [f"🔍 <b>{query}</b> — {total} {i18n.t(chat_id, 'page_of', page=1, pages=1, total=total)}\n"]
+    lines = [f"🔍 <b>{html.escape(query)}</b> — {i18n.t(chat_id, 'results_n', total=f'{total:,}')}\n"]
     for i, hit in enumerate(hits):
         lines.append(modrinth.item_line(hit, i + 1))
     rows = keyboards.items(chat_id, hits, "mods", 0)
@@ -225,10 +235,11 @@ async def send_file(cq: CallbackQuery):
     try:
         await modrinth.download_file(f["url"], dest)
         proj = await modrinth.project(project_id)
-        title = (proj or {}).get("title", "")
-        gv = ", ".join(version.get("game_versions", [])[-3:])
-        caption = f"{title} · {version.get('version_number', '')}\n{gv}\n{name}"
-        await cq.message.answer_document(FSInputFile(dest, filename=name), caption=caption[:900])
+        title = html.escape(str((proj or {}).get("title", ""))[:120])
+        gv = html.escape(", ".join(version.get("game_versions", [])[-3:]))
+        vnum = html.escape(str(version.get("version_number", ""))[:60])
+        caption = f"{title} · {vnum}\n{gv}\n{html.escape(name[:200])}"
+        await cq.message.answer_document(FSInputFile(dest, filename=name), caption=caption)
     except Exception:
         await cq.message.answer(i18n.t(chat_id, "send_failed"))
     finally:
