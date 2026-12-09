@@ -55,6 +55,9 @@ async def main():
         await bot.set_my_commands([
             {"command": "start", "description": "القائمة الرئيسية / Main menu"},
             {"command": "search", "description": "بحث / Search"},
+            {"command": "server", "description": "سيرفر جاهز / Ready server"},
+            {"command": "terms", "description": "الشروط / Terms"},
+            {"command": "paysupport", "description": "دعم الدفع / Payment support"},
             {"command": "help", "description": "مساعدة / Help"},
         ])
     except Exception as e:
