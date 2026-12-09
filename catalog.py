@@ -14,6 +14,7 @@ from aiogram.types import CallbackQuery, FSInputFile, Message
 
 import config
 import i18n
+import translate
 import keyboards
 import modrinth
 
@@ -52,6 +53,16 @@ async def _show(cq, text, kb, preview=False):
         pass
     await cq.bot.send_message(msg.chat.id, text, reply_markup=kb,
                               disable_web_page_preview=preview)
+
+
+async def _summaries(chat_id, hits):
+    """Arabic short summaries for a page of hits, or blanks when unavailable."""
+    if i18n.lang(chat_id) != "ar":
+        return [""] * len(hits)
+    try:
+        return await translate.many([(h.get("description") or "") for h in hits])
+    except Exception:
+        return [""] * len(hits)
 
 
 @router.message(CommandStart())
@@ -99,8 +110,9 @@ async def open_section(cq: CallbackQuery):
         return
     pages = _pages(total, 6)
     lines = [f"<b>{i18n.t(chat_id, f'sec_{section}')}</b>\n"]
+    ars = await _summaries(chat_id, hits)
     for i, hit in enumerate(hits):
-        lines.append(modrinth.item_line(hit, page * 6 + i + 1))
+        lines.append(modrinth.item_line(hit, page * 6 + i + 1, ar=ars[i]))
     # 80,568 results is 13,428 pages; printing that reads like a stray counter.
     # Show the page and the result count, and the page total only when it is small.
     total_fmt = f"{total:,}"
@@ -126,8 +138,15 @@ async def open_item(cq: CallbackQuery):
     # Everything from Modrinth is escaped: the messages are sent with HTML
     # parse mode, so a stray < or & in a title or description would make
     # Telegram reject the message instead of showing it.
+    raw_desc = (proj.get('description') or '').strip()
+    ar_desc = ""
+    if i18n.lang(chat_id) == "ar":
+        try:
+            ar_desc = await translate.to_arabic(raw_desc)
+        except Exception:
+            ar_desc = ""
     lines = [f"<b>{html.escape((proj.get('title') or '').strip())}</b>",
-             f"<i>{html.escape((proj.get('description') or '').strip()[:220])}</i>", ""]
+             f"<i>{html.escape((ar_desc or raw_desc)[:220])}</i>", ""]
     if proj.get("categories"):
         lines.append("🏷 " + html.escape(", ".join(proj["categories"][:6])))
     lines.append(f"⬇️ {proj.get('downloads', 0):,}")
@@ -200,8 +219,9 @@ async def run_search(message: Message, query):
         await message.answer(i18n.t(chat_id, "no_results"))
         return
     lines = [f"🔍 <b>{html.escape(query)}</b> — {i18n.t(chat_id, 'results_n', total=f'{total:,}')}\n"]
+    ars = await _summaries(chat_id, hits)
     for i, hit in enumerate(hits):
-        lines.append(modrinth.item_line(hit, i + 1))
+        lines.append(modrinth.item_line(hit, i + 1, ar=ars[i]))
     rows = keyboards.items(chat_id, hits, "mods", 0)
     rows.append([keyboards.InlineKeyboardButton(text=i18n.t(chat_id, "back"), callback_data="menu")])
     await message.answer("\n".join(lines),
