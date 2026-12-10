@@ -53,12 +53,12 @@ async def main():
              "set" if config.AFFILIATE_URL else "empty")
     try:
         await bot.set_my_commands([
-            {"command": "start", "description": "القائمة الرئيسية / Main menu"},
-            {"command": "search", "description": "بحث / Search"},
-            {"command": "server", "description": "سيرفر جاهز / Ready server"},
-            {"command": "terms", "description": "الشروط / Terms"},
-            {"command": "paysupport", "description": "دعم الدفع / Payment support"},
-            {"command": "help", "description": "مساعدة / Help"},
+            {"command": "start", "description": "القائمة الرئيسية"},
+            {"command": "search", "description": "بحث"},
+            {"command": "server", "description": "سيرفر جاهز"},
+            {"command": "terms", "description": "الشروط والأحكام"},
+            {"command": "paysupport", "description": "دعم الدفع"},
+            {"command": "help", "description": "مساعدة"},
         ])
     except Exception as e:
         log.warning("set_my_commands: %s", e)
