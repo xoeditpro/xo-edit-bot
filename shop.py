@@ -56,12 +56,56 @@ def _kb(rows):
 
 
 def _order_note(order):
+    """Local cache of every payment event. Render's disk is ephemeral, so this
+    file is a convenience copy, never the only record: the owner gets the same
+    line in Telegram and Telegram's own ledger keeps the charge id."""
     try:
         os.makedirs(os.path.dirname(ORDERS_PATH), exist_ok=True)
         with open(ORDERS_PATH, "a", encoding="utf-8") as f:
             f.write(json.dumps(order, ensure_ascii=False) + "\n")
     except Exception as e:
         log.warning("could not append order: %s", e)
+
+
+def _records():
+    """Every recorded event, oldest first. Unreadable file means no records."""
+    out = []
+    try:
+        with open(ORDERS_PATH, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if line:
+                    try:
+                        out.append(json.loads(line))
+                    except ValueError:
+                        pass
+    except FileNotFoundError:
+        pass
+    except Exception as e:
+        log.warning("could not read orders: %s", e)
+    return out
+
+
+def _state():
+    """charge_id -> merged state, so delivery and refund status survive restarts
+    as long as the cache does."""
+    state = {}
+    for r in _records():
+        charge = r.get("charge_id")
+        if not charge:
+            continue
+        cur = state.setdefault(charge, {})
+        cur.update({k: v for k, v in r.items() if v not in (None, "")})
+    return state
+
+
+async def _tell_owner(bot, text):
+    """Copy the record to the owner's chat: Telegram's servers keep it even when
+    this instance's disk is wiped."""
+    try:
+        await bot.send_message(config.ADMIN_ID, text)
+    except Exception as e:
+        log.warning("could not copy record to owner: %s", e)
 
 
 @router.message(Command("terms"))
@@ -197,6 +241,9 @@ async def paid(message: Message):
     _order_note(order)
     log.info("[pay] user=%s stars=%s charge=%s payload=%s",
              message.chat.id, sp.total_amount, charge, sp.invoice_payload)
+    await _tell_owner(message.bot,
+                      f"💳 دفع جديد\nالمستخدم: {message.chat.id}\nالنجوم: {sp.total_amount}\n"
+                      f"رقم العملية: {charge}\nالطلب: {sp.invoice_payload}")
     if len(parts) < 5:
         await message.answer("وصل الدفع ✅ بس الطلب مش واضح. كلّم الدعم من /paysupport")
         return
@@ -204,6 +251,10 @@ async def paid(message: Message):
     await message.answer(f"وصل الدفع ✅ ({sp.total_amount} نجمة)\n"
                          "بجهز السيرفر دلوقتي، هياخد دقيقة أو دقيقتين ⏳")
     asyncio.create_task(asyncio.to_thread(_deliver, message.chat.id, version, loader, style, charge))
+
+
+def _mark(charge, event, **extra):
+    _order_note(dict({"event": event, "charge_id": charge, "at": int(time.time())}, **extra))
 
 
 def _deliver(chat_id, version, loader, style, charge):
@@ -215,12 +266,15 @@ def _deliver(chat_id, version, loader, style, charge):
                             f"{mcpack.LOADER_LABEL.get(loader, loader)}\n"
                             "فك الضغط واتبع README-AR.txt")
         engine.send_jar(chat_id, path, "سيرفر جاهز 🖥 " + style_ar)
+        _mark(charge, "delivered", file=os.path.basename(path))
         log.info("[pay] delivered charge=%s file=%s", charge, os.path.basename(path))
     except mcpack.PackError as e:
+        _mark(charge, "failed", reason=str(e)[:200])
         log.info("[pay] build failed charge=%s: %s", charge, e)
         engine.say(chat_id, "حصلت مشكلة في تجهيز السيرفر 😞\nالدفع محفوظ باسمك، كلّم الدعم من /paysupport "
                             "وهنرجعلك النجوم أو نجهزه تاني.")
-    except Exception:
+    except Exception as e:
+        _mark(charge, "failed", reason=f"{type(e).__name__}: {e}"[:200])
         log.exception("[pay] deliver failed charge=%s", charge)
         engine.say(chat_id, "حصلت مشكلة وأنا بجهز السيرفر 😞\nكلّم الدعم من /paysupport")
     finally:
@@ -242,6 +296,7 @@ async def refund(message: Message):
         ok = await message.bot.refund_star_payment(user_id=int(user_id),
                                                    telegram_payment_charge_id=charge)
         await message.answer(f"الاسترجاع اتنفذ ✅ ({'ok' if ok else 'no'})\n{user_id} · {charge}")
+        _mark(charge, "refunded", user_id=user_id, ok=bool(ok))
         log.info("[pay] refund %s %s -> %s", user_id, charge, ok)
     except Exception as e:
         await message.answer(f"الاسترجاع فشل: {type(e).__name__}: {e}")
@@ -266,3 +321,75 @@ async def invoice_test(message: Message):
     except Exception as e:
         log.info("[pay] XTR invoice link FAILED: %s: %s", type(e).__name__, e)
         await message.answer(f"إنشاء فاتورة XTR فشل ❌\n{type(e).__name__}: {e}")
+
+@router.message(Command("orders"))
+async def orders(message: Message):
+    """Admin: Telegram's own Star ledger next to our cache, so a lost disk shows."""
+    if message.chat.id != config.ADMIN_ID:
+        await message.answer(i18n.t(message.chat.id, "admin_only"))
+        return
+    try:
+        res = await message.bot.get_star_transactions(limit=100)
+    except Exception as e:
+        await message.answer(f"مش قادر أقرأ سجل النجوم: {type(e).__name__}: {e}")
+        return
+    txs = getattr(res, "transactions", res) or []
+    state = _state()
+    lines = ["<b>سجل نجوم تيليجرام</b>", f"عدد العمليات: {len(txs)}"]
+    missing = 0
+    for t in txs[:25]:
+        tid = str(getattr(t, "id", ""))
+        amount = getattr(t, "amount", 0)
+        src = getattr(t, "source", None)
+        who = getattr(getattr(src, "user", None), "id", "") or getattr(src, "type", "")
+        known = "✅" if tid in state else "⚠️ مش في السجل المحلي"
+        if tid not in state:
+            missing += 1
+        lines.append(f"{tid[:22]} · {amount} ⭐ · {who} · {known}")
+    if missing:
+        lines.append(f"<i>{missing} عملية من غير سجل محلي — رقم العملية نفسه محفوظ عند تيليجرام، "
+                     "وبيه ينفع الاسترجاع.</i>")
+    lines.append("<i>/undelivered للطلبات اللي ما اتسلمتش · /redeliver للاعادة</i>")
+    await message.answer("\n".join(lines))
+
+
+@router.message(Command("undelivered"))
+async def undelivered(message: Message):
+    if message.chat.id != config.ADMIN_ID:
+        await message.answer(i18n.t(message.chat.id, "admin_only"))
+        return
+    state = _state()
+    rows = [c for c, v in state.items() if v.get("payload") and not v.get("delivered")]
+    if not rows:
+        await message.answer("مفيش طلبات مدفوعة من غير تسليم ✅")
+        return
+    text = "طلبات مدفوعة من غير تسليم:\n" + "\n".join(
+        f"{c} · {state[c].get('user_id', '')} · {state[c].get('payload', '')}" for c in rows[:20])
+    await message.answer(text + "\n\nللاعادة: /redeliver <charge_id>")
+
+
+@router.message(Command("redeliver"))
+async def redeliver(message: Message):
+    """Admin: rebuild and resend a paid order keyed by its charge id."""
+    if message.chat.id != config.ADMIN_ID:
+        await message.answer(i18n.t(message.chat.id, "admin_only"))
+        return
+    parts = (message.text or "").split()
+    if len(parts) < 2:
+        await message.answer("الاستخدام: /redeliver <charge_id>")
+        return
+    charge = parts[1]
+    state = _state().get(charge)
+    payload = (state or {}).get("payload", "")
+    seg = payload.split(":") if payload else []
+    if len(seg) < 4:
+        await message.answer("مفيش طلب بالرقم ده في السجل المحلي.\n"
+                             "رقم العملية موجود عند تيليجرام (/orders)، بس محتاج بيانات الطلب:"
+                             "\n/redeliver <charge_id> <user_id> <version> <loader> <style>")
+        return
+    chat_id = int((state or {}).get("user_id") or 0)
+    if chat_id:
+        await message.answer(f"بجهز الطلب تاني وأبعته لـ {chat_id} ⏳")
+        asyncio.create_task(asyncio.to_thread(_deliver, chat_id, seg[1], seg[2], seg[3], charge))
+    else:
+        await message.answer("السجل مفيهوش رقم المستخدم، جرب: /redeliver <charge_id> <user_id> <version> <loader> <style>")
