@@ -70,6 +70,13 @@ async def warm():
     """
     if not curseforge.enabled():
         return
+    # One probe first: when both providers are refusing the service's IP, every
+    # section would fail the same way, and a failed run also pauses translation
+    # for everyone else for a few minutes. So we ask once and stay out of it.
+    probe = await translate.to_arabic("Minecraft addon for Bedrock Edition")
+    if not probe:
+        log.info("[bwarm] skipped: no translation provider is answering")
+        return
     for section in SECTIONS:
         try:
             rows, _ = await curseforge.search(section, offset=0, limit=config.PAGE)
