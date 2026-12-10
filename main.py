@@ -14,6 +14,7 @@ from aiohttp import web
 import config
 import modrinth
 import catalog
+import onboard
 import pack
 import shop
 import translate
@@ -36,6 +37,7 @@ async def main():
     bot = make_bot()
     dp = Dispatcher()
     dp.include_router(pack.router)
+    dp.include_router(onboard.router)
     dp.include_router(shop.router)
     dp.include_router(catalog.router)
     log.info("routers: pack_cb=%d catalog_cb=%d catalog_msg=%d",
