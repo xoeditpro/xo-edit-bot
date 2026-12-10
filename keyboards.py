@@ -2,12 +2,37 @@
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 
 import i18n
+import prefs
 
 MENU_ORDER = ["mods", "modpacks", "resourcepacks", "shaders", "datapacks",
               "maps", "skins", "addons"]
 
 
+BEDROCK_ROWS = [("addons", "addons"), ("maps", "maps"), ("skins", "skins"),
+               ("texturepacks", "texturepacks"), ("scripts", "scripts")]
+
+
 def main_menu(chat_id):
+    if prefs.edition(chat_id) == "bedrock":
+        rows = []
+        for i, (section, key) in enumerate(BEDROCK_ROWS):
+            rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "sec_" + key),
+                                              callback_data=f"bsec:{section}:0",
+                                              style="primary" if i % 2 == 0 else "success")])
+        rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "server_ready"),
+                                          callback_data="server", style="primary"),
+                     InlineKeyboardButton(text=i18n.t(chat_id, "donate"),
+                                          callback_data="donate", style="primary")])
+        rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "search"),
+                                          callback_data="search:menu", style="primary"),
+                     InlineKeyboardButton(text="🌐 AR/EN", callback_data="lang:toggle")])
+        rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "my_choice"),
+                                          callback_data="onb:start")])
+        return InlineKeyboardMarkup(inline_keyboard=rows)
+    return _java_menu(chat_id)
+
+
+def _java_menu(chat_id):
     rows = []
     # Telegram allows three button colours; alternating blue and green keeps the
     # menu from reading as one flat block. Red stays for cancel and delete only.
