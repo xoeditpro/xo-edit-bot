@@ -14,6 +14,9 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import CallbackQuery, FSInputFile, Message
 
+import asyncio
+
+import arquery
 import config
 import i18n
 import translate
@@ -146,6 +149,27 @@ async def open_section(cq: CallbackQuery):
     await _show(cq, "\n".join(lines), kb, preview=True)
 
 
+async def _similar(proj, project_id, limit=4):
+    """Projects in the same category and loader, most downloaded first, so a
+    good find leads to its neighbours instead of a dead end."""
+    try:
+        ptype = proj.get("project_type") or "mod"
+        cats = [c for c in (proj.get("categories") or [])[:2]]
+        loads = [l for l in (proj.get("loaders") or [])[:1]]
+        groups = [[f"project_type:{ptype}"]]
+        if cats:
+            groups.append([f"categories:{c}" for c in cats])
+        if loads:
+            groups.append([f"loaders:{l}" for l in loads])
+        hits, _ = await modrinth.search_facets(groups, index="downloads", limit=limit + 1)
+        if not hits and loads:
+            hits, _ = await modrinth.search_facets(groups[:-1], index="downloads", limit=limit + 1)
+        return [h for h in hits if h.get("project_id") != project_id][:limit]
+    except Exception as e:
+        log.info("[sim] failed %s: %s", type(e).__name__, str(e)[:60])
+        return []
+
+
 @router.callback_query(F.data.startswith("item:"))
 async def open_item(cq: CallbackQuery):
     _, project_id, section, page = cq.data.split(":")
@@ -157,7 +181,12 @@ async def open_item(cq: CallbackQuery):
     ack_ms = (time.time() - t0) * 1000
     try:
         proj = await modrinth.project(project_id)
-        vers = await modrinth.versions(project_id, limit=3) if proj else []
+        if proj:
+            vers, sim = await asyncio.gather(
+                modrinth.versions(project_id, limit=3),
+                _similar(proj, project_id))
+        else:
+            vers, sim = [], []
     except Exception as e:
         log.info("[item] fetch failed %s: %s", type(e).__name__, str(e)[:80])
         await cq.message.answer(i18n.t(chat_id, "fetch_failed"))
@@ -197,6 +226,24 @@ async def open_item(cq: CallbackQuery):
                 callback_data=f"dl:{project_id}:{section}:{page}", style="success")])
             rows.append([keyboards.InlineKeyboardButton(
                 text=i18n.t(chat_id, "download"), url=f["url"])])
+    if sim:
+        lines.append("")
+        lines.append(f"🔁 <b>{i18n.t(chat_id, 'similar')}</b>")
+        titles = [(h.get("title") or "").strip() for h in sim]
+        cut24 = [t[:24] for t in titles]
+        # Two projects can share their first 24 characters; widen only those so
+        # the buttons stay distinguishable.
+        short = [t[:34] if cut24.count(c) > 1 else c for t, c in zip(titles, cut24)]
+        pair = []
+        for h, label in zip(sim, short):
+            pair.append(keyboards.InlineKeyboardButton(
+                text=label,
+                callback_data=f"item:{h['project_id']}:{section}:{page}"))
+            if len(pair) == 2:
+                rows.append(pair)
+                pair = []
+        if pair:
+            rows.append(pair)
     rows.append([keyboards.InlineKeyboardButton(
         text=i18n.t(chat_id, "open_modrinth"),
         url=f"https://modrinth.com/{proj.get('project_type', 'mod')}/{proj.get('slug', '')}")])
@@ -247,11 +294,22 @@ async def run_search(message: Message, query):
     chat_id = message.chat.id
     if not query:
         return
-    hits, total = await modrinth.search("mod", query=query, limit=config.PAGE)
+    english, translated = arquery.to_query(query)
+    if arquery.is_browse(query):
+        # "مودات" on its own means "show me mods", not a text to match.
+        hits, total = await modrinth.search("mod", limit=config.PAGE, sort="downloads")
+        translated = False
+    else:
+        hits, total = await modrinth.search("mod", query=english, limit=config.PAGE)
+        if not hits and translated:
+            hits, total = await modrinth.search("mod", query=query, limit=config.PAGE)
     if not hits:
         await message.answer(i18n.t(chat_id, "no_results"))
         return
-    lines = [f"🔍 <b>{html.escape(query)}</b> — {i18n.t(chat_id, 'results_n', total=f'{total:,}')}\n"]
+    head = f"🔍 <b>{html.escape(query)}</b> — {i18n.t(chat_id, 'results_n', total=f'{total:,}')}"
+    if translated and english != query:
+        head += "\n<i>" + i18n.t(chat_id, "search_en", q=html.escape(english)) + "</i>"
+    lines = [head + "\n"]
     ars = await _summaries(chat_id, hits)
     for i, hit in enumerate(hits):
         lines.append(modrinth.item_line(hit, i + 1, ar=ars[i]))
