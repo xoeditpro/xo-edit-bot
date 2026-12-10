@@ -294,11 +294,21 @@ async def cb_send(cq: CallbackQuery, state: FSMContext):
         await _show(cq, i18n.t(chat_id, "tk_send_failed"), keyboards.back_to_menu(chat_id))
         return
     await _ack(cq, i18n.t(chat_id, "tk_sent_ack", tid=tid))
-    await _show(cq, i18n.t(chat_id, "tk_sent", tid=tid), keyboards.ticket_sent(chat_id))
+    # The admin hears about the ticket before the confirmation is drawn: a failed
+    # page edit must never be the reason a real report goes unseen.
     try:
         await ticket_admin.notify_new(cq.bot, tid)
     except Exception as e:
         log.exception("[ticket] admin notify failed for #%s: %s", tid, e)
+    try:
+        await _show(cq, i18n.t(chat_id, "tk_sent", tid=tid), keyboards.ticket_sent(chat_id))
+    except Exception as e:
+        log.warning("[ticket] confirmation page failed for #%s: %s", tid, e)
+        try:
+            await cq.bot.send_message(chat_id, i18n.t(chat_id, "tk_sent", tid=tid),
+                                      reply_markup=keyboards.ticket_sent(chat_id))
+        except Exception:
+            pass
     log.info("[ticket] sent #%s user=%s kind=%s media=%d", tid, user.id, kind, len(media))
 
 
