@@ -146,15 +146,23 @@ async def send_file(cq: CallbackQuery):
         await cq.message.answer(i18n.t(chat_id, "too_big", mb=round(size_mb, 1)))
         return
     dest = os.path.join(tempfile.gettempdir(), name)
+    got = 0
     try:
         await curseforge.download_file(f["downloadUrl"], dest)
+        got = os.path.getsize(dest) if os.path.exists(dest) else 0
+        log.info("[bfile] downloaded %s %s bytes", name, got)
         await cq.bot.send_document(chat_id, FSInputFile(dest, filename=name),
                                    caption=i18n.t(chat_id, "file_caption",
                                                   name=html.escape(name)))
         log.info("[bfile] sent %s %s MB", name, round(size_mb, 1))
     except Exception as e:
-        log.info("[bfile] failed %s %s", name, type(e).__name__)
-        await cq.message.answer(i18n.t(chat_id, "send_failed"))
+        # A download failure and a delivery failure are different problems, so the
+        # log says which one it was: downloaded bytes stay 0 when the fetch broke.
+        log.info("[bfile] failed %s %s downloaded=%s", name, type(e).__name__, got)
+        try:
+            await cq.message.answer(i18n.t(chat_id, "send_failed"))
+        except Exception:
+            pass
     finally:
         try:
             os.remove(dest)
