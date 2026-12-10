@@ -23,10 +23,10 @@ def _pages(total, size):
     return max(1, min(pages, 1000))
 
 
-def _ack(cq, text=None):
+async def _ack(cq, text=None):
     """Answer the tap first, but never let a stale tap stop the work."""
     try:
-        return cq.answer(text) if text else cq.answer()
+        return await (cq.answer(text) if text else cq.answer())
     except Exception:
         return None
 
