@@ -126,6 +126,24 @@ async def _google(text):
     return "".join(parts).strip()
 
 
+async def _mymemory(text):
+    """Arabic from MyMemory, or "" when it refuses (it usually does)."""
+    params = {"q": _clip(text), "langpair": "en|ar"}
+    url = f"{API}?{urllib.parse.urlencode(params)}"
+    try:
+        session = _get_session()
+        async with session.get(url, timeout=aiohttp.ClientTimeout(total=TIMEOUT)) as r:
+            data = await r.json(content_type=None)
+        out = (((data or {}).get("responseData") or {}).get("translatedText") or "").strip()
+        status = (data or {}).get("responseStatus")
+        if status != 200 or not out or any(m in out.upper() for m in BAD_MARKERS):
+            return ""
+        return out
+    except Exception as e:
+        log.info("[tr] mymemory %s for %r", type(e).__name__, text[:40])
+        return ""
+
+
 async def to_arabic(text, project_id=None):
     """Arabic version of one English line, or "" when we cannot get one."""
     global _strikes, _down_until
@@ -143,46 +161,32 @@ async def to_arabic(text, project_id=None):
         return ""
     if time.time() < _down_until:
         return ""            # the free services are refusing us; do not wait on them
-    params = {"q": _clip(text), "langpair": "en|ar"}
-    url = f"{API}?{urllib.parse.urlencode(params)}"
-    try:
-        session = _get_session()
-        async with session.get(url, timeout=aiohttp.ClientTimeout(total=TIMEOUT)) as r:
-            data = await r.json(content_type=None)
-        out = ((data or {}).get("responseData") or {}).get("translatedText") or ""
-        out = out.strip()
-        status = (data or {}).get("responseStatus")
-        if status != 200 or not out or any(m in out.upper() for m in BAD_MARKERS):
-            log.info("[tr] mymemory said %s for %r, trying the second provider", status, text[:40])
+    # Google's own endpoint first. MyMemory's anonymous 5,000 characters a day
+    # are counted per IP, and the shared outbound IP of a free instance is over
+    # that limit, so from the live service it only ever refuses. Two tries,
+    # because Google does drop the odd request.
+    out = ""
+    for attempt in range(2):
+        try:
             out = await _google(text)
-            if not out:
-                _failed[text] = time.time()
-                _strikes += 1
-                if _strikes >= 3:
-                    _down_until = time.time() + 600
-                    log.info("[tr] live translation paused for 10 minutes after %d failures", _strikes)
-                return ""
+        except Exception as e:
+            log.info("[tr] google %s attempt %d for %r", type(e).__name__, attempt + 1, text[:40])
+            out = ""
+        if out:
+            break
+    if not out:
+        out = await _mymemory(text)
+    if out:
         _strikes = 0
         _cache[text] = out
         await _remember(text, out)
         return out
-    except Exception as e:
-        log.info("[tr] error %s for %r, trying the second provider", type(e).__name__, text[:40])
-        try:
-            out = await _google(text)
-        except Exception:
-            out = ""
-        if out:
-            _strikes = 0
-            _cache[text] = out
-            await _remember(text, out)
-            return out
-        _failed[text] = time.time()
-        _strikes += 1
-        if _strikes >= 3:
-            _down_until = time.time() + 600
-            log.info("[tr] live translation paused for 10 minutes after %d failures", _strikes)
-        return ""
+    _failed[text] = time.time()
+    _strikes += 1
+    if _strikes >= 8:
+        _down_until = time.time() + 180
+        log.info("[tr] live translation paused for 3 minutes after %d failures", _strikes)
+    return ""
 
 
 async def many(items):
