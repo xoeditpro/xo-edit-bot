@@ -28,6 +28,7 @@ async def java_versions(limit=8):
 
 
 async def begin(message: Message, chat_id):
+    log.info("[onb] ask edition chat=%s", chat_id)
     await message.answer(i18n.t(chat_id, "choose_edition"),
                          reply_markup=keyboards.editions(chat_id))
 
@@ -63,7 +64,10 @@ async def pick_java(cq: CallbackQuery):
     except Exception:
         pass
     prefs.set_choice(chat_id, edition="java")
+    log.info("[onb] edition=java chat=%s", chat_id)
     vers = await java_versions()
+    log.info("[onb] versions offered chat=%s n=%s newest=%s", chat_id, len(vers),
+             vers[0] if vers else "-")
     if not vers:
         await _show(cq, i18n.t(chat_id, "fetch_failed"), keyboards.editions(chat_id))
         return
@@ -78,6 +82,7 @@ async def pick_bedrock(cq: CallbackQuery):
     except Exception:
         pass
     prefs.set_choice(chat_id, edition="bedrock")
+    log.info("[onb] edition=bedrock chat=%s (honest placeholder shown)", chat_id)
     await _show(cq, i18n.t(chat_id, "bedrock_soon"), keyboards.bedrock_soon(chat_id))
 
 
@@ -90,4 +95,5 @@ async def pick_version(cq: CallbackQuery):
     except Exception:
         pass
     prefs.set_choice(chat_id, edition="java", version=version)
+    log.info("[onb] version=%s chat=%s", version, chat_id)
     await _show(cq, i18n.t(chat_id, "menu"), keyboards.main_menu(chat_id))
