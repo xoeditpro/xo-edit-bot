@@ -15,6 +15,8 @@ import urllib.parse
 
 import aiohttp
 
+import db
+
 API = "https://api.mymemory.translated.net/get"
 # Second provider, tried only when MyMemory refuses us. MyMemory's anonymous
 # 5,000 chars/day is counted per IP, and Render's free instances share an
@@ -53,6 +55,38 @@ def preloaded():
                 log.info("[tr] could not read %s (%s)", name, type(e).__name__)
         log.info("[tr] arabic map: %d projects from %d files", len(_map), len(files))
     return _map
+
+async def load_saved():
+    """Arabic we already produced, read back from the database.
+
+    The map above ships in the repo, so it only covers what we could
+    pre-translate. Everything else used to live in memory and died with the
+    process, which on a free instance means every cold start paid the network
+    again. The database makes those translations permanent.
+    """
+    try:
+        rows = await db.fetch("SELECT k, ar FROM ar_text")
+    except Exception as e:
+        log.info("[tr] could not load saved translations (%s)", type(e).__name__)
+        return 0
+    for r in rows:
+        k, ar = r.get("k"), r.get("ar")
+        if k and ar:
+            _cache[k] = ar
+    log.info("[tr] loaded %d saved translations", len(rows))
+    return len(rows)
+
+
+async def _remember(text, ar):
+    """Keep one translation. Never let a storage problem spoil the answer."""
+    try:
+        await db.execute(
+            "INSERT INTO ar_text (k, ar, ts) VALUES ($1, $2, $3) "
+            "ON CONFLICT (k) DO UPDATE SET ar = excluded.ar",
+            text, ar, str(int(time.time())))
+    except Exception as e:
+        log.info("[tr] could not save a translation (%s)", type(e).__name__)
+
 
 _cache = {}              # english -> arabic, only successes
 _strikes = 0             # consecutive live failures
@@ -130,6 +164,7 @@ async def to_arabic(text, project_id=None):
                 return ""
         _strikes = 0
         _cache[text] = out
+        await _remember(text, out)
         return out
     except Exception as e:
         log.info("[tr] error %s for %r, trying the second provider", type(e).__name__, text[:40])
@@ -140,6 +175,7 @@ async def to_arabic(text, project_id=None):
         if out:
             _strikes = 0
             _cache[text] = out
+            await _remember(text, out)
             return out
         _failed[text] = time.time()
         _strikes += 1

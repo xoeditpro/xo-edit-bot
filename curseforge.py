@@ -162,10 +162,10 @@ def file_for(item):
     return best
 
 
-def item_line(item, i, desc_chars=160):
+def item_line(item, i, ar="", desc_chars=160):
     import html
     name = html.escape((item.get("name") or "").strip())
-    text = (item.get("summary") or "").strip()
+    text = (ar or "").strip() or (item.get("summary") or "").strip()
     desc = html.escape(text[:desc_chars])
     return f"{i}. <b>{name}</b>\n   <i>{desc}</i>"
 

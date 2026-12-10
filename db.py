@@ -83,6 +83,11 @@ SCHEMA = [
         lang TEXT,
         updated_at TEXT
     )""",
+    """CREATE TABLE IF NOT EXISTS ar_text (
+        k TEXT PRIMARY KEY,
+        ar TEXT NOT NULL,
+        ts TEXT
+    )""",
     """CREATE TABLE IF NOT EXISTS ticket_blocks (
         user_id BIGINT PRIMARY KEY,
         reason TEXT,

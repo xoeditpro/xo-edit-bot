@@ -10,6 +10,7 @@ from aiogram.types import CallbackQuery, FSInputFile, InlineKeyboardButton, Inli
 import config
 import curseforge
 import i18n
+import translate
 
 log = logging.getLogger("craftmods.bedrock")
 router = Router()
@@ -43,6 +44,42 @@ async def _show(cq, text, kb, preview=False):
             log.info("[bsec] show failed %s", type(e).__name__)
 
 
+async def _arabic(chat_id, items):
+    """Arabic summary per item, or an empty string where we have none.
+
+    The English summary is always there as the fallback, so a translation
+    outage costs us the Arabic line, never the page.
+    """
+    blanks = [""] * len(items)
+    if i18n.lang(chat_id) != "ar":
+        return blanks
+    try:
+        return await translate.many([(it.get("id"), it.get("summary") or "")
+                                     for it in items])
+    except Exception as e:
+        log.info("[bar] translate failed %s", type(e).__name__)
+        return blanks
+
+
+async def warm():
+    """Fill the Arabic cache for the first page of every Bedrock section.
+
+    Runs in the background once per process, so the pages people land on are
+    already Arabic and cost no network call. Everything it learns is stored in
+    the database, so the next cold start does nothing.
+    """
+    if not curseforge.enabled():
+        return
+    for section in SECTIONS:
+        try:
+            rows, _ = await curseforge.search(section, offset=0, limit=config.PAGE)
+            ars = await translate.many([(it.get("id"), it.get("summary") or "")
+                                        for it in rows])
+            log.info("[bwarm] %s %d/%d arabic", section, sum(1 for a in ars if a), len(ars))
+        except Exception as e:
+            log.info("[bwarm] %s failed %s", section, type(e).__name__)
+
+
 @router.callback_query(F.data.startswith("bsec:"))
 async def open_section(cq: CallbackQuery):
     _, section, page = cq.data.split(":")
@@ -62,12 +99,14 @@ async def open_section(cq: CallbackQuery):
         await _show(cq, i18n.t(chat_id, "no_results"), keyboards_back(chat_id))
         return
     pages = _pages(total, size)
+    ars = await _arabic(chat_id, rows)
     lines = [f"<b>{i18n.t(chat_id, 'sec_' + section)}</b>\n"]
     for i, item in enumerate(rows):
-        lines.append(curseforge.item_line(item, page * size + i + 1))
+        lines.append(curseforge.item_line(item, page * size + i + 1, ars[i]))
     lines.append("\n" + i18n.t(chat_id, "page_of", page=page + 1, pages=f"{pages:,}",
                                total=f"{total:,}"))
-    lines.append(i18n.t(chat_id, "bedrock_en_note"))
+    if any(not a for a in ars):
+        lines.append(i18n.t(chat_id, "bedrock_en_note"))
     kb_rows = []
     for item in rows:
         name = (item.get("name") or "").strip()
@@ -102,9 +141,17 @@ async def open_item(cq: CallbackQuery):
         return
     f = curseforge.file_for(item)
     name = html.escape((item.get("name") or "").strip())
-    summary = html.escape((item.get("summary") or "").strip()[:600])
+    raw_summary = (item.get("summary") or "").strip()[:600]
+    ar_summary = ""
+    if i18n.lang(chat_id) == "ar" and raw_summary:
+        try:
+            ar_summary = await translate.to_arabic(raw_summary, item.get("id"))
+        except Exception as e:
+            log.info("[bitem] translate failed %s", type(e).__name__)
+    summary = html.escape(ar_summary or raw_summary)
     lines = [f"<b>{name}</b>\n", f"<i>{summary}</i>\n"]
-    lines.append(i18n.t(chat_id, "bedrock_en_note"))
+    if not ar_summary:
+        lines.append(i18n.t(chat_id, "bedrock_en_note"))
     rows = []
     if f:
         mb = round((f.get("fileLength") or 0) / 1048576, 1)

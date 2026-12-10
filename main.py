@@ -43,6 +43,7 @@ async def main():
     dp = Dispatcher()
     await db.connect()
     await prefs.load()
+    await translate.load_saved()
     dp.include_router(pack.router)
     dp.include_router(onboard.router)
     dp.include_router(bedrock.router)
@@ -83,6 +84,10 @@ async def main():
         hook = f"{config.WEBHOOK_URL}/{config.WEBHOOK_SECRET}"
         await bot.set_webhook(hook, allowed_updates=["message", "callback_query"])
         log.info("webhook %s", hook)
+
+    # The Bedrock pages people land on should already be Arabic, and the work is
+    # only needed until the database has it, so it never holds up startup.
+    asyncio.create_task(bedrock.warm())
 
     async def health(request):
         return web.Response(text="CraftMods alive")
