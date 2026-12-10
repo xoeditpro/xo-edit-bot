@@ -22,7 +22,31 @@ def main_menu(chat_id):
     rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "search"),
                                       callback_data="search:menu", style="primary"),
                  InlineKeyboardButton(text="🌐 AR/EN", callback_data="lang:toggle")])
+    rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "my_choice"), callback_data="onb:start")])
     return InlineKeyboardMarkup(inline_keyboard=rows)
+
+
+def editions(chat_id):
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text=i18n.t(chat_id, "ed_java"), callback_data="onb:java",
+                              style="primary")],
+        [InlineKeyboardButton(text=i18n.t(chat_id, "ed_bedrock"), callback_data="onb:bedrock",
+                              style="success")],
+    ])
+
+
+def versions(chat_id, vers):
+    rows = [[InlineKeyboardButton(text=v, callback_data=f"onb:v:{v}")] for v in vers]
+    rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "back"), callback_data="menu")])
+    return InlineKeyboardMarkup(inline_keyboard=rows)
+
+
+def bedrock_soon(chat_id):
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text=i18n.t(chat_id, "ed_java"), callback_data="onb:java",
+                              style="primary")],
+        [InlineKeyboardButton(text=i18n.t(chat_id, "back"), callback_data="menu")],
+    ])
 
 
 def list_page(chat_id, section, page, pages):
