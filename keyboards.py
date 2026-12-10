@@ -9,9 +9,12 @@ MENU_ORDER = ["mods", "modpacks", "resourcepacks", "shaders", "datapacks",
 
 def main_menu(chat_id):
     rows = []
-    for key in MENU_ORDER:
+    # Telegram allows three button colours; alternating blue and green keeps the
+    # menu from reading as one flat block. Red stays for cancel and delete only.
+    for i, key in enumerate(MENU_ORDER):
         rows.append([InlineKeyboardButton(text=i18n.t(chat_id, f"sec_{key}"),
-                                          callback_data=f"sec:{key}:0", style="primary")])
+                                          callback_data=f"sec:{key}:0",
+                                          style="primary" if i % 2 == 0 else "success")])
     rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "server_ready"),
                                       callback_data="srv:start", style="primary"),
                  InlineKeyboardButton(text=i18n.t(chat_id, "donate"),
