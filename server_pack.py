@@ -156,6 +156,7 @@ def guide(version, loader, style_ar, mods, affiliate=""):
 
 def build(version, loader, style, style_ar, workdir, progress=None):
     """Build the bundle zip. Returns (zip_path, mods). Raises mcpack.PackError."""
+    os.makedirs(workdir, exist_ok=True)
     picks = mcpack.build_pack(version, loader, style, want=10, progress=progress)
     if not picks:
         raise mcpack.PackError("no mods for this version and loader")
