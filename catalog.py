@@ -19,6 +19,8 @@ import asyncio
 import arquery
 import config
 import fuzzy
+import onboard
+import prefs
 import i18n
 import translate
 import keyboards
@@ -86,8 +88,17 @@ async def _summaries(chat_id, hits):
 
 @router.message(CommandStart())
 async def start(message: Message):
-    await message.answer(i18n.t(message.chat.id, "welcome"))
-    await message.answer(i18n.t(message.chat.id, "menu"), reply_markup=keyboards.main_menu(message.chat.id))
+    chat_id = message.chat.id
+    await message.answer(i18n.t(chat_id, "welcome"))
+    p = prefs.get(chat_id)
+    if p.get("edition") == "bedrock":
+        await message.answer(i18n.t(chat_id, "bedrock_soon"),
+                             reply_markup=keyboards.bedrock_soon(chat_id))
+        return
+    if not p.get("edition") or not p.get("version"):
+        await onboard.begin(message, chat_id)
+        return
+    await message.answer(i18n.t(chat_id, "menu"), reply_markup=keyboards.main_menu(chat_id))
 
 
 @router.message(Command("help"))
@@ -120,10 +131,22 @@ async def open_section(cq: CallbackQuery):
         await _show(cq, i18n.t(chat_id, EMPTY[section]),
                     keyboards.list_page(chat_id, section, 0, 1))
         return
+    if prefs.edition(chat_id) == "bedrock":
+        await _ack(cq)
+        await _show(cq, i18n.t(chat_id, "bedrock_soon"), keyboards.bedrock_soon(chat_id))
+        return
     project_type = modrinth.SECTIONS[section]
     await _ack(cq, i18n.t(chat_id, "building"))
     size = config.PAGE
-    hits, total = await modrinth.search(project_type, offset=page * size, limit=size)
+    ver = prefs.version(chat_id)
+    hits, total = await modrinth.search(project_type, offset=page * size, limit=size,
+                                        game_version=ver)
+    if not hits and ver:
+        # Nothing for this version: say so, then show everything instead of a
+        # dead page.
+        hits, total = await modrinth.search(project_type, offset=page * size, limit=size)
+        if hits:
+            await cq.message.answer(i18n.t(chat_id, "no_version_results", v=ver))
     if not hits:
         await _show(cq, i18n.t(chat_id, "no_results"),
                     keyboards.list_page(chat_id, section, 0, 1))
