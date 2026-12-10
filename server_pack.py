@@ -167,7 +167,7 @@ def build(version, loader, style, style_ar, workdir, progress=None):
     mods_txt = "".join(f"{m['url']} {m['filename']}\n" for m in mods if m["url"] and m["filename"])
     readable = "\n".join(
         f"{m['title']} {m['version_number']}\n  mods/{m['filename']}\n  {m['url']}\n"
-        f"  license: {m['license']['id'] or '?'} · sha1 {m['sha1'][:12]}" for m in mods) + "\n"
+        f"  الترخيص: {m['license']['id'] or '?'} · البصمة: {m['sha1'][:12]}" for m in mods) + "\n"
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("mods.txt", mods_txt)
         z.writestr("MANIFEST.json", json.dumps(man, ensure_ascii=False, indent=2))
