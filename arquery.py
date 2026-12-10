@@ -98,12 +98,15 @@ WORDS = {
     "مودباك": ["modpack"],
     "مودباكس": ["modpack"],
     "ريسورس": ["resource pack"],
+    "خامات": ["resource pack"],
+    "باك": [],
     "داتاباك": ["datapack"],
     "داتاباكس": ["datapack"],
     # these add nothing to a query that is already filtered to mods
     "مود": [],
     "مودات": [],
     "مودز": [],
+    "حزم": [],
     "اضافه": [],
     "اضافات": [],
 }
@@ -150,3 +153,25 @@ def is_browse(text):
     if not toks:
         return False
     return all(t in STOP or (t in WORDS and not WORDS[t]) for t in toks)
+
+
+# Section words, so "شيدرز" searches shaders instead of hunting for the word
+# "shaders" among mods.
+SECTIONS = {
+    "شيدر": "shader", "شيدرز": "shader",
+    "ريسورس": "resourcepack", "خامات": "resourcepack", "ريسورسباك": "resourcepack",
+    "مودباك": "modpack", "مودباكس": "modpack",
+    "داتاباك": "datapack", "داتاباكس": "datapack",
+}
+
+SECTION_NAME = {"mod": "mods", "shader": "shaders", "resourcepack": "resourcepacks",
+                "modpack": "modpacks", "datapack": "datapacks"}
+
+
+def project_type(text):
+    """The Modrinth project type the query is asking for; mods by default."""
+    for tok in normalise(text).split():
+        t = _strip_article(tok)
+        if t in SECTIONS:
+            return SECTIONS[t]
+    return "mod"
