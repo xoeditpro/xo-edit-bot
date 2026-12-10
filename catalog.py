@@ -18,6 +18,7 @@ import config
 import i18n
 import translate
 import keyboards
+import mcpack
 import modrinth
 
 log = logging.getLogger("craftmods.catalog")
