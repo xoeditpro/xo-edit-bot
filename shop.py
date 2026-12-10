@@ -266,7 +266,7 @@ def _deliver(chat_id, version, loader, style, charge):
                             f"{mcpack.LOADER_LABEL.get(loader, loader)}\n"
                             "فك الضغط واتبع README-AR.txt")
         engine.send_jar(chat_id, path, "سيرفر جاهز 🖥 " + style_ar)
-        _mark(charge, "delivered", file=os.path.basename(path))
+        _mark(charge, "delivered", delivered=True, file=os.path.basename(path))
         log.info("[pay] delivered charge=%s file=%s", charge, os.path.basename(path))
     except mcpack.PackError as e:
         _mark(charge, "failed", reason=str(e)[:200])
@@ -296,7 +296,7 @@ async def refund(message: Message):
         ok = await message.bot.refund_star_payment(user_id=int(user_id),
                                                    telegram_payment_charge_id=charge)
         await message.answer(f"الاسترجاع اتنفذ ✅ ({'ok' if ok else 'no'})\n{user_id} · {charge}")
-        _mark(charge, "refunded", user_id=user_id, ok=bool(ok))
+        _mark(charge, "refunded", refunded=True, user_id=user_id, ok=bool(ok))
         log.info("[pay] refund %s %s -> %s", user_id, charge, ok)
     except Exception as e:
         await message.answer(f"الاسترجاع فشل: {type(e).__name__}: {e}")
@@ -334,6 +334,8 @@ async def orders(message: Message):
         await message.answer(f"مش قادر أقرأ سجل النجوم: {type(e).__name__}: {e}")
         return
     txs = getattr(res, "transactions", res) or []
+    if not isinstance(txs, (list, tuple)):
+        txs = []
     state = _state()
     lines = ["<b>سجل نجوم تيليجرام</b>", f"عدد العمليات: {len(txs)}"]
     missing = 0
@@ -359,7 +361,7 @@ async def undelivered(message: Message):
         await message.answer(i18n.t(message.chat.id, "admin_only"))
         return
     state = _state()
-    rows = [c for c, v in state.items() if v.get("payload") and not v.get("delivered")]
+    rows = [c for c, v in state.items() if v.get("payload") and not v.get("delivered") and not v.get("refunded")]
     if not rows:
         await message.answer("مفيش طلبات مدفوعة من غير تسليم ✅")
         return
