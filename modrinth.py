@@ -50,14 +50,25 @@ async def _get(url, params=None):
             await asyncio.sleep(1.5 * (attempt + 1))
 
 
-async def search(project_type, query="", offset=0, limit=6, sort="downloads"):
+async def search(project_type, query="", offset=0, limit=6, sort="downloads",
+                 game_version=None):
     facets = [[f"project_type:{project_type}"]]
+    if game_version:
+        facets.append([f"versions:{game_version}"])
     params = {"limit": limit, "offset": offset, "index": sort, "facets": json.dumps(facets)}
     if query:
         params["query"] = query
         params["index"] = "relevance"
     data = await _get(f"{API}/search", params)
     return (data or {}).get("hits", []), (data or {}).get("total_hits", 0)
+
+
+async def game_versions():
+    """Minecraft Java versions Modrinth knows, newest release first."""
+    data = await _get(f"{API}/tag/game_version") or []
+    rows = [v for v in data if v.get("version_type") == "release"]
+    rows.sort(key=lambda v: v.get("date") or "", reverse=True)
+    return [v["version"] for v in rows if v.get("version")]
 
 
 async def search_facets(facet_groups, index="downloads", offset=0, limit=6):
