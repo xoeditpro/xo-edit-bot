@@ -1,5 +1,7 @@
 """Section browsing, paging, item pages and search, all backed by Modrinth."""
 import html
+import logging
+import time
 import math
 import os
 import shutil
@@ -17,6 +19,8 @@ import i18n
 import translate
 import keyboards
 import modrinth
+
+log = logging.getLogger("craftmods.catalog")
 
 router = Router()
 
@@ -145,11 +149,23 @@ async def open_section(cq: CallbackQuery):
 async def open_item(cq: CallbackQuery):
     _, project_id, section, page = cq.data.split(":")
     chat_id = cq.message.chat.id
-    proj = await modrinth.project(project_id)
-    if not proj:
-        await cq.answer(i18n.t(chat_id, "no_results"), show_alert=True)
+    # Answer first: the spinner must stop before any network work, or a cold
+    # start makes the button look dead.
+    t0 = time.time()
+    await _ack(cq)
+    ack_ms = (time.time() - t0) * 1000
+    try:
+        proj = await modrinth.project(project_id)
+        vers = await modrinth.versions(project_id, limit=3) if proj else []
+    except Exception as e:
+        log.info("[item] fetch failed %s: %s", type(e).__name__, str(e)[:80])
+        await cq.message.answer(i18n.t(chat_id, "fetch_failed"))
         return
-    vers = await modrinth.versions(project_id, limit=3)
+    log.info("[item] ack=%.0fms fetch=%.0fms project=%s",
+             ack_ms, (time.time() - t0) * 1000, project_id)
+    if not proj:
+        await cq.message.answer(i18n.t(chat_id, "no_results"))
+        return
     # Everything from Modrinth is escaped: the messages are sent with HTML
     # parse mode, so a stray < or & in a title or description would make
     # Telegram reject the message instead of showing it.
@@ -188,7 +204,6 @@ async def open_item(cq: CallbackQuery):
     kb = keyboards.InlineKeyboardMarkup(inline_keyboard=rows)
     text = "\n".join(lines)
     icon = proj.get("icon_url")
-    await _ack(cq)
     if icon:
         try:
             await cq.message.answer_photo(icon, caption=text[:1000], reply_markup=kb)
@@ -251,20 +266,30 @@ async def send_file(cq: CallbackQuery):
     """Send the real file for one mod, with the mod's own filename."""
     _, project_id, section, page = cq.data.split(":")
     chat_id = cq.message.chat.id
-    vers = await modrinth.versions(project_id, limit=1)
+    t0 = time.time()
+    await _ack(cq)
+    ack_ms = (time.time() - t0) * 1000
+    try:
+        vers = await modrinth.versions(project_id, limit=1)
+    except Exception as e:
+        log.info("[dl] versions failed %s: %s", type(e).__name__, str(e)[:80])
+        await cq.message.answer(i18n.t(chat_id, "fetch_failed"))
+        return
     if not vers:
-        await cq.answer(i18n.t(chat_id, "no_results"), show_alert=True)
+        await cq.message.answer(i18n.t(chat_id, "no_results"))
         return
     version = vers[0]
     f = modrinth.primary_file(version)
     if not f:
-        await cq.answer(i18n.t(chat_id, "no_results"), show_alert=True)
+        await cq.message.answer(i18n.t(chat_id, "no_results"))
         return
     size = f.get("size") or 0
     if size > 45 * 1024 * 1024:
-        await cq.answer(i18n.t(chat_id, "too_big", mb=round(size / 1e6)), show_alert=True)
+        await cq.message.answer(i18n.t(chat_id, "too_big", mb=round(size / 1e6)))
         return
-    await cq.answer(i18n.t(chat_id, "sending_file"))
+    # One short Arabic line so the tap visibly did something, replaced when the
+    # file lands instead of leaving a spinner or a dead button.
+    progress = await cq.message.answer(i18n.t(chat_id, "sending_file"))
     name = f.get("filename") or os.path.basename(f["url"])
     workdir = os.path.join(config.DATA_DIR, f"dl-{uuid.uuid4().hex}")
     os.makedirs(workdir, exist_ok=True)
@@ -277,7 +302,17 @@ async def send_file(cq: CallbackQuery):
         vnum = html.escape(str(version.get("version_number", ""))[:60])
         caption = f"{title} · {vnum}\n{gv}\n{html.escape(name[:200])}"
         await cq.message.answer_document(FSInputFile(dest, filename=name), caption=caption)
-    except Exception:
-        await cq.message.answer(i18n.t(chat_id, "send_failed"))
+        log.info("[dl] ack=%.0fms total=%.0fms file=%s bytes=%s",
+                 ack_ms, (time.time() - t0) * 1000, name, size)
+        try:
+            await progress.delete()
+        except Exception:
+            pass
+    except Exception as e:
+        log.info("[dl] failed %s: %s", type(e).__name__, str(e)[:80])
+        try:
+            await progress.edit_text(i18n.t(chat_id, "send_failed"))
+        except Exception:
+            await cq.message.answer(i18n.t(chat_id, "send_failed"))
     finally:
         shutil.rmtree(workdir, ignore_errors=True)
