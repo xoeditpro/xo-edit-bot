@@ -51,8 +51,17 @@ PAYSUPPORT = (
 
 
 def _kb(rows):
-    return InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text=t, callback_data=c) for t, c in row] for row in rows])
+    """Rows are (text, callback_data) or (text, callback_data, style). Style is
+    Telegram's own button colour: primary blue, success green, danger red."""
+    out = []
+    for row in rows:
+        line = []
+        for btn in row:
+            text, cb = btn[0], btn[1]
+            style = btn[2] if len(btn) > 2 else None
+            line.append(InlineKeyboardButton(text=text, callback_data=cb, style=style))
+        out.append(line)
+    return InlineKeyboardMarkup(inline_keyboard=out)
 
 
 def _order_note(order):
@@ -183,7 +192,7 @@ async def server_style(cq: CallbackQuery):
             "• ملف نصي فيه اللودر والنسخة المطلوبة\n"
             "• دليل تشغيل عربي قصير\n")
     text += f"\nالسعر: {price} نجمة ⭐"
-    rows = [[(f"⭐ اشتري بـ {price} نجمة", f"buy:{version}:{loader}:{style}")],
+    rows = [[(f"⭐ اشتري بـ {price} نجمة", f"buy:{version}:{loader}:{style}", "success")],
             [("🔙 رجوع", "srv:back")]]
     await cq.answer()
     await cq.message.edit_text(text, reply_markup=_kb(rows))
