@@ -123,7 +123,11 @@ async def open_section(cq: CallbackQuery):
     lines = [f"<b>{i18n.t(chat_id, f'sec_{section}')}</b>\n"]
     ars = await _summaries(chat_id, hits)
     for i, hit in enumerate(hits):
-        lines.append(modrinth.item_line(hit, page * size + i + 1, ar=ars[i]))
+        # Telegram rejects anything past 4,096 characters, so a long page keeps
+        # every line short instead of dropping items.
+        desc_chars = 160 if size <= 10 else max(40, 3400 // size - 50)
+        lines.append(modrinth.item_line(hit, page * size + i + 1, ar=ars[i],
+                                        desc_chars=desc_chars))
     # The total is always shown, thousands separated, so a complete section can
     # never look short. The page count is added only while it stays readable.
     total_fmt = f"{total:,}"
