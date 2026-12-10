@@ -38,10 +38,28 @@ def list_page(chat_id, section, page, pages):
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
 
+# One plain emoji per section, so a list stays scannable. Plain emoji render
+# for everyone; custom emoji ids would need Premium or a Fragment username.
+SECTION_EMOJI = {
+    "mods": "⛏️",
+    "resourcepacks": "🧰",
+    "shaders": "✨",
+    "datapacks": "🗺️",
+    "modpacks": "📦",
+    "addons": "🐉",
+    "skins": "🧍",
+    "maps": "🧭",
+}
+
+
 def items(chat_id, hits, section, page):
+    """Item buttons carry one emoji and a title shortened to keep the width the
+    same as before the emoji was added."""
+    emoji = SECTION_EMOJI.get(section, "")
+    prefix = f"{emoji} " if emoji else ""
     rows = []
-    for i, hit in enumerate(hits):
+    for hit in hits:
         rows.append([InlineKeyboardButton(
-            text=f"{hit.get('title', '')[:48]}",
+            text=f"{prefix}{hit.get('title', '')[:40]}",
             callback_data=f"item:{hit['project_id']}:{section}:{page}")])
     return rows
