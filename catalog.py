@@ -20,6 +20,16 @@ import modrinth
 
 router = Router()
 
+
+async def _ack(cq, *a, **kw):
+    """Answer the tap, but never let a stale one stop the page: on a cold start
+    Telegram answers "query is too old" and the exception used to kill the
+    handler before anything was drawn."""
+    try:
+        await cq.answer(*a, **kw)
+    except Exception:
+        pass
+
 EMPTY = {"maps": "empty_maps", "skins": "empty_skins", "addons": "addons"}
 
 
@@ -78,7 +88,7 @@ async def help_cmd(message: Message):
 
 @router.callback_query(F.data == "menu")
 async def back_to_menu(cq: CallbackQuery):
-    await cq.answer()
+    await _ack(cq)
     chat_id = cq.message.chat.id
     await _show(cq, i18n.t(chat_id, "menu"), keyboards.main_menu(chat_id))
 
@@ -97,29 +107,30 @@ async def open_section(cq: CallbackQuery):
     page = int(page)
     chat_id = cq.message.chat.id
     if section in EMPTY:
-        await cq.answer()
+        await _ack(cq)
         await _show(cq, i18n.t(chat_id, EMPTY[section]),
                     keyboards.list_page(chat_id, section, 0, 1))
         return
     project_type = modrinth.SECTIONS[section]
-    await cq.answer(i18n.t(chat_id, "building"))
-    hits, total = await modrinth.search(project_type, offset=page * 6, limit=6)
+    await _ack(cq, i18n.t(chat_id, "building"))
+    size = config.PAGE
+    hits, total = await modrinth.search(project_type, offset=page * size, limit=size)
     if not hits:
         await _show(cq, i18n.t(chat_id, "no_results"),
                     keyboards.list_page(chat_id, section, 0, 1))
         return
-    pages = _pages(total, 6)
+    pages = _pages(total, size)
     lines = [f"<b>{i18n.t(chat_id, f'sec_{section}')}</b>\n"]
     ars = await _summaries(chat_id, hits)
     for i, hit in enumerate(hits):
-        lines.append(modrinth.item_line(hit, page * 6 + i + 1, ar=ars[i]))
-    # 80,568 results is 13,428 pages; printing that reads like a stray counter.
-    # Show the page and the result count, and the page total only when it is small.
+        lines.append(modrinth.item_line(hit, page * size + i + 1, ar=ars[i]))
+    # The total is always shown, thousands separated, so a complete section can
+    # never look short. The page count is added only while it stays readable.
     total_fmt = f"{total:,}"
     if pages > 999:
         lines.append("\n" + i18n.t(chat_id, "page_of_short", page=page + 1, total=total_fmt))
     else:
-        lines.append("\n" + i18n.t(chat_id, "page_of", page=page + 1, pages=pages, total=total_fmt))
+        lines.append("\n" + i18n.t(chat_id, "page_of", page=page + 1, pages=f"{pages:,}", total=total_fmt))
     rows = keyboards.items(chat_id, hits, section, page)
     kb = keyboards.list_page(chat_id, section, page, pages)
     kb.inline_keyboard = rows + kb.inline_keyboard
@@ -173,7 +184,7 @@ async def open_item(cq: CallbackQuery):
     kb = keyboards.InlineKeyboardMarkup(inline_keyboard=rows)
     text = "\n".join(lines)
     icon = proj.get("icon_url")
-    await cq.answer()
+    await _ack(cq)
     if icon:
         try:
             await cq.message.answer_photo(icon, caption=text[:1000], reply_markup=kb)
@@ -191,7 +202,7 @@ async def open_item(cq: CallbackQuery):
 async def ask_search(cq: CallbackQuery, state: FSMContext):
     await state.set_state(Search.query)
     chat_id = cq.message.chat.id
-    await cq.answer()
+    await _ack(cq)
     await _show(cq, i18n.t(chat_id, "ask_search"),
                 keyboards.list_page(chat_id, "mods", 0, 1))
 
@@ -216,7 +227,7 @@ async def run_search(message: Message, query):
     chat_id = message.chat.id
     if not query:
         return
-    hits, total = await modrinth.search("mod", query=query, limit=6)
+    hits, total = await modrinth.search("mod", query=query, limit=config.PAGE)
     if not hits:
         await message.answer(i18n.t(chat_id, "no_results"))
         return
