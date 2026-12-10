@@ -148,11 +148,13 @@ async def open_item(cq: CallbackQuery):
     lines = [f"<b>{html.escape((proj.get('title') or '').strip())}</b>",
              f"<i>{html.escape((ar_desc or raw_desc)[:220])}</i>", ""]
     if proj.get("categories"):
-        lines.append("🏷 " + html.escape(", ".join(proj["categories"][:6])))
+        lines.append("🏷 " + html.escape(", ".join(
+            i18n.category(chat_id, c) for c in proj["categories"][:6])))
     lines.append(f"⬇️ {proj.get('downloads', 0):,}")
     for v in vers[:3]:
         gv = html.escape(", ".join(v.get("game_versions", [])[-3:]))
-        ld = html.escape(", ".join(v.get("loaders", [])))
+        ld = html.escape(", ".join(mcpack.LOADER_LABEL.get(x.lower(), x)
+                                   for x in v.get("loaders", [])))
         lines.append(f"• {html.escape(str(v.get('version_number', '')))} — {gv} — {ld}")
     rows = []
     if vers:
