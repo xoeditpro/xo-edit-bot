@@ -60,6 +60,14 @@ async def search(project_type, query="", offset=0, limit=6, sort="downloads"):
     return (data or {}).get("hits", []), (data or {}).get("total_hits", 0)
 
 
+async def search_facets(facet_groups, index="downloads", offset=0, limit=6):
+    """Search with explicit facet groups: AND between groups, OR inside one."""
+    params = {"limit": limit, "offset": offset, "index": index,
+              "facets": json.dumps(facet_groups)}
+    data = await _get(f"{API}/search", params)
+    return (data or {}).get("hits", []), (data or {}).get("total_hits", 0)
+
+
 async def project(project_id):
     return await _get(f"{API}/project/{project_id}")
 
