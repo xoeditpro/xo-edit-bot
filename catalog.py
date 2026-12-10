@@ -26,6 +26,8 @@ import translate
 import keyboards
 import mcpack
 import modrinth
+import premium
+import premium_text as pt
 
 log = logging.getLogger("craftmods.catalog")
 
@@ -314,6 +316,10 @@ async def open_item(cq: CallbackQuery):
     rows.append([keyboards.InlineKeyboardButton(
         text=i18n.t(chat_id, "open_modrinth"),
         url=f"https://modrinth.com/{proj.get('project_type', 'mod')}/{proj.get('slug', '')}")])
+    fav = await premium.fav_has(chat_id, "j", project_id)
+    rows.append([keyboards.InlineKeyboardButton(
+        text=pt.t(chat_id, "pm_fav_del" if fav else "pm_fav_add"),
+        callback_data=f"pf:{'del' if fav else 'add'}:j:{project_id}:{section}")])
     rows.append([keyboards.InlineKeyboardButton(
         text=i18n.t(chat_id, "back"), callback_data=f"sec:{section}:{page}")])
     kb = keyboards.InlineKeyboardMarkup(inline_keyboard=rows)

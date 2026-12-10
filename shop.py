@@ -23,6 +23,7 @@ import config
 import mcpack
 import server_pack
 import i18n
+import premium_ui
 
 router = Router()
 log = logging.getLogger("craftmods.shop")
@@ -298,6 +299,11 @@ async def buy(cq: CallbackQuery):
 @router.pre_checkout_query()
 async def pre_checkout(pq: PreCheckoutQuery):
     """Telegram gives us 10 seconds. Answer at once; build nothing here."""
+    # العضوية الدائمة لها مسارها، وبنمررها من هنا لأن الراوتر ده هو اللي شايف
+    # كل pre_checkout_query.
+    if (pq.invoice_payload or "").startswith("prem:"):
+        await premium_ui.pre_checkout(pq)
+        return
     if (pq.invoice_payload or "").startswith(DONATE_PREFIX + ":"):
         if not _donate_open(pq.from_user.id):
             log.info("[donate] blocked checkout user=%s", pq.from_user.id)
@@ -319,6 +325,9 @@ async def paid(message: Message):
     sp = message.successful_payment
     parts = (sp.invoice_payload or "").split(":")
     charge = sp.telegram_payment_charge_id
+    if (sp.invoice_payload or "").startswith("prem:"):
+        await premium_ui.on_paid(message)
+        return
     if (sp.invoice_payload or "").startswith(DONATE_PREFIX + ":"):
         await _record_donation(message, sp, charge)
         return

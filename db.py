@@ -95,6 +95,48 @@ SCHEMA = [
         by_user TEXT
     )""",
     "CREATE INDEX IF NOT EXISTS tl_ticket ON ticket_logs (ticket_id)",
+    """CREATE TABLE IF NOT EXISTS users_memberships (
+        user_id BIGINT PRIMARY KEY,
+        membership_type TEXT NOT NULL,
+        membership_status TEXT NOT NULL,
+        purchase_date TEXT,
+        membership_id TEXT,
+        amount INTEGER,
+        currency TEXT,
+        updated_at TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS payment_orders (
+        order_id TEXT PRIMARY KEY,
+        user_id BIGINT NOT NULL,
+        amount INTEGER,
+        currency TEXT,
+        payment_method TEXT,
+        transaction_reference TEXT,
+        payment_status TEXT NOT NULL,
+        created_at TEXT,
+        reviewed_by TEXT,
+        reviewed_at TEXT,
+        note TEXT
+    )""",
+    "CREATE INDEX IF NOT EXISTS po_ref ON payment_orders (transaction_reference)",
+    "CREATE INDEX IF NOT EXISTS po_status ON payment_orders (payment_status)",
+    """CREATE TABLE IF NOT EXISTS membership_logs (
+        id TEXT PRIMARY KEY,
+        user_id BIGINT,
+        action TEXT,
+        admin_id TEXT,
+        reason TEXT,
+        created_at TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS user_favorites (
+        chat_id BIGINT NOT NULL,
+        kind TEXT NOT NULL,
+        item_id TEXT NOT NULL,
+        title TEXT,
+        extra TEXT,
+        created_at TEXT,
+        PRIMARY KEY (chat_id, kind, item_id)
+    )""",
 ]
 
 _pg_schema = [s.replace("BIGINT PRIMARY KEY", "BIGSERIAL PRIMARY KEY") for s in SCHEMA]

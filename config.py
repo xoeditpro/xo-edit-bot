@@ -20,6 +20,20 @@ DATABASE_URL = os.environ.get("DATABASE_URL", "").strip() or (
 
 PAGE = 10         # items per page, search included
 
+# --- Premium Lifetime ---
+# سعر العضوية بالنجوم، مرة واحدة. صفر يعني السعر لسه ما اتحددش ومفيش فاتورة.
+PREMIUM_PRICE_STARS = int(os.environ.get("PREMIUM_PRICE_STARS", "0") or "0")
+# التحويل اليدوي بيفتح بس لو المفتاح ده مفتوح والتعليمات مكتوبة تحت.
+PREMIUM_MANUAL_ENABLED = (os.environ.get("PREMIUM_MANUAL_ENABLED", "").strip().lower()
+                          in ("1", "true", "yes", "on"))
+PREMIUM_MANUAL_NOTE = os.environ.get("PREMIUM_MANUAL_NOTE", "").strip()
+# المفضلة: المجاني قليل، Premium أكبر.
+PREMIUM_FAVORITES = int(os.environ.get("PREMIUM_FAVORITES", "200") or "200")
+# المساعد الذكي: مقفول افتراضيًا ولسه مش مبني. المفتاح بيتقرا من البيئة بس.
+PREMIUM_AI_ENABLED = (os.environ.get("PREMIUM_AI_ENABLED", "").strip().lower()
+                      in ("1", "true", "yes", "on"))
+PREMIUM_AI_KEY = os.environ.get("PREMIUM_AI_KEY", "").strip()
+
 # --- سيرفر جاهز (Telegram Stars) ---
 # Price in Stars, read from the environment so it changes without a deploy.
 SERVER_PRICE_STARS = int(os.environ.get("SERVER_PRICE_STARS", "10") or "10")

@@ -20,6 +20,8 @@ import onboard
 import prefs
 import pack
 import shop
+import premium_ui
+import premium_admin
 import ticket_admin
 import ticket_flow
 import translate
@@ -48,6 +50,8 @@ async def main():
     dp.include_router(onboard.router)
     dp.include_router(bedrock.router)
     dp.include_router(shop.router)
+    dp.include_router(premium_ui.router)
+    dp.include_router(premium_admin.router)
     dp.include_router(ticket_flow.router)
     dp.include_router(ticket_admin.router)
     dp.include_router(catalog.router)

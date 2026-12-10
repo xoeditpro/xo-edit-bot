@@ -3,6 +3,7 @@ from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 
 import config
 import i18n
+import premium_text as pt
 import prefs
 import tickets
 
@@ -30,11 +31,17 @@ def main_menu(chat_id):
                      InlineKeyboardButton(text="🌐 AR/EN", callback_data="lang:toggle")])
         rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "tk_menu_button"),
                                           callback_data="tkm:open")])
+        rows.append([InlineKeyboardButton(text=pt.t(chat_id, "pm_menu"),
+                                          callback_data="pm:home", style="success")])
+        rows.append([InlineKeyboardButton(text=pt.t(chat_id, "pm_fav"),
+                                          callback_data="pm:fav")])
         rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "my_choice"),
                                           callback_data="onb:start")])
         if int(chat_id) == int(config.ADMIN_ID):
             rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "adm_panel_button"),
                                               callback_data="adm:panel")])
+            rows.append([InlineKeyboardButton(text="👑 إدارة الاشتراكات",
+                                              callback_data="pma:panel")])
         return InlineKeyboardMarkup(inline_keyboard=rows)
     return _java_menu(chat_id)
 
@@ -56,10 +63,14 @@ def _java_menu(chat_id):
                  InlineKeyboardButton(text="🌐 AR/EN", callback_data="lang:toggle")])
     rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "tk_menu_button"),
                                       callback_data="tkm:open")])
+    rows.append([InlineKeyboardButton(text=pt.t(chat_id, "pm_menu"),
+                                      callback_data="pm:home", style="success")])
+    rows.append([InlineKeyboardButton(text=pt.t(chat_id, "pm_fav"), callback_data="pm:fav")])
     rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "my_choice"), callback_data="onb:start")])
     if int(chat_id) == int(config.ADMIN_ID):
         rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "adm_panel_button"),
                                           callback_data="adm:panel")])
+        rows.append([InlineKeyboardButton(text="👑 إدارة الاشتراكات", callback_data="pma:panel")])
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
 

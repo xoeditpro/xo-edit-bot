@@ -10,6 +10,8 @@ from aiogram.types import CallbackQuery, FSInputFile, InlineKeyboardButton, Inli
 import config
 import curseforge
 import i18n
+import premium
+import premium_text as pt
 import translate
 
 log = logging.getLogger("craftmods.bedrock")
@@ -170,6 +172,10 @@ async def open_item(cq: CallbackQuery):
     url = item.get("links", {}).get("websiteUrl")
     if url:
         rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "open_curseforge"), url=url)])
+    fav = await premium.fav_has(chat_id, "b", mod_id)
+    rows.append([InlineKeyboardButton(
+        text=pt.t(chat_id, "pm_fav_del" if fav else "pm_fav_add"),
+        callback_data=f"pf:{'del' if fav else 'add'}:b:{mod_id}")])
     rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "back"),
                                       callback_data=f"bsec:{_section_of(item)}:0")])
     log.info("[bitem] id=%s file=%s", mod_id, (f or {}).get("fileName"))
