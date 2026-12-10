@@ -93,8 +93,7 @@ async def start(message: Message):
     log.info("[start] chat=%s edition=%s version=%s", chat_id, p.get("edition"), p.get("version"))
     await message.answer(i18n.t(chat_id, "welcome"))
     if p.get("edition") == "bedrock":
-        await message.answer(i18n.t(chat_id, "bedrock_soon"),
-                             reply_markup=keyboards.bedrock_soon(chat_id))
+        await message.answer(i18n.t(chat_id, "menu"), reply_markup=keyboards.main_menu(chat_id))
         return
     if not p.get("edition") or not p.get("version"):
         await onboard.begin(message, chat_id)
@@ -134,7 +133,7 @@ async def open_section(cq: CallbackQuery):
         return
     if prefs.edition(chat_id) == "bedrock":
         await _ack(cq)
-        await _show(cq, i18n.t(chat_id, "bedrock_soon"), keyboards.bedrock_soon(chat_id))
+        await _show(cq, i18n.t(chat_id, "menu"), keyboards.main_menu(chat_id))
         return
     project_type = modrinth.SECTIONS[section]
     await _ack(cq, i18n.t(chat_id, "building"))
