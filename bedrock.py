@@ -24,7 +24,11 @@ def _pages(total, size):
 
 
 def _ack(cq, text=None):
-    return cq.answer(text) if text else cq.answer()
+    """Answer the tap first, but never let a stale tap stop the work."""
+    try:
+        return cq.answer(text) if text else cq.answer()
+    except Exception:
+        return None
 
 
 async def _show(cq, text, kb, preview=False):
