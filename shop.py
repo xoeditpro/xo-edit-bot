@@ -53,6 +53,16 @@ PAYSUPPORT = (
 )
 
 
+async def _ack(cq, *a, **kw):
+    """Answer the tap, but never let a stale callback query stop the flow: an
+    old button tap answers with "query is too old" and the invoice would never
+    be sent."""
+    try:
+        await cq.answer(*a, **kw)
+    except Exception as e:
+        log.info("[tap] answer failed: %s", type(e).__name__)
+
+
 def _kb(rows):
     """Rows are (text, callback_data) or (text, callback_data, style). Style is
     Telegram's own button colour: primary blue, success green, danger red."""
@@ -140,7 +150,7 @@ DONATE_TEXT = ("<b>ادعم البوت ❤️</b>\n\n"
 
 @router.callback_query(F.data == "donate")
 async def donate(cq: CallbackQuery):
-    await cq.answer()
+    await _ack(cq)
     rows = [[(f"⭐ {a} نجمة", f"don:{a}")] for a in DONATE_AMOUNTS]
     rows.append([("🔙 رجوع", "menu")])
     await cq.message.edit_text(DONATE_TEXT, reply_markup=_kb(rows))
@@ -154,9 +164,9 @@ async def donate_amount(cq: CallbackQuery):
         await cq.answer("مبلغ غير معروف", show_alert=True)
         return
     if amount not in DONATE_AMOUNTS:
-        await cq.answer("مبلغ غير معروف", show_alert=True)
+        await _ack(cq, "مبلغ غير معروف", show_alert=True)
         return
-    await cq.answer()
+    await _ack(cq)
     await cq.bot.send_invoice(
         chat_id=cq.message.chat.id,
         title="دعم CraftMods",
@@ -254,7 +264,7 @@ async def buy(cq: CallbackQuery):
     _, version, loader, style = cq.data.split(":")
     style_ar = mcpack.STYLES[style]["ar"]
     payload = f"{PAYLOAD_PREFIX}:{version}:{loader}:{style}:{uuid.uuid4().hex[:12]}"
-    await cq.answer()
+    await _ack(cq)
     await cq.bot.send_invoice(
         chat_id=cq.message.chat.id,
         title=f"سيرفر جاهز · {style_ar}",
