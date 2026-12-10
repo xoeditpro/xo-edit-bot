@@ -1,0 +1,3300 @@
+rYFfh55l|BVSF|bvsf|shader
+WUot79rk|Pyvtron VX|pyvtron-vx|shader
+sAZ9WsJP|Cursed Fog|cursed-fog|shader
+OlFHJKqo|NMS - Normal Map Shaders|nms-normal-map-shaders|shader
+7FjF4us6|Stracciatella Shaders|stracciatella-shaders|shader
+19x3Exzi|Croakma-keys|croakma-keys|resourcepack
+D8HOJ4zh|Applied Botanics Addon PT-BR Translation (Unofficial)|applied-botanics-addon-pt-br-translation-unofficial|resourcepack
+CjjJQ9zg|DMS - Depth Map Shaders|dms-depth-map-shaders|shader
+EpUUYS1f|Fullbright+ Shaders|fullbright-shaders|shader
+CpA767Rl|Transparent GUI and HUD|transparent-gui-and-hud|resourcepack
+IDWIdXwS|VM Chinese Mods Translation|vmct|resourcepack
+sC1oZTSS|Monophonic Shaderpack|monophonic-shaderpack|shader
+Dah9yFTO|PvP Scroutopia|pvp|resourcepack
+jyZfZovk|Enhanced Flower Pots|enhanced-flower-pots|resourcepack
+EJtEdO0N|Cute Pumpkin|cute-pumpkin|resourcepack
+WKUNVKG7|[HTP] YUNG's Better End Island | Spanish Translation Pa|htp-yungs-better-end-island-fabric-spanish-translation-pa|resourcepack
+YU49BElv|Daybreak Shader|daybreak-shader|shader
+R6NEzAwj|Complementary Shaders - Unbound|complementary-unbound|shader
+XaonJnsc|CTR VCR|ctrvcr|shader
+wPjAoRh5|Vanilla Advanced|vanilla-advanced|shader
+J9zXRbF4|Drodi's Illagers|drodis-illagers|resourcepack
+zf7q9mVY|Dirt RT|dirt-rt|mod
+XK75twAh|Thunder's Motion Blur|thunders-mb|shader
+8262nqZo|Mace Fusion|mace-fusion|resourcepack
+CTAstxQN|Visual Enchantments|visual-enchantments|resourcepack
+fElkGrVd|Hex's Default Shaders Rewrite|hexlightsimulationproject|shader
+r0nZtcNz|Foxy shader|foxyshader|shader
+ZvMtQlho|Bliss Shaders|bliss-shader|shader
+xxkiDqLq|Fluffy Fancy Clouds|fluffy-fancy-clouds|resourcepack
+tWoWOrgw|End's Delight PT-BR Translation (Unofficial)|ends-delight-pt-br-translation-unofficial|resourcepack
+ZuJPfLHp|Aurora Fantasy|aurora-fantasy|shader
+KqTtpEHg|BrighterAccessibility|brighteraccessibility|shader
+Z8vHOw6N|Acid Shaders 1.5|acidshaders15|shader
+OrWwrISO|No Enchant Glint|no-enchant-glint|resourcepack
+NV4Fv1Zc|HyShaders - Horror Edition|hyshaders-horror|shader
+UPLmxEg5|Shadify|shadify|resourcepack
+8VQ6comv|Drodi's Blazes|drodis-blazes|resourcepack
+iCrp3Ew5|Escheridia|escheridia|shader
+phXiwU8q|Presence Footsteps: Escape From Tarkov|presence-footsteps-eft|resourcepack
+ejJe3PWf|Outlined Ores|ore-outlines|resourcepack
+9dHuFRY9|Modern Mizuno's|modern-mizunos|resourcepack
+L0iIXINl|(Bee's) Serified Font|serified-font|resourcepack
+dE3Syxsf|Genesis|genesis-shader|shader
+Lhu1mjD6|Sun & Moon Fusion|sun-moon-fusion|resourcepack
+chKtnjkM|BVS - Best Vanilla Shader|bvs|shader
+TZ7II0UR|✏️SketchBound|sketchbound|shader
+7ZutAWfU|Itemed arrows|itemed-arrows|resourcepack
+5FTpbyBl|PSX Shader|psx-shader|shader
+acY2UwwP|Lantern-shader|lantern-shader|shader
+dMP1Fvla|Low Fire 🔥|lower-fire|resourcepack
+ehjwBvuM|The Better Default|the-better-default|shader
+7junW3B9|AVPBR Retextured|avpbr-retextured|resourcepack
+Ov4CTV3r|Prettier Horses x Fresh Animations|prettier-horses-x-fresh-animations|resourcepack
+1BZ68dI8|Pegasus Shaders|pegasus|shader
+wpQSS5ZP|Embrace Pixels|embrace-pixels|resourcepack
+reghUXdy|AstralCore|astralcore|shader
+FqJvCsOH|[HTP] Twigs | Spanish Translation Pack|htp-twigs-spanish-translation-pack|resourcepack
+HPkbgOtW|Anti Aliasing (TAA, FXAA)|anti-aliasing|shader
+ZsT2QmUU|MakeUp - Breezy|makeup-breezy-shaders|shader
+HVnmMxH1|Complementary Shaders - Reimagined|complementary-reimagined|shader
+FNvNBVqt|Wavy Water|waves|resourcepack
+wFLeBRkG|Embellished Stone (Advancements Plaques)|embellished-stone-advancements-plaques|resourcepack
+hgAKxFQg|Aurora's Shaders|auroras-shaders|shader
+70gOBuNk|WEM - White Entities Mask|wem-white-entities-mask|shader
+mXZavX3c|Halloween Mash-up|halloween-mash-up|resourcepack
+68DAChCV|Spring Shaders (Chun)|spring-shaders|shader
+QdBlb8o2|SenpaiSpider 1 Million Texture Pack|senpaispider-1-million-texture-pack|resourcepack
+5taDo0oi|ink-wash-shaderpack|ink-wash-shaderpack|shader
+MdzUEeJ6|Clear Lava and Water|clear-lava-and-water|resourcepack
+lDxmoWUn|Yet Another Glowing Ores Pack|yagop|resourcepack
+3Gc8VoVk|[HTP] Icarus | Spanish Translation Pack|htp-icarus-spanish-translation-pack|resourcepack
+5Wz8MWHt|Vanilla Evolved|vanilla-evolved|resourcepack
+ELggiYJ3|Hellion's Sniffer+ PT-BR Translation|hellions-sniffer-plus-pt-br-translation|resourcepack
+Ycg48pvk|[HTP] Eldritch End | Spanish Translation Pack|htp-eldritch-end-spanish-translation-pack|resourcepack
+kFbEIMmd|Fantasy Texture Pack|fantasy-texture-pack|resourcepack
+AZs0ahDh|Prismarine Shader|prismarine-shader|shader
+PCGR5Y1W|Colourful containers Dark Mode GUI|colourful-containers-dark-mode-gui|resourcepack
+WtQb0tmO|MotionBlur+|motionblur-plus-glacierdevelopment|shader
+cA9fx12o|STONEBORN - Refined Storage|stoneborn-refined-storage|resourcepack
+XT3cdKr8|VHS Overlay|vhs-overlay|shader
+hNGQT69K|Pyvtron Shaders|pyvtron-shaders-official-modrinth|shader
+OT1P0oHO|Stereo's Default+|stereos-default-plus|shader
+B7EQ5sPU|[HTP] Promenade | Spanish Translation Pack|htp-promenade-spanish-translation-pack|resourcepack
+86nejxhw|Rainbow Block Selection Outline|rainbow-block-selection-outline|resourcepack
+J1hTO48G|Create: New Age PT-BR Translation (Unofficial)|create-new-age-pt-br-translation-unofficial|resourcepack
+avWY5vuw|[HTP] Trading Post | Spanish Translation Pack|htp-trading-post-spanish-translation-pack|resourcepack
+Mf4LTdOp|MC Dungeons Weapons PT-BR Translation (Unofficial)|mc-dungeons-weapons-pt-br-translation-unofficial|resourcepack
+tFhYnvyA|Glacier Shaders|glaciershaders|shader
+1CV2AqMb|Fancy End | End Aesthetic Overhaul|fancy-end|resourcepack
+NBY2pe6W|[HTP] YUNG's Better Nether Fortresses | Spanish Transla|htp-yungs-better-nether-fortresses-spanish-transla|resourcepack
+4A1AZFli|DreamLight Shaders|dreamlight-shaders|shader
+4j2IMXWX|Smoother Glowing|smoother-glowing|shader
+CqoL8Aty|BDS - Better Default Shaders|bds-better-default-shaders|shader
+CUC4h0GP|Vanilla Connected Glass|vanilla-connected-glass|resourcepack
+V4WIozaJ|Player Health Indicators|health|resourcepack
+Fn2YDy4Q|Ice and Fire - Visual Rework|ice-and-fire-visual-rework|resourcepack
+1PGegzf5|Overlay’s|overlays|resourcepack
+wu98VK2w|Fox Refreshed:FA|fox-refreshedfa|resourcepack
+pGtnhHLW|[HTP] Magnum Torch | Spanish Translation Pack|htp-magnum-torch-spanish-translation-pack|resourcepack
+DoODk4HD|I Like Vanilla|i-like-vanilla|shader
+XZFdSQKE|Death Knights (RPG Series) PT-BR Translation (Unofficial)|death-knights-rpg-series-pt-br-translation-unofficial|resourcepack
+Q6RQF9Oa|Bloop Shaders|bloop-shaders|shader
+a8nz2nHG|VECTOR|vector|shader
+u69nu00u|Human Era: Villagers & Illagers X Fresh Animations|human-era-villagers-illagers|resourcepack
+zzZOew7P|Cobblemon HUD|cobblemon-hud|resourcepack
+m7MuMYfZ|Cinematic Color Correction|cinematic-color-correction|shader
+D5k8BTVz|Pixel Perfect|pixel-perfect-shaders|shader
+q99xAqhl|[HTP] HandCrafted | Spanish Translation Pack|htp-handcrafted-spanish-translation-pack|resourcepack
+qlcMOAX2|Custom Damage Overlay Color|custom-damage-overlay-color|resourcepack
+aE6ouBYi|TAA Project|taa|shader
+L6A5jvYc|Anti Xray|anti-xray-pack|resourcepack
+8co1yEDN|SCAN|scan|shader
+sd7dfxLs|Remove Damage Overlay|remove-damage-overlay|resourcepack
+91jle0XM|[HTP] Alloy Forgery | Spanish Translation Pack|htp-alloy-forgery-spanish-translation-pack|resourcepack
+YBnDTlbG|Wynncraft Tooltips|wynncraft-tooltips|resourcepack
+Ah4Q0Hhi|ASCII Shader|ascii-shader|shader
+iHC8BZn4|Hysteria Shaders|hysteria-shaders|shader
+HpOC6pyc|Musk Rose Shaders|musk-rose-shaders|shader
+nVlzkEBu|Sound Balancing|sound-balancing|resourcepack
+tLyAc6iV|CRT Shader|crt-shader|shader
+LMIZZNxZ|Super Duper Vanilla|super-duper-vanilla|shader
+APfalZZx|Cobblemon: 3D Pokenavs|cobblemon-3d-pokenavs|resourcepack
+OD8EMbgs|Warped Memory|warpedmemory|shader
+DiGQENDV|Lux V1|lux-v1|shader
+dJ0i9p1N|STONEBORN - Modded Compatibility GUI - SBMC|stoneborn-modded-compatibility-gui|resourcepack
+yhuqxlbn|Simply Upscaled|simply-upscaled|shader
+2euhaJq5|TrueLightFX Lite|truelight-fx-lite|shader
+BkTdFBUU|Pastel Shaders|pastel-shaders|shader
+IyuSNy0h|[HTP] Grass Overhaul | Spanish Translation Pack|htp-grass-overhaul-spanish-translation-pack|resourcepack
+IjeNkkG5|Alternative Rain Sounds|alternative-rain-sounds|resourcepack
+ZhhKu5nT|Convenient Decor PT-BR Translation (Unofficial)|convenient-decor-pt-br-translation-unofficial|resourcepack
+s8ZCVd1a|Eclipse|eclipseshaders|shader
+kih5VmNo|Lethal Shaders|lethal-shaders|shader
+w8N6pbsN|OPAL Shaders|opal-shaders|shader
+OvPFpJjO|OpenShad|openshad|shader
+EjUbGcrd|Lyrae Shaders|lyrae-shaders|shader
+vBksb4DB|Relumination|relumination|shader
+NjmqYWiU|Bare Bones x Eating Animation|bare-bones-x-eating-animation|resourcepack
+vNYopNcO|B&W Shader|b-and-w-shader|shader
+6sOj95GW|Bad Apple Shaders|subete-kowasu-no-nara-kuro-ni-nare-old|shader
+IU7pUM86|Legacy Skin Packs|legacy-skin-packs|resourcepack
+qcMw3mB6|Mellow 2.O|mellowedited|shader
+BuUSGd4X|Loé's Night Vision|loesnightvision|shader
+gGrRQIse|Trailer Shaders|trailershaders|shader
+PYhc7nNa|Exposa Shaders|exposa-shaders|shader
+M8LIx21K|PSX Shader NB|psx-shader-nb|shader
+UuwCHIS3|LIGHT Shaders|light-shaders|shader
+8GunilxB|Eclectic Trove (Legendary Tooltips)|eclectic-trove-legendary-tooltips|resourcepack
+T47axCaB|[HTP] Oxidized | Spanish Translation Pack|htp-oxidized-spanish-translation-pack|resourcepack
+LypdYQ63|Amethyst Shaders|amethyst-shaders|shader
+Zh8BOL1z|Polaris animation for punchy（北极星）|polaris-animation-for-punchy|resourcepack
+zd8k78Da|[HTP] Windchimes | Spanish Translation Pack|htp-windchimes-spanish-translation-pack|resourcepack
+MEunhccg|Night Vision Fix|night-vision-fix|resourcepack
+7v7VBLD0|For the real potatoes|for-the-real-potatoes|shader
+kmwfVOoi|Rethinking Voxels|rethinking-voxels|shader
+xEItlMn3|Nostalgia Shader|nostalgia-shader|shader
+5AMcQaG0|Hardcore Hearts|hardcore-hearts|resourcepack
+6NnvPzWJ|Builder's QOL Shaders|builders-qol-shaders|shader
+kzD29UaU|AE2 1.20.1 指南汉化 Guide zh_cn|ae2-1.20.1-guide-zh_cn|resourcepack
+vIMJ9yGd|[HTP] MEGA Cells | Spanish Translation Pack|htp-mega-cells-spanish-translation-pack|resourcepack
+EbZaG9u8|Butter Shaders|butter-shaders|shader
+gw2ZB6gB|[HTP] Winterly | Spanish Translation Pack|htp-winterly-spanish-translation-pack|resourcepack
+iSgQYQ4J|Cozy & Light|cozy-light|shader
+dzx2zisP|Cyanide Shaders|cyanide-shaders|shader
+wXgazpCy|Flashlight Shader|flashlight-shader|shader
+7d56XP3l|Raki Kazuki HUD & GUI|raki-kazuki-hud-gui|resourcepack
+r1QqcaUO|Elytra Contrails Resource Pack|elytra-contrails|resourcepack
+wCD3KHxh|RealisCraft JE: Realistic Default Textures|realiscraft-je-realistic-default-textures-1.1.0|resourcepack
+AZUZhdiB|CMS - Cloud Mask Shaders|cms-cloud-mask-shaders|shader
+NPKlYU6I|Krpmon Lite|krpmon-lite|mod
+K8XDv70D|Nwoof's Wynn Shader|nwoofs-wynn-shader|shader
+jbhXFk8s|Optimum Realism|optimum-realism|resourcepack
+6nx7bid1|Cubic Leaves|cubic-leaves|resourcepack
+pE8Ji9UH|Festive Mash-up|festive-mash-up|resourcepack
+MVFwE4xD|Blocky Shader|blocky-shader|shader
+yE1XChcU|Rethoughted Spawn Eggs|rethoughted-spawn-eggs|resourcepack
+5aFJgbak|Motion Blur FX|motion-blur-fx|shader
+eiZKiQ2v|Cartoony|cartoony|shader
+iZBu2k8u|ARTShade|artshade|shader
+gxUihgVw|Emissive Trims|emissive-trims|resourcepack
+xJNabPID|Flashlight Shader|spooky-flashlight-shader|shader
+4Tjpn35e|Realistic Woods|realistic-woods|resourcepack
+vQc67TBa|[HTP] Spellblade And Such | Spanish Translation Pack|htp-spellblade-and-such-spanish-translation-pack|resourcepack
+sxcNUtSO|Brass Age|brass-age|resourcepack
+YIhUcKoq|Beyond Vanilla|beyond-vanilla|shader
+sn2HxtR3|Crystal Vanilla Tweaks|crystal-vanilla-tweaks|resourcepack
+y85bOzUI|[HTP] The Graveyard | Spanish Translation Pack|htp-the-graveyard-spanish-translation-pack|resourcepack
+ZrW0og1b|F8thful|f8thful|resourcepack
+z8EjLYqN|Sildur's Vibrant Shaders|sildurs-vibrant-shaders|shader
+GLbKOZGA|Miasma|miasma|shader
+YvVQg79k|(Bee's) Fluffy Carpets and Wool|fluffy-carpets|resourcepack
+26bFJKVz|Glowing Ores! - Borderful Edition|glowing-ores|resourcepack
+1KNMo6Id|TrueLightFX|truelightfx|shader
+yY9oI7oz|Arc|arc-shader|shader
+hhv0HVoN|Better Archeology PT-BR Translation (Unofficial)|better-archeology-pt-br-translation-unofficial|resourcepack
+ff4JOkSA|xali's Bushy Leaves|xalis-bushy-leaves|resourcepack
+IGWHPfOD|Somber|somber|shader
+HGUpShAA|Optimism-shader|optimism-shader|shader
+Y1r8ca70|Industrial Revolution PT-BR Translation (Unofficial)|industrial-revolution-pt-br-translation-unofficial|resourcepack
+pgzM6RBY|BSL Shaders - Classic|bsl-shaders-classic|shader
+Z45V7lFO|Better Stars|better-stars|resourcepack
+orgtdk9U|GUI Revision|gui-revision|resourcepack
+EQWX2WiO|Insanity Shader|insanity-shader|shader
+IEt3hTCe|Masa Mod Translation Pack|masa-mod-translationpack|resourcepack
+MEwabHnq|Simple Saturation|simple-saturation|shader
+s55p5822|MINIMAL|minimal-shader|shader
+ZhCRyz0a|Tricked Shaders|trickeds-shaders|shader
+l6Uqs2fS|Visual Vibrance|visual-vibrance|shader
+lLqFfGNs|Photon Shaders|photon-shader|shader
+kCPOL2sD|Visible Invisibility|invis|resourcepack
+3tXcbjvK|Blades of Majestica|blades-of-majestica|resourcepack
+Jrz1tFDi|Mini Shaders|minishaders|shader
+ZpBKASR2|xali's Enchanted Books|xalis-enchanted-books|resourcepack
+R4g9Nf07|Roundista - LabPBR|roundista|resourcepack
+fVElstMy|Outline Shader|mc-outline-shader|shader
+RphJSnEs|AstraLex Shaders|astralex|shader
+2jvH1Rcl|Sildur's Enhanced Default Shaders|sildurs-enhanced-default-shaders|shader
+leeLBFjP|[HTP] Tierify | Spanish Translation Pack|htp-tierify-spanish-translation-pack|resourcepack
+GalExSh7|Golden Days Alpha|golden-days-alpha|resourcepack
+kxwHM1hj|MCPT|mcpt|shader
+zbDPwgaP|Fullbright|simple-fullbright|resourcepack
+PgdT4v4a|Glimmer|glimmer-shaders|shader
+424Wbdmo|PSX-Core Shader|psx-core|shader
+9tf9GGch|Villager In A Pack|villager-in-a-pack|resourcepack
+29CObK6J|Coven|coven|resourcepack
+qpA3SxtS|Velocity|velocity-shaders|shader
+secFqfgB|HyShaders - Fantasy Edition|hyshaders-fantasy|shader
+j8vzmojd|Terder's Potato Shader|terders-potato-shader|shader
+hrmO5YH3|Golems Refreshed + Fresh Animations|golems-refreshed-plus-fresh-animations|resourcepack
+LBcosBrl|BetterVanillaBuilding|bettervanillabuilding|resourcepack
+li7SBqe6|NoShader|noshader|shader
+CyrcGmoc|More Totems Of Undying PT-BR Translation (Unofficial)|more-totems-of-undying-pt-br-translation-unofficial|resourcepack
+GEuwLKq2|Raincore|raincore|shader
+GWRThy8E|Luster Shaders|luster-shaders|shader
+hYTZC3GD|Door Tweaks|door-tweaks|resourcepack
+rinvvngy|Clarity|clarityshader|shader
+Fh1aHTZG|Oxidized PT-BR Translation (Unofficial)|oxidized-pt-br-translation-unofficial|resourcepack
+J6L4wSag|Serious Reanimated|serious-reanimated|resourcepack
+5MV64h18|PineShaders|pineshaders|shader
+CjpZFrHx|PVP ZeroX|pvp-zerox|shader
+Kqx96bgP|Energy Shaders Java|energy-shaders-java|shader
+lGNT3tgC|Vulkanite Demo Pack|vulkanite-demo-pack|shader
+Kwfjfn3m|[HTP] Things | Spanish Translation Pack|htp-things-spanish-translation-pack|resourcepack
+iOf04ekT|Vanilla-Plus|vanilla-plus-jaronwqhd|resourcepack
+BUxf36AP|Mellow|mellow|shader
+2cbOUuF5|Sundial Lite|sundial-lite|shader
+BWnGghPW|RetroVision|retrovision|shader
+Cbazxx8l|Deeper and Darker PT-BR Translation (Unofficial)|deeper-and-darker-pt-br-translation-unofficial|resourcepack
+t0C0BbIo|Super Ugly Shaders|super-ugly-shaders|shader
+ch1yZBko|Steadfast|steadfast-shaders|shader
+pBNA8g5m|No Block Break Particles|no-block-break-particles|resourcepack
+dIJpiHDp|Croptopia: Crop 'n' Refresh!|croptopia-croppin-refresh|resourcepack
+hb9BFoPX|Authentic Night Vision|authentic-night-vision|resourcepack
+F6zl5lF8|[HTP] Thaumon | Spanish Translation Pack|htp-thaumon-spanish-translation-pack|resourcepack
+RC7Z2EaZ|Snowimagined|snowimagined|shader
+4swcjcwr|i hate shadows|hateshadows|shader
+3isTNWVr|Cursed View|cursedview|shader
+xM96NJmk|YoFPS|yofps|shader
+38Eu6M9x|EclipseLite|eclipselite|shader
+2bgnTPPG|DepthField|depthfield|shader
+JsMwJ2g4|Compact Font|compact-font|resourcepack
+fUIGNJzN|Vanilish Shaders|vanilish-shaders|shader
+iyoYpBBJ|Fullbright|neofullbright|resourcepack
+bNFqrJXS|CH Motion|ch-motion|shader
+eHcTj0K3|Stoneworks PT-BR Translation (Unofficial)|stoneworks-pt-br-translation-unofficial|resourcepack
+T8okQJ4h|Animated Totem of Undying|animated-totem-of-undying|resourcepack
+8OuMHhPr|2KS|2ks|shader
+IsJZJfNT|Epoch|epoch|shader
+wl6YG9AY|Natural Texture Pack|natural-texture-pack|resourcepack
+jkvjEM8B|Enchantment Outline|enchantment-outline|resourcepack
+8fds9qyj|Amazing Mace 3d|amazing-mace-3d|resourcepack
+LTvf5Tji|E-LITE shaders (MakeUp edit)|lite-shaders|shader
+CiFGzRV9|Vanilletix Shaders|vanilletix|shader
+yhXP52S3|MC VHS|mc-vhs|shader
+EJ1dyMxD|Mello|mello|shader
+W3QK7DQz|VanillAA|vanillaa|shader
+k7um3II4|Glowy Nether Portals|glowy-nether-portals|resourcepack
+xDKPDlxH|white sharp shader|white-sharp-shader|shader
+nVJgBqVj|Animated Ore|animated-ore|resourcepack
+iwEbAN22|SillyWankerShader|sillywankershader|shader
+m9mH4vjB|Phoxel PT|phoxel-pt|shader
+paf0m7bo|Fresh Ores and Ingots|fresh-ores-and-ingots|resourcepack
+rq4lDGdf|Squareful|xekrsquarepattern|resourcepack
+me8t48Yi|Reanimated Blue|reanimated-blue|resourcepack
+dEAKT8y9|Simplicissimus Shader|simplicissimus|shader
+q7ZJZM9e|Retrus|retrus|shader
+BBf2hpDQ|[HTP] MC Dungeons Weapons | Spanish Translation Pack|htp-mc-dungeons-weapons-spanish-translation-pack|resourcepack
+k79JoCCw|Emissive Glowing Ores|emissive-glowing-ores|resourcepack
+tbLy8vol|Shelviety|shelviety|resourcepack
+EQs4Ewl7|Allium Shaders|allium-shaders|shader
+CwaddKq6|Faithless|faithless|resourcepack
+HQSmnXBT|AL's Scorpions & Crabs|als-scorpions-crabs|resourcepack
+Ld8ObFcf|[HTP] Croptopia | Spanish Translation Pack|htp-croptopia-spanish-translation-pack|resourcepack
+BS9T99lD|Shrimple|shrimple|shader
+d84ohPxl|Lymbo Shader|lymboshader|shader
+icIHUe3L|Modern PSX Shaders|modern-psx-shaders|shader
+SWJC4o8x|Enhanced Shulkers x Fresh Animations|enhanced-shulkers-x-fresh-animations|resourcepack
+Wp1eCPRb|[HTP] MC Dungeons Armors | Spanish Translation Pack|htp-mc-dungeons-armors-spanish-translation-pack|resourcepack
+x1ZfjCSo|Baked Potato Shaders|baked-potato-shaders|shader
+hFbSMpp7|[HTP] Archers Expansion (More RPG Classes) | Spanish Translation|htp-archers-expansion-more-rpg-classes-spanish-translation|resourcepack
+8XDLda7G|CobbleTowns|cobbletowns|mod
+hYx5D7nV|Quivers for all - Recipe for Supplementaries Quiver|quivers-for-all|mod
+l2palkeG|Solstice|solstice-shaderpack|shader
+XcwivM4z|Phial|phial|shader
+Uzkg6HgX|Nova Reimagined|nova-reimagined|shader
+sLNjRsFF|Bygone Nether: Soul Stone Recipe | Datapack|bygone-nether-soul-stone-recipe-datapack|mod
+UElGbpna|Archipelago Additions|archipelago-additions|mod
+Q2HFmuJV|Nyctophobia Dread|nyctophobia-dread|mod
+cOY8vlyQ|Simple Shadows|simple-shadows|shader
+bkRolebi|Lumen Shaders|lumen-shaders|shader
+xs8lcts0|[TACZ] Create: Precise Manufacturing|precise-manufacturing|mod
+3W0Dwcrv|Sundial Lite Vivid|sundial-lite-vivid|shader
+xsT9i8EC|DreamFall Shaders|dreamfall-shaders|shader
+a5ESRz6Q|Repurposed Structures - VillagerPlus Compat|repurposed-structures-villagerplus-compat|mod
+GTKLrTzr|Zombie Horror Shader|zombiehorrorshader|shader
+YJgkgKMm|Xaero's Map Server Utils|xaeros-map-server-utils|mod
+UOd0UVtj|Kale's Collection [Cobblemon]|kales-cobblemon-collection|mod
+JKmV3P8J|Pack & White|pack-and-white|resourcepack
+itBxlKsu|Better End Cities (BetterEnd)|better-end-cities-betterend|mod
+KM7gMSY1|Skippy Pearls|skippy-pearls|mod
+bdrFWuuh|Simple Shader One|simple-shader-one|shader
+UF9aO9Ns|Papercraft|pencil|resourcepack
+59ypHk8x|CliffTree|clifftree|mod
+dw4XHa8r|LSD Sshader|lsd-sshader|shader
+FTbFC6tW|CobbleTowns: Continued [Cobblemon 1.6.1]|cobbletowns-continued|mod
+2VmW47Rp|Keep Head Names|keepheadnames|mod
+Xyi9tiKd|Ultimate SHADER  Horror Experience|ultimate-shader-horror-experience|shader
+SLX3kDJq|Lightmap Fixer|lightmap-fixer|shader
+6zr44xnF|Optimize Shader|optimize-shader|shader
+Ncerk8am|Resident Craft|resident-craft|shader
+Gdq5F7ud|GlitchDex - Cobblemon|glitchdex-cobblemon|mod
+DosZdmJF|Jake's Build Tools|jakes-build-tools|mod
+pmts4duk|Vivid Horizon|vividhorizon|shader
+lHkO3e9K|Artifact Protection - Prominence II|artifact-protection-prominence-ii|mod
+tcFb668D|Pholas Shaders|pholas-shaders|shader
+KiFpblnH|Dithered Shader|dithered-shader|shader
+qUbxpIPN|Repurposed Structures - Better Dungeons Compat|repurposed-structures-better-dungeons-compat|mod
+HgWVd3hC|Mystique Shader | UltraFast|mystique-shader-ultrafast|shader
+ovetUegn|VerdantLight Lite|verdantlight-lite|shader
+FKNSGsFd|Spell Enchants for All! - Prominence II|spell-enchants-for-all-prominence-ii|mod
+gEzKZOqB|Daylight Shaders|daylight-shaders|shader
+xdyTyVL5|Dagger Fix|dagger-fix|mod
+cZBxYEz4|Horizon Reimagined|horizon-reimagined|shader
+G7VdAazE|Camellia|camellia-shaders|shader
+IJRcfnAh|Alphabet Soup [Cobblemon]|alphabetsoup|mod
+WI2oOxsx|Better End Portal Shader|better-end-portal-shader|shader
+pWeVnXDz|Light-Shadow|light-shadow|shader
+1OO8szeJ|Alm's Recipe Addons|alms-recipe-addons|mod
+gvVxbJat|VerdantLight|verdantlight|shader
+WGEy5YPg|8-Bit Trial Chambers|8-bit-trial-chambers|resourcepack
+3LJh38ZH|Dark Fantasy Shader|dark-fantasy-shader|shader
+oHnkD7jC|Loot Tweaks For RPG Series - Utility Datapack for Prominence II|loottweaks-for-rpgseries|mod
+u2TfdM5B|Vividness|vividness|shader
+fn1Eae1N|Wisp Shaders|wisp-shaders|shader
+99fE9cOJ|tuvefe aura warp liminal|tuvefe-aura-warp|shader
+W7QXpvVg|Source Engine Water|source-water|shader
+koY7k5E6|cobblemon pokeinsano|pokeinsano|mod
+xAWqMDMo|⚡HyperShader⚡|hypershader|shader
+23uUjG6K|Chroma Lite Shaderpack Realism Low-End|chroma-lite|shader
+Ds9FyUc7|Blooming Biosphere|blooming-biosphere|mod
+aKaN9eOI|Hyperopia|hyperopia|shader
+E6Jwe4Tp|Retro Pixel Shader – NES Style|retro-pixel-shader-nes-style-minecraft|shader
+fAy2eL1J|🌌 AuroraFX — Ultra Lite|aurorafx-ultra-lite|shader
+WD4lLjK2|Luxora Shaders|luxora-shaders|shader
+Cvgers35|Colorblind Swap|colorblind-swap|shader
+zBFIWgg7|Simply Shaded|simply-shaded|shader
+dpiEWPp1|Emissive Twitch Cape|emissive-twitch-cape|resourcepack
+xQChK6dl|Spellblades n Such Unlimited - Temp fix for Prominence II|spellblades-n-such-unlimited-temp-fix|mod
+ln2avam6|Vice Wave|vice-wave|shader
+o8xggQ8S|retroview|retroview|shader
+7GSwMeoa|Scarecrow Obliterator | Datapack|scarecrow-obliterator-datapack|mod
+6izFt5nL|GlamorousSP Shaders|glamoroussp-shaders|shader
+WQ8xE11Z|Repurposed Structures - Better Ocean Monuments Compat|repurposed-structures-better-ocean-monuments-compat|mod
+K4UnZRXi|RSRP|rsrp|resourcepack
+yFRLQ6nx|RealisticLite Shader|realisticlite-shader|shader
+E0OyXto2|Archers Expansion - Balancing Datapack for Prominence II|archers-expansion-balancing-datapack-for-prominence-i|mod
+AYnntS0D|0light1levels15|0light1levels15|resourcepack
+nqelNCPM|MCDA - Lightning Unlimited|mcda-lightning-unlimited|mod
+oZF2GiVu|Color Splash Shaders|colorsplash|shader
+q4kL243P|CobblemonLoot|cobblemonloot|mod
+o3z6MbSg|Super FPS Shader|super-fps-shader-boracore|shader
+MQ9dMBNj|Traveler's Comfort | Datapack|travelers-comfort-datapack|mod
+EhFoAML2|Pigeon's Poke Pack [1.7.0] - Fang and Claw|pigeons-poke-pack|mod
+fK6aflho|Still Life|still-life|mod
+hibU7u6J|Bloody Shaders|bloody-shaders|shader
+ecEGgWOY|Adaptive Outline|adaptiveoutline|shader
+Wfi30LiS|Runic Grimoire Remover | Datapack|runic-grimoire-remover-datapack|mod
+NMsa1Hfr|Solar Reimagined|solar-reimagined|shader
+mNsZrKvy|BoniMons [Cobblemon]|bonimons|mod
+okSXLiG4|RITEG-VHS|ritegvhs|shader
+AoWEEFBh|Make Your Own Shaders|make-your-own-shaders|shader
+O5m5hPLR|B3-PvP|b3-pvp|shader
+uVBAvWbW|PokéCenter PCs (Cobblemon Addon)|pokecenter-pc-cobblemon|mod
+zBlh2VT5|Nadymons3|nadymons3|mod
+SvynK6FG|Snow Default|snow-default|shader
+Dsw6Y8uq|Mythic Upgrades x Advanced Netherite|mythic-upgrades-x-advanced-netherite|mod
+xckXt4M4|Eclipse Lite Cinematic|eclipselitecinematic|shader
+Rosc1kAc|Lumeau|lumeau|shader
+Jqgb3e3H|Autoslabs Compat|autoslabs-compat|mod
+VXl7q2GF|Mist|misty|shader
+mzJo5Nx3|Oak Shaders|oakshaders|shader
+k8XPkDEi|VHS Shader|vhs-shader|shader
+WYMK8lIp|All Mob Heads|amh|mod
+buFZXJqT|Potato+|potatoshaders|shader
+a6rZa9Ed|Chowder|chowder|resourcepack
+yJZFl0Ux|GenoMons [Cobblemon]|genomons|mod
+EwzciLmm|Death Knights - Balacing Datapack for Prominence II: RPG|death-knights-balacing-datapack-for-prominence-ii-rpg|mod
+HXicJkMZ|the Next Shader|the-next-shader|shader
+P32n013L|MoreRecipes [Cobblemon]|morerecipes-cobblemon|mod
+w3xOFTxv|Spell Enchants Expanded - Fix for the RPG Enchants|spell-enchants-expanded|mod
+B1p30FiI|Radical Trainers Badges [Cobblemon]|rct-badges|mod
+IFZoFQQs|Blue's Core Shaders|blues-core-shaders|resourcepack
+2PnKv7fI|Aeon|aeon|shader
+qyN6Pzi8|Dreadlight – Horror Atmosphere Shader|dreadlight-horror-atmosphere-shader|shader
+3rSkAqDn|AuroraRT|aurorart|shader
+ccttKkIm|HyShaders - Vanilla Edition|hyshaders-vanilla-edition|shader
+FQST0Z8M|Glint|glint-shaders|shader
+KP2IZrd5|PokeLoot [Cobblemon]|cobblemon-pokeloot|mod
+CzhygXKy|[COBBLEMON] Eternal Floette|cobblemon-eternal-floette|mod
+B12Teeqk|Planeta Cobblemon Pokémon Pack|planeta-cobblemon-pokemon-pack|mod
+ueSyHBpg|Pumpkin|pumpkin-shaders|shader
+oTF1LJqm|Osh|osh|shader
+NFlNaUBA|qrafty's End Villages|qraftys-end-villages|mod
+ZPlXpCUX|Am I Drunk?|amidrunk|shader
+VUMmIDj7|Contour Shaders|contour-shaders|shader
+dlx4kLtI|Supplementaries Compat|supplementaries-compat|mod
+TiFXQSAQ|MysticMons|mysticmons|mod
+35HkVh9Y|Liminal Shader [LOST]|liminal-shader-lost|shader
+KbqQa0aB|InvertColors-Shader|invertcolors-shader|shader
+9BonL3mf|ISKRA Shaders|iskra|shader
+HMA5ao8U|Simply Swords - All the Smites|simply-swords-all-the-smites|mod
+4rPofmRJ|LowShader|lowshader|shader
+iIUAlvLk|Low Water|low-water|shader
+r1TElRR8|Lightingless|lightingless|shader
+Qan66rZO|Retrofy|retrofy|shader
+cpZziy94|performance shader|performance-shader|shader
+3w9Vewuj|RCT Badges - Cobblemon Pokemon Badges|rct-badges-cobblemonpokemonbadges|mod
+RRiqFGuV|Hardening Catalyst Rebalance | Datapack|hardening-catalyst-rebalance-datapack|mod
+5TWoVsKB|Repurposed Structures - Chef's Delight Compat|repurposed-structures-chefs-delight-compat|mod
+4ETindzX|Breeze Flow Shaders|breezeflow|shader
+yLU7Op2S|Color Palette Switcher|color|resourcepack
+THdWNh20|Paranoia Shader|paranoia-shader|shader
+KOQHPy4R|Oct-Path|oct-path|shader
+8Xv7wkWd|Repurposed Structures - Bygone Nether Compat|repurposed-structures-bygone-nether-compat|mod
+WklzMcfM|LVS — Lite Visual Style (Chocapic13' Shaders edit)|lvs-lite-visual-style|shader
+nshTeIRo|MiniatureXL|miniaturexl|shader
+z0NF17Hp|AuraLite Shaders|auralite-shaders|shader
+ufTCN3P7|Lumenite Shaders|lumenite-shaders|shader
+faMyvA8j|Unique Particle Effects|particle|resourcepack
+TKpehqLE|Dreamers Shaders|dreamers-shaders|shader
+8g4QdJbB|ReVespera VXPT|revesperashader|shader
+cAsbyZ0Z|Loot Tweaks For Artifacts - Utility Datapack for Prominence II|loot-tweaks-for-artifacts-utility-datapack|mod
+HtKjVijx|Roguecraft|rogue-craft|mod
+UEIkxUHB|Liquorice Shaders|liquorice|shader
+suiPCM19|Day Counter 🌞✅|day-counter|mod
+8X1QYHMa|vfx-simple|vfx-simple|shader
+WBR7XASi|LBR-Enhanced|lbr-enhanced|shader
+wz6Mcdq6|Dithering3D|dithering3d|shader
+2x88uc2n|RPG Origins|rpg-origins|mod
+K2Q9LnPH|CobbleCats [cobblemon]|cobble-cats|mod
+sdBzRG7h|TAA-Distant Horizons port|taa-distant-horizons-port|shader
+fw4J9UkQ|Dynamic Light Shader|dynamic-light-shader|shader
+fAs4YK4k|Floodfill Lights|floodfill-lights|resourcepack
+aWXygxuL|Mc Dungeons - All the Smites|mc-dungeons-all-the-smites|mod
+51IsCyp8|XP Coins|xpcoins|resourcepack
+GeGFDVqn|Chunk Tweaks|chunk-tweaks|resourcepack
+ZnmR4oER|True Stars|true-stars|resourcepack
+ceBS0tXc|Demonic Possession|demonic-possession|shader
+Il6bho6B|Nova's Vibrant Lite Shaders|novas-vibrant-lite-shaders|shader
+6FPiJZxx|360W|360w|shader
+ZroHvBI3|VertaLux|vertalux|shader
+gAvG8ZeC|Repurposed Structures - Better Jungle Temples Compat|repurposed-structures-better-jungle-temples|mod
+9PW32iYb|Vivid Visuals|vividvisuals|shader
+gNPj0UDg|Sit Anywhere!|sit-anywhere|mod
+8FqjNKnL|AshiMons [cobblemon]|ashimons|mod
+fRHzjH2w|Vibrant Vanilla Shader|vibrant-vanilla-shader|shader
+8FCAAlLy|Haste|haste|shader
+aDFs6dxg|Spook|spook|resourcepack
+NuMAacDC|Comic Shaders|comic-shaders|shader
+Jqn55RVZ|3D Displacement Test Shader|3d-displacement-test-shader|shader
+nIIpn55X|Dither|dither|shader
+eSqJcTf7|Nolantic Shader|nolantic-shader|shader
+KBmTU8ja|CRT Monochrome Shaderpack|crt-monochrome-shaderpack|shader
+mIcyuS5O|Aberration|aberration-shader|shader
+3eA74PuK|Ultimate Nausea|ultimate-nausea|shader
+MY37GebJ|Black & White|black_and_white|shader
+3z5iC0bj|Tilde|tilde|shader
+7OgRKPcG|FurniCraft|ketkets-furnicraft|mod
+TGOrCOTp|TAA69|taa69|shader
+JZnbMbTm|Bloom|bloom-shader|shader
+qMyruXtk|Event Horizon|event-horizon-shader|shader
+oZ3g4UdZ|The Jewel Pokémon [Cobblemon]|the-jewel-pokmon-cobblemon|mod
+eU5gfXAN|Refrax|refrax|shader
+zBS0rEJM|Gamer Axe Rebalance | Datapack|gamer-axe-rebalance-datapack|mod
+Pt8n1A1B|Quarter|quarter|shader
+WuoFW8TM|Globed|globed|shader
+JX18zgB7|Valentine Shader|valentine|shader
+SCQuqnvO|AxolotlShaders|axolotlshaders|shader
+82uI0waE|Jodek's Mob Heads|mob-heads|mod
+MzbiKkaI|FlowestShaders|flowestshaders|shader
+S8ZCVZOX|Lost Tape Shader|lost-tape-shader|shader
+OHtWyVlA|Aurelia Shaders|aurelia-shaders|shader
+hdiE9YEl|Pixelated Shaders|pixelatedshaders|shader
+OCmyF3Cs|Cinematic Fog|cinematic-fog|shader
+5cFXIUYW|DMS|dms|shader
+pFfnJU82|Nostalgic Crisp|nostalgic-crisp|shader
+txGgplPN|Serie|serie|shader
+7wfGkCoM|Wither Rose|wither-rose|shader
+buyR2SoV|Gray&Black Shader|grayblack-shader|shader
+wHWRlaT7|Tierify - Prominence II Tweaks|tierify-prominence-tweaks|mod
+mWY7sAWV|VHS_Nostalgic|vhs_nostalgic|shader
+JgBImdrF|Found VHS Tapes|found-vhs-tapes|shader
+RI6Zer4m|I Am Not Okay|i-am-not-okay|shader
+FVRDZN4u|Aerosol|aerosol|shader
+xhSIVWgz|Aerial|aerial|shader
+tKZUSGNE|Perry Light|perrylight|shader
+ePaZVJM4|Repurposed Structures - Better Witch Huts Compat|repurposed-structures-better-witch-huts-compat|mod
+EQ0xrqNb|Ink Shader|ink-shader|shader
+qc513Unu|FS shaders|fs-shaders|shader
+uYBHIcV9|Image Shader|image-shader|shader
+5pOVLwOB|Shader_vanilla|shader_vanilla|shader
+6whQ8BR6|Create Energistics - A Recipe Datapack|create-energistics-recipe|mod
+HWoNhM9S|VerdantLight Pro|verdantlight-pro|shader
+cAxNke99|Fisheye Shaders|fisheye-shaders|shader
+68C3Q6ro|Fullsight|fullsight|shader
+XWegyg4H|Droppable Iron Barrels Fix|droppable-iron-barrels-fix|mod
+X5nQ5C2A|Mode 13h: MS-DOSify!|mode-13h|shader
+iTlEw3fM|Acid Shaders Refurbished|acid-shaders-refurbished|shader
+MTiuNKqA|Cartoonikal|cartoonikal|shader
+7D3l5SH1|Blind|blind|shader
+SfXIxvDu|I Want That Back|iwtb|mod
+VoVJ47kN|BlazeandCave's Advancements Pack|blazeandcaves-advancements-pack|mod
+WLkdXnId|Color Cone|colorcone|shader
+YmRYaclX|FreeVibrant Shaders|freevibrant-shaders|shader
+7bGbiPV6|Pokopia Cosmetic Forms [Cobblemon]|pokopia|mod
+g90sV5x4|Extremely Simple Camera Effects|extremely-simple-camera-effects|shader
+lZAfEHRC|More Radical Trainers Localization Pack|mrct-localization|mod
+ouf6KDf2|LackingMons (Discountiniued)|lackingmons|mod
+qCur2p1Q|Principal|principal|shader
+jgYsD3FV|Unbound Visual +|unbound-visual-plus|shader
+AihRqJiY|TNT Timer|tnt-timer|mod
+tKdXmp74|Ultra Realistic PBR Shader Pack|ultra-realistic-pbr-shader-pack|shader
+CUfOpYVR|Repurposed Structures - Bountiful Compat|repurposed-structures-bountiful-compat|mod
+AcfhEPbv|MotionFlow|motionflow|shader
+GboFX9a3|Potato Lite Shader - low performance|potato-lite-shader|shader
+3L2L6sWL|Terratonic|terratonic|mod
+LsKv1oX8|Wright|wright|shader
+Xtpwas3W|Cherry Grove Villages|cherry-villages|mod
+FyekMbZu|Grey Wobbly World|grey-wobbly-world|shader
+nwqZcj5e|FSang18's Heroes|fsang18s-heropack|mod
+ERzpKqiQ|UltraVanilla+|ultravanilla-plus|shader
+atHHwlmX|MES - Biomes O' Plenty Compat Pack|mes-biomes-o-plenty-compat-pack|mod
+QCHzO3Xb|Cobblemon - Ukulele Pichu Addon|cobblemon-ukulele-pichu-addon|mod
+dLucfkDg|Timber|timber-strike|mod
+Qxdz7rmW|Spirity Motion Blur|spirity-motion-blur|shader
+nQxAiEqd|Found Footage|foundfootage|shader
+dcw3Tvz1|Vantage PVP|vantage-pvp|shader
+2P0AV9FE|Liminal Shader|liminal-shader|shader
+vWdu7BRL|Chippa256 shader|mew-chippa256-shader|shader
+8dVpKI8t|FilterLite Shaders|filterlite-shaders|shader
+d6TfTZPu|World Outline|world-outline-shader|shader
+XeTLx0Ts|RAY TRACING POTATO shader|ray-tracing-potato|shader
+JJENX1BH|Atmospheric Shaders - NEW LOGO|atmospheric-shaders|shader
+upmO5OTx|Faentasy Shaders|faentasy-shaders|shader
+in4K1Xj9|Lux V1: BrickCraft Edition|lux-brickcraft-edition|shader
+yID404Mu|Scorched|scorched|mod
+lByWZ69q|LiDAR Visualizer|lidar-visualizer|shader
+UQJ4jjkG|Monkeymons [Cobblemon]|monkeymons|mod
+kj9VuxTY|Serendipity|serendipity-shader|shader
+RS0cg7Op|Aerie Shaders|aerie-shaders|shader
+E4OF11ZZ|TAA-Voxy Port|taa-voxy-port|shader
+tOueorRp|Swirlix and Slurpuff for Cobblemon! [OUTDATED]|cobblemon-swirlix-and-slurpuff|mod
+LvtQEwjR|Sarp Shaders|sarp|shader
+1uFqOdbr|DracoMon [Cobblemon]|dracomon|mod
+lcVBKCo1|ESSENTIALS Shader|essentials-shader|shader
+K5CUBBea|Ascii like shader|ascii-like-shader|shader
+LNkOO2Ya|Malfu Combat Animation|malfu-combat-animation|mod
+GqCH3B4C|BSU Shaders|bsushaders|shader
+xulmd28Q|FancyWind and Waves|fancywind|shader
+TXjuL35L|Outlines [Contours]|outlines-contours|resourcepack
+41qDSipJ|PathMax|pam|shader
+5uUjzXhP|Simple Night Vision|simple-night-vision|mod
+EjgAf5f3|AstralCore v2|astralcorev2|shader
+wFfhUbYQ|Black And White Shaders|black-and-white-shaders|shader
+cKZlPuDG|Zenith's LUT Shader|zeniths-lut-shader|shader
+uWyj4p7w|Lucario Overhaul [Cobblemon 1.6 Compatible]|lucario-overhaul|mod
+Lyan9gn0|Lite Visuals|litemc|shader
+lYp6oiT3|Hydro Reanimodel Pack [Cobblemon]|hydro-reanimodel-pack|mod
+DbCgw2md|Nostalgia Ultra Shader|nostalgia-ultra|shader
+V2kNw0dS|Enchanted Golden Apple Addition|enchanted-golden-apple-addition|mod
+MuKtZfKJ|Ripple Shaders|ripple-shaders|shader
+LHVsUxbi|True Black & White Shader (Grayscale)|true-black-white-shader-grayscale|shader
+Wcgf6vXZ|Lower Clouds|lower-clouds|resourcepack
+9Qe6JYaQ|End Food for Everyone|end-food-for-everyone|mod
+AqkOagyS|Beautify Shaders|beautify-shaders|shader
+lOvsuZF0|silly shaders|silly-shaders|shader
+r80tWUPL|Neon Skylines Shader|neon-skylines-shader|shader
+iK4iV8VO|SMM - Ultra Light Weight Shader|smm-ultra-light-weight-shader|shader
+oRZbVZzh|Farmer's Delight Cutting Compat|farmers-delight-cutting-compat|mod
+5if05xF6|Ascii Text Renderer|ascii|resourcepack
+sGnIENEE|SwiftShade|swiftshade|shader
+mKaYfrOy|Repurposed Structures - Better Desert Temples Compat|repurposed-structures-better-desert-temples-compat|mod
+XYcNKW0i|Eugene's Wealthy Plains Village|eugenes-wealthy-plains-village|mod
+5s4tVLty|RealisticallyOptimized|realisticallyoptimized|shader
+pSjKIOBw|Baseline Shader|baseline-shader|shader
+JDDPVSQl|Soleron|soleron|shader
+k6owQqbu|Legacy Console Edition Shaders|legacy-console-edition-shaders|shader
+W9qgAZfz|Better Babies|better-babies|mod
+3bRj5RLF|Drift POV|drift-pov|shader
+ufgOyMFr|Modern Guns|modern-guns|mod
+4X4NFRB3|Lomborebi Shaders|komorebi-shaders|mod
+gThDVEWq|TOONSHADE|toonshade-mahirglaciar|shader
+b6eOhxbm|VanillaEX Shader|vanilla-extra-shaders|shader
+iITWUwfg|Repurposed Structures - Illager Invasion Compat|repurposed-structures-illager-invasion-compat|mod
+r6gSVPWY|only shadows|only-shadows|shader
+OB25CM3Z|Visual Shaders|visual-shaders|shader
+C8Sy7Xye|🖌️PaintBound|paintbound|shader
+WUalicqi|MagicShader|magicshader|resourcepack
+Keq5OmV7|Better End Cities (Vanilla)|better-end-cities-vanilla|mod
+BAmyLKqy|Dusk|dusk|shader
+xXClL8T5|kogtyv-Towny and Village|kogtyv-tav|mod
+UNlTQZ8V|Sculk Expansion|sculk-expansion|mod
+BXJqEqyQ|Zenith Shaders|zenith-shaders|shader
+4VA1WCa7|LBD Shaders|lbd-shaders|shader
+HdOx2YHC|Emissive Office Cape|emissive-office-cape|resourcepack
+DJ1ZClf3|Dynamic light|dynamic-light|mod
+qGZxwa3O|Cobblemon fast mounts|cobblemon-fast-mounts|mod
+CEkE0ksb|NOISE Shaders|noise-shaders|shader
+55ENkzUx|Round World|round-world|shader
+K6uGl6ZR|Animetro|animetro|shader
+xTPEb5xp|WVP Shader (Wozt Vanilla Plus Shader)|wvp-shader|shader
+RRCbhkMA|NotEnoughGlints|notenoughglints|mod
+6LmrkwMi|Emoji like shader|emoji-like-shader|shader
+9Rg9KKDK|Aetherstone|aetherstone-by-tark-projects|shader
+lYoE5ym5|Lost Signal VHS|lost-signal-vhs|shader
+cFPyBbB1|TerraFirmaGreg-Shaders|terrafirmagreg-shaders|shader
+osD74aom|Wavy World|wavy-world|shader
+q3jQXjo4|bit glyphs|bit-glyphs|shader
+zrVlkYvk|Screen Mirror Shader|screen-mirror-shader|shader
+kbuhuwmF|Shader For Potato Device|shader-for-potato-pc|shader
+jk8z9NE0|Javier's improved fog|javiers-improved-fog|shader
+NRpULkI1|SkyboxTemplate|skyboxtemplate|resourcepack
+9waoB7aa|Literally Nothing|literally-nothing|mod
+85I8M36s|Bad WiFi|badwifi|shader
+iQ7o7wlG|NOIR|noire|shader
+81Z21bW3|Slight|slight|shader
+RWTRTRfq|Bright Shades|bright-shades|resourcepack
+vWdKXjPs|After Hours|after-hours-shader|shader
+C9s5awwW|Only Excavators - Recipe Balancing|onlyexcavators-recipe-balancing|mod
+fkGPS2gb|Wispy Shader|wispy-shader|shader
+2BCViFO0|Cripe|cripe|shader
+rwGfM44i|Simply Swords - All the Death Strike|simply-swords-all-the-death-strike|mod
+408flTHR|Ditherpunk|ditherpunk|shader
+2k9EDPO1|CavsCobbleMons|cavscobblemons|mod
+mMOmm2Zk|Zephyr Starlight|zephyr-starlight|shader
+8eOqqmcr|Knight Shaders|knightshaders|shader
+CwsqDMpa|Alm's Oil Additions and Compat|alms-oil-additions-and-compat|mod
+7geFttOM|Simply Swords - All the Festering Strike|simply-swords-all-the-festering-strike|mod
+TlLDtNwS|Tiered Spellbooks|tiered-spellbooks|mod
+ezzUqPd4|Jooonah's Grove|jonasgrove|shader
+1S4HCfve|Haze Shader|haze-shader|shader
+HFpynP04|CoffeeShaders|coffeeshaders|shader
+ss02V75k|No Enderman Grief|no-enderman-grief|mod
+uJ0YMl4f|Repurposed Structures - Better Strongholds Compat|repurposed-structures-better-strongholds-compat|mod
+dPBtZ5Ry|Water Shader Alpha|water-shader|shader
+Rm89Kgei|Pagoda Shaders|pagodashaders|shader
+F9FNb1av|Rose World Shader|rose-world-shader|shader
+1F6zfYqY|Cobblemon - Legendary|cobblemon-legendary|mod
+nE7lYhsP|Etherea Shader|etherea-shader|shader
+zoe0DSv0|Datamosh|datamosh|shader
+pAYi7cOe|Ultra Lite Shadows|ultra-lite-shadows|shader
+iZ0PwIr7|VisualMC|visualmcshader|shader
+wF0EKl3w|Retrowave Shader|retrowave-shader|shader
+7VtTR53y|aesyin's shaders|aesyins-shaders|shader
+KiDl1F9o|Rose's New Shades|roses-new-shades|shader
+cCStmVIN|Banner Flags|banner-flags|mod
+F2W9IGLQ|Repurposed Structures - Sawmill Compat|repurposed-structures-sawmill-compat|mod
+uG4njWFR|Integrated Dungeons Arise|integrated-dungeons-arise|mod
+K0psvV8X|Emissive Cape Portals|emissive-cape-portals|resourcepack
+cfhJEfJM|ONWARD Shader|onward-shader|shader
+RSk8bNcs|HighFrames+|highframes-plus|shader
+iI48bQii|MCDA x RPG Series|mcda-x-rpg-series|mod
+kRybDuJT|Negative Colors|negative-colors|shader
+UKP02Iy1|bodycam_RP|bodycam_rp|resourcepack
+DVjRE6FA|Aurora Astral|aurora-astral|shader
+BUz1aSAh|NightBloom|nightbloom|shader
+EtJPWDwR|Marium's Soulslike Weaponry - All the Smites|mariums-soulslike-weaponry-all-the-smites|mod
+sOS2BoFe|Halloween Pumpkin Heads|pumpkins|resourcepack
+9WnqmtbE|Realistic Dark|realistic-dark|shader
+Sg7URyDE|Base-Shader|base-shader|shader
+qXfPsgii|Orbital Strike Cannon Datapack & Mod|orbital-strike-cannon-datapack|mod
+8zBs9Cbz|Mist Shaders|mistshaders|shader
+E0TVruIL|IrisDESCENT|irisdescent|shader
+ARW1Jej5|Polace|polace|shader
+upC4bJJu|Paladins - All the Smites|paladins-all-the-smites|mod
+qjbB6Qp6|cel shader|cel-shader|shader
+W0i9ASTQ|RETRO_VHS_Screen|retro_vhs_screen|shader
+ZeqDZZRS|minecraft CRT|mcrt|shader
+1NnAVIR5|JJThunder To The Max|jjthunder-to-the-max|mod
+d11jm7la|Shader Terror VHS|shader-terror-vhs|shader
+Dn6ZBPxm|StructurePack|structurepack|mod
+eBvPjIeN|Fortunate Ancient Debris|fortunate-ancient-debris|mod
+d4FrphnG|Rotten Flesh Leather|rotten-flesh-leather|mod
+jMjQOK0C|Shingeki no Craft Official Modpack|shingeki-no-craft-modpack|modpack
+ZfuJWuL4|Dynamic Lights|dynamic-lights-creepermeyt|mod
+Luk2wi3b|Elytra Chestplate|elytra_chestplate|mod
+9sPujh2G|Randomizer|loot-randomizer|mod
+7ude6Ebx|Servidor Jornadas Cobblemon|jornadas-cobblemon|modpack
+KAHPQKKT|Jurassic World Rebirth|jurassic-world-rebirth|modpack
+mvnoIGxi|One block horror|one-block-horror-dweller|modpack
+c8JYP4m3|Create: Storage Drawers compat|storage-drawers-create-compat|mod
+KPKUwUP5|Gensokyo Reimagined QOL|gensokyo-reimagined-qol|modpack
+V5Po0cpt|Chaseter's Spoopy Modpack|chaseters-spoopy-modpack|modpack
+en3HEaOT|Create: Hangars (Aeronautics)|create-hangars|mod
+sAahwfYo|Lucky Block Island|lucky-block-island|mod
+L45eoNGD|Vesture|vesture|mod
+vj1HfksH|Mineable Spawner|mineable-spawner|mod
+hcyfOf6Q|Ben 10 | Omnicraft - Alien Evolution & Omnitrix RPG|omnicraft-modpack|modpack
+GD1QoExk|Enchantments Encore|enchantments-encore|mod
+qpDVQtGR|Create: Renewable Notch Apples|create-renewable-egapples|mod
+3GGOgUqD|STRAYED FATES: Forsaken|strayed-fates-forsaken|mod
+L9xxumt0|Haste|plo|modpack
+qHl9EvT8|Fungal Infection Spore: MINI additions|fungal-infection-mini-additions|mod
+EvMSt5OU|Ore Plus (Legacy)|ore_plus|mod
+p87Jiw2q|The Lost Era Modpack|the-lost-era|modpack
+prik3cIi|CTOV - Paladins & Priests compat|ctov-paladins-n-priests-compat|mod
+8T4mO5eV|Terraphilic|terraphilic|mod
+NfrID7Y9|Ad Astra: Planets+|planetsplus|mod
+TMKfZUmY|Better Than Wolves Survival Rebirth (BTWSR)|better-than-wolves-survival-rebirth-btwr|modpack
+uZAJ8Zy7|CTOV - Wizards Compat|ctov-wizards-compat|mod
+Qjm1NyeL|Undertale|undertale|modpack
+Ti7LgRXJ|Gun Core|gun-core|mod
+KmiWHzQ4|Skyblocker Modpack - Hypixel Skyblock|skyblocker-modpack|modpack
+XrxtjryC|Nether Weather|netherweather|mod
+QnuhhrEb|Cobblemon.gg - Ultimate Pokemon Experience|cobblemongg|modpack
+SGTgPNR7|OptiMobile (Fabric)|optimobile|modpack
+uJp23G2Z|TouchableVSxCreatePack|touchablevsxcreatepack|modpack
+NHUidpfR|Better MC [FABRIC] - BMC3|better-mc-fabric-bmc3|modpack
+AnJqyGgr|Essentially Optimized (FPS)|essentially_optimized-plus|modpack
+3W4mv2wu|Better PvP|modpack-better-pvp|modpack
+66k2u2np|Chocolate|chocolatemodpack|modpack
+somsX8gC|Mythical Network Cobblemon|mythical-network-cobblemon|modpack
+nI93ZDat|Horror +|horror-plus-amilexx|modpack
+aYYSB5Qo|RaftPack|raftpack|modpack
+vVZphdR0|Void Totem|void-totem|mod
+Sq7h2Ndg|Craftable Notch Apple|craftable-notch-apple|mod
+Go9Vr0TE|Reimagined Trims|reimagined-trims|mod
+IFZEp78i|Flooded City|flooded-city|modpack
+QuDyXDNw|Call Your Horse|call-your-horse|mod
+Lr1LVAwO|5555ff-lib|lib-5555ff|mod
+8Gbixvts|All Simple Voice Chat Connections!|asvcc|modpack
+HrsF061q|Create Deco Additions|create-deco-additions|mod
+oePruTVg|Keo Optimized|keo-optimized|modpack
+yiYYuulE|Distant Horizons & Iris Shaders|distant-horizons-iris-shaders|modpack
+5rDdTb9b|THE DWELLERS|dwellers-modpack|modpack
+PG49Mdfs|Guns&Fun|gunsfun|modpack
+HghLSUi5|Cobblemon Brasil [Mobile]|brasil-cobblemon-mobile|modpack
+9C9Ggaka|1.8 PvP Pack|1.8-pvp-pack|modpack
+PmwWNPV6|Technical Electrical|technical-electrical|modpack
+mb9PEDSJ|Crystal Client|crystal-client|modpack
+GJBRv9tX|Spore inquisition|spore-inquisition|mod
+oJabiJYC|Better Loot|better-loot|mod
+kieAM9Us|Graves|ly-graves|mod
+eYz1XI70|Lucky Blocks|ly-lucky-blocks|mod
+iAwGa4r9|Epic Dungeons: A Roguelike Minecraft|epic-dungeons-a-roguelike-minecraft|mod
+I4llzeMO|Allay Upgrades|allay_upgrades|mod
+BCNER775|DB's Minecraft PLUS|dbs-minecraft-plus|modpack
+F9kN1Ue1|CobbleCuisine Delight|cobblecuisine-delight|mod
+l54rfVmm|Legacy Nether: Extended|legacy-nether-extended|mod
+ZLppFg51|Cheaper Maps|cheaper-maps|mod
+uRd37jgq|World Editor|world-editor|mod
+Z9UclEVT|Charm - BetterNether Compat Datapack|charm-betternether-compat-datapack|mod
+WeGC6tLm|FPS Essentials|fps-essentials|modpack
+FycBo1BI|Lucky Block Challenge|lucky-block-challenge|modpack
+49cNEVjn|Cobblemon: Lost Lore|poketwo|mod
+ZDWaC32U|OneClient (Hypixel SkyBlock Modpack / Client)|oneclient-skyblock|modpack
+9xQuBXv3|GD656极致优化整合包|656youhua|modpack
+FAv7tccL|Guns, Cars and Morph|guns-cars-and-morph|modpack
+oMMOxJjh|Yet Another Bingo: Ultimate|yet-another-bingo-ultimate|modpack
+uvlobdYF|月亮工厂MCF 【Moon Create factory】|mcf|modpack
+LfV3RCjF|Manhunt|manhunt_pack|mod
+nJ2Rn3SV|FPS Modpack|fps|modpack
+rZWKrRda|Keo Vanilla|keo_vanilla|modpack
+EU8W9AJs|Herobrine is Real|herobrine-is-real|modpack
+klacsX7T|Spunky PVP Plus|spunky-pvp-plus|modpack
+7AXsRqp1|Extra Recipe|extra-recipe|mod
+1ocGzRHv|Vanilla Perfected|vanilla-perfected|modpack
+7llxlRZs|Alex's Mobs Compat|alexs-mobs-compatc|mod
+bSKJNoQF|Blasting Plus|blasting-plus|mod
+MpihtiMZ|CobbleDollar Shops|cobbledollar-shops|mod
+AoaCZCFo|Z-A Megas Early|zamegasearly|mod
+34GeP0Mj|Super Powers|svm-powers|mod
+nHMcH3tj|Cobblemon Alatia's Fakemon Pack|cobblemon-alatias-fakemon-pack|mod
+578VPQc9|Complete Cobblemon Collection w Legendary Spawns|complete-cobblemon-collection-w-legendary-spawns|mod
+U7G4EHLF|Origins: Kitsune|origins-kitsune|mod
+39iM6LnU|Spunky X Vulkan|spunky-x-vulkan|modpack
+1vPuYC4Y|Auto Aim|auto-aim|mod
+YvE97x6j|MineDave - Plants & Zombies Modpack|minedave|modpack
+hCf7CjRg|Colorful Trims|colorful-trims|mod
+y7tVcQjg|RTX ON|rtx-on|modpack
+gGkKnWjU|SwapBallsReborn [Cobblemon]|swapballsreborn-cobblemon|mod
+4OeMBkiG|Epic Structures: Villages|epic-structures-villages|mod
+fPaa752e|Origins SMP|osmp|modpack
+KKlx33Ch|Create: Stones|create-stones|mod
+tT6OXNXX|BlockFront: Guns, War & More|blockfront-mod-pack|modpack
+k8FpNZLh|Rail Bridges|rail-bridges|mod
+h7BqfZCB|PvP|pvp...|modpack
+btNsYDCN|The Ultimate PvP Modpack (UPDATED!)|the-ultimate-pvp-modpack|modpack
+HA3JZt1u|Act. & Better|actandbetter|modpack
+WjYwVaML|Bards RPG Spell Tweaks|bard-rpg-spell-tweaks|mod
+KfqvJMNp|Book of Experience|book-of-experience|mod
+fECIioDQ|Immersive Structures II: Nether edition|immersive-structures-ii|mod
+shFhR8Vx|Better MC [FABRIC] - BMC2|better-mc-fabric-bmc2|modpack
+u76hn1pF|Vulkan Optimized|vulkan-optimized|modpack
+SzFfKsVP|Official HeroPack-Verse SuperHeroes Server|heropack-verse-fiskheroes-server|modpack
+2tEdxXOF|Advancement Count|advancement-count|mod
+2PwY98im|Vivillon Pride Patterns [Cobblemon]|vivillon-pride-patterns|mod
+JR0bkFKa|uku's pvp modpack|ukupvp|modpack
+CZP8YYTl|Realistic Item Drops|realistic-item-drops|mod
+EBO06Eqr|Mutandis Tweaks|mutandistweaks|mod
+UeU522Qh|Hope and despair|hope-and-despair|modpack
+W7vm3G3V|Fresh Animations "Fabric"ated|fresh-animatons-fabricated|modpack
+xGg3Zcsk|Ice And Fire Smithing|iceandfire_smithing|mod
+RFzQi5Io|Farmer's Cutting: BetterNether|farmers-cutting-betternether|mod
+wE0hjz4k|CTOV - Gazebo compat|ctov-gazebo-compat|mod
+JaEZg1D1|Death Count|death-count|mod
+EGs3lC8D|Prominence II: Hasturian Era|prominence-2-fabric|modpack
+lH3s27Fn|Aether Compat|aether-compat|mod
+wa6wQIR7|Nice Villagers Remastered|nice-villagers-remastered|mod
+w0JeKLaY|[SUC]Surival Useful Circuit生电全家桶|survival-useful-circuit|modpack
+6HvKwSky|Homestead|homestead|modpack
+IDrxZk6D|Performium|performium-was-taken|modpack
+qusMP4Bj|The Last Voyage of the Harpy Express|harpy-express|modpack
+AqQzrKJo|Create: Renewable Brass|create-renewable-brass|mod
+ozLFhOy3|Dungeons and Taverns Mineshaft Overhaul|dungeons-and-taverns-mineshaft-overhaul|mod
+qF3eqZ1A|Custom Guns|customguns|mod
+k1X1bPvt|Poké Costume [cobblemon]|poke-costume|mod
+9JpuntRB|Origins: Player Scale|origins-player-scale|mod
+fgon4GGl|CRYPTID|cryptid|mod
+aOOJ2mte|Optimized fps|optimized-fps|modpack
+rjoxKH4R|OneBlock 26.3 (Wilderness Bound)|oneblock-reborn|mod
+BVkoXkly|Overgrown's Origins: Dietary Delights|origins-dietary-delights|mod
+g9O0WaGR|Re-Console|legacy-minecraft|modpack
+Lex0Jv5I|Physical Falling Trees|physical-falling-trees|mod
+aKPSw2GK|Cave Horror Project 2|cave-horror-project-1-19-2|modpack
+fkjIdiuQ|Into the backrooms: found footage horror|into-the-backrooms-found-footage|modpack
+oVn5uNcU|Hoplite for Lunar Client|hoplite-for-lunar-client|modpack
+YVMr2l79|Skyblock Infinite|skyblock-infinite|mod
+m2PsjPTL|SuperHeroes|superheroes|modpack
+gYkS1SbR|Cobblemon: Infinite Riding Stamina [1.8]|cobblemon-infinite-stamina|mod
+IKdO4lts|Cobblemon Rivals|cobblemon-rivals|modpack
+BWFpK9vZ|Timeless and Classics Zero Unofficial Modpack [UPDATE SOON!]|timeless-and-classics-zero-unofficial-modpack|modpack
+tNMCztGm|Remade & Remastered: Snowflakes & Sleigh Rides|remade-remastered|modpack
+UCpApD3P|XPlus PerioTable Modpack (Fabric)|xplus-2.0-modpack-global|modpack
+c302us4z|Craftable Saddles|craft-saddle|mod
+kjLZThtk|Vein Miner|vein_miner|mod
+4BV47HRn|Better MC [FORGE] - BMC4|better-mc-forge-bmc4|modpack
+1uJaMUOm|SpeedrunPack|speedrun|modpack
+uvYkeUqm|VanillaBackport: Mob Variants Compat|vb-mob-variants-compat|mod
+YpyD6oK2|More Compatibility Variants [Let's Do]|more-compatibility-variants-lets-do|mod
+TzAElSCL|Plants vs. Zombies|plants-vs.-zombies|modpack
+ObH1JZK9|Overgrown's Cobblemon: Darkrai|cobblemon-darkrai|mod
+8fxQRGcg|Spunky Boost|spunky-boost|modpack
+QhX1nx34|OneClient (Modpack / Client) [ Optimized FPS / Vulkan ]|oneclient-modpack|modpack
+jzO4AHJD|Zombie Storm 100 Days|zombie-storm-100-days|modpack
+6vWz8dzn|qrafty's Japanese Villages|qraftys-japanese-villages|mod
+3dnjbPgt|Cobblemon Alphas|cobblemon-alphas|mod
+i4XHCd7Q|Aged|aged|modpack
+Mo0nlQxI|SVC for Lunar Client|svc-for-lunar-client|modpack
+IxTis4hc|Create: Renewable Diamonds|create-renewable-diamonds|mod
+fgUCZ5nU|Pokemon Elysium|pokemon-elysium|modpack
+jzn0KNd6|Stonecutter Damage|stonecutter-damage|mod
+IyU3ZIlD|FPSBOOST|fpsboost|modpack
+sI1dk0wa|Craftable Campfire|craftable-campfire|mod
+5Rf6PLOA|Winter Zombies|winter-zombies|modpack
+KSQGzV5B|qrafty's Bamboo Villages|qraftys-bamboo-villages|mod
+XAuN8CD3|Cobblemon Islands Server Modpack|cobblemon-island|modpack
+ku4JD9TH|Hostile Mobs Improve Over Time|hostile-mobs-improve-over-time|mod
+Heeho4lV|X-Ray World Generation|x-ray-world|mod
+9fsxv7Yp|New in Town | The Settler's Experience Data Pack|new-in-town|mod
+9nv3C3Fs|Wither Death Sounds|wither-death-sound|mod
+22jj8tHD|Spunky Optimized|spunky-optimized|modpack
+FpghCeHO|Society: Sunlit Valley|society-sunlit-valley|modpack
+Dj32QA2e|Sky Artifacts (Change Weather & Time)|sky-artifacts|mod
+91tn21DV|Jujutsu Kaisen (Sorcery Fight)|jujutsu-kaisen-sorcery-fight|modpack
+C9FChyZ3|Cobblemon Delta|cobblemondelta|modpack
+mJcQB7OR|Horrorland - With Verity!|horrorland-modpack|modpack
+wleDCmw2|Pokemania Cobblemon|pokemania|modpack
+sYCVLEqs|One Block ModPack|one-block-modpack|modpack
+jwSzLWcy|More Compatibility Variants (Oh The Biomes We've Gone)|more-compatibility-variants-otbwg|mod
+rLRPZkzi|Cataclysm Compat|cataclysm-compat|mod
+tlWx9npV|Prehistoric World|prehistoric-world-modpack|modpack
+hwNDseBp|Yggdrasil|yggdrasil-structure|mod
+Sl2hXng9|Tree Capitator|tree-chopping|mod
+L8g20f2p|CastCrafter CA13 Mische|castcrafter-ca13-mische|modpack
+TDM3I9Mu|The Farm|the-farm|modpack
+yx1xISnW|Quark Compat|quark-compat|mod
+d3JOyUGH|CTOV - BYG Compat|ctov-byg-compat|mod
+4nWL2lX9|Utopia (femboy Edition)|utopia-femboy-edition|modpack
+LjiQ2pB2|One Survival Island|one-survival-island|mod
+40gkQtlB|Better Waypoints|better-waypoints|mod
+ehPxCT2J|Thunder|thunder|modpack
+3JeyuV5e|Go back! I want to be rod!|go-back-i-want-to-be-rod|mod
+paoFU4Vl|Additive|additive|modpack
+NzkisNaN|Unlimited Trading|unlimited-trading|mod
+23niDfW7|Better Adventures++|better-adventures-plus-plus|modpack
+z7fPVCGY|Roguelike tower|roguelike-tower|mod
+ZwWTJxVd|UnstableSMP - Law Fight|unstablesmp-law-fight|modpack
+3nzXJ1ax|Flower Expansion [Cobblemon]|flower-expansion-cobblemon|mod
+xb16810H|Vanilla One Block|vanilla-one-block|mod
+vNFbVrF1|Netherracked|netherracked|mod
+KHwMgdkE|Backrooms: Found Footage|backroomsff|modpack
+5FFgwNNP|Cobblemon Official Modpack [Fabric]|cobblemon-fabric|modpack
+KRCZSt8F|Cave Horror Project 1|cave-horror-project-modpack|modpack
+ddF4bxsz|Optimization|optimizationn|modpack
+MdznSbKA|Landscapes Reimagined Genesis|landscapes-reimagined-genesis|modpack
+jyVqIISn|Eggs - Cobblemon Addon|eggs-cobblemon-addon|mod
+39X4pv9r|Better Adventures+|ba-plus|modpack
+Ui5u58DQ|JoJo Stands|svm-jojo|mod
+kdPyFGUG|Eugene's Whistle & Spur|eugenes-whistle-spur|mod
+3Gjekf6h|LifeSteal FR|lifestealfr|mod
+ok5ehON9|TreeCapitator|treecapitator|mod
+vZ8CfI8h|Extra Eeveelutions [Cobblemon]|extra-eeveelutions|mod
+PjMfVCrv|Simple Realism|simplerealism|modpack
+fPrbux0q|Sodium Extra|sodiumextra|modpack
+ougHSXcz|Parasites: Reloaded|parasites-reloaded|modpack
+n6Zm88Rg|Lost World - The Broken Script|lost-world-the-broken-script|modpack
+X2bWRWhV|ArdaCraft|ardacraft|modpack
+1bRLEs28|Larger Ore Veins: Deluxe|larger-ore-veins-deluxe|mod
+mBOrTfBq|BCG x AllTheMons|bcg-x-atm|mod
+6jLwq7KU|Hypixel Skyblock for Lunar Client|hypixel-skyblock-for-lunar-client|modpack
+JV4lvByf|Reimagined Intro [MOVED TO NEW PROJECT]|reimagined-intro-archived|modpack
+AE4o3Hmb|Boss Music Mod/Datapack|exileds-boss-music-mod|mod
+cad6ZNtm|Medieval MC [FORGE] - MMC4|medieval-mc-forge-mmc4|modpack
+46vmrpwJ|Cobblemon: Path to Legends|path-to-legends|mod
+NsYxnUJm|Stellarity ~ Lite|stellarity-lite|mod
+YhRug9vd|Loyal Items|loyal-items|mod
+yfCkCdhj|Recipe Tweaks|recipetweaks|mod
+5cWrW4FI|CTOV - Croptopia compat|ctov-croptopia-compat|mod
+TtN8ivDo|Create Ultimate|create.ultimate|modpack
+Oe1SVpwg|No More Phantoms|no-more-phantoms|mod
+MNW3LUwK|Remarkably Optimized|remarkably|modpack
+59qxFo3W|Fear Nightfall|fearnightfall|modpack
+ch7UHY2J|Sodium Plus|sodiumplus|modpack
+hQNz0rXp|Netherite But Cheaper|nbc|mod
+UgFSv6UG|Craftable Nametag|craftable-nametag|mod
+XWn1feZf|Ability Upgrade - Cobblemon|ability-upgrade-cobblemon|mod
+7kO3Tbz7|Wither Storm Enhanced|wither-storm-enhanced|modpack
+Aji28WRU|Missing Legends [Cobblemon]|missing-legends-cobblemon|mod
+tVX2TBKb|Sensible MC|sensible-modpack|modpack
+j6oNCsqx|Craftable Trident|craft-tridents|mod
+smNLS9ky|Actions & Java|actions-and-java|modpack
+CYGkXnUb|Custom Biome Saplings|terralith-biome-saplings|mod
+py9uozed|HORIZONS|horizons1|modpack
+T2Z3j2pD|Warden With Loot|warden-with-loot|mod
+fUaleaXe|CobbleGalaxy - Cobblemon|cobblegalaxy-cobblemon|modpack
+iWCBmNTX|Create: OneBlock|create-oneblock|modpack
+i0ue0k1J|Sodi-Fine|sodifine|modpack
+lFKDc2ny|Farmer's Cutting: Regions Unexplored|farmers-cutting-regions-unexplored|mod
+DEq97NAA|Infinity Cave|infinity-cave|mod
+ldNeqFqN|Mega Showdown Item Pack|mega-showdown-item-pack|mod
+Q4F90RHI|Create: Armor Trims|create-mod-trims|mod
+nGq1sdd2|Create: Renewable Netherite|create-renewable-netherite|mod
+vqZ2LqTn|AW3S0FT Technologies|aw3s0ft-technologies|mod
+f4d4E9De|Grim kingdoms: Lost structures & ruins|grim-kingdoms-lost-structures-ruins|mod
+ICQPO4fX|Fresh & Smooth|fresh-smooth|modpack
+cJJdkNYP|SkyBlock Plus|skyblock-plus|modpack
+TxQFiZmr|Overgrown's Origins: Improved Inchling|improved-inchling-origin|mod
+VUmd23oG|Create Live 5|create-live-5|modpack
+hxerjRLt|Nice Mobs Remastered|nice-mobs-remastered|mod
+goMfyYSL|Tide Extra Compatibility|tide-extra-compatibility|mod
+rBLdeT3n|The Minehattan Project|minehattan-project|modpack
+jGO2ac1X|Horde Nights|blood-moon|mod
+CZmX2vbs|Cobblemon Expanded (by Jonathan)|jonathans-cobblemon-pack|modpack
+5PJh9pCi|Craftable|craftable-qss|mod
+7zBMp9RO|RealisticCraft|realisticcraft|modpack
+6lxFhM2b|Structures|structures-mod|mod
+1Fv3GHYS|红石生电优化【Redstone Survival Optimization】|rso|modpack
+YrjK7iO7|MSW Guns' Upswing|msw-guns-upswing|mod
+Xmx7meIV|Integrated Seven Seas|integrated-seven-seas|mod
+BHtwz1lb|OptiFine for Fabric|optifine-for-fabric|modpack
+DxdvKnWF|MMO Realms Cobblemon|cobblemonrealms|modpack
+D95WJWgg|Cobblemon: Extra Paradox Mons|extra-paradox-mons|mod
+MPFUV2Ds|no f3|no-f3|mod
+qW8hUuD1|Snowy Biomes: Enhanced|better-snowy-biome|mod
+VIYNupFq|Immersed With Shaders|immersed-with-shaders|modpack
+WrbIyZOd|Rubius Horizons - Data Pack|horizons-data-pack|mod
+jVFWaCwk|Lucky Cat|lucky_cat|mod
+e0oMrxjp|SkyBlock Enhanced (Hypixel)|skyblock-enhanced|modpack
+pcN1B3cK|Banner Bedsheets|banner-bedsheets|mod
+PITslCIA|MCC Island for Lunar Client|mcc-island-for-lunar-client|modpack
+S4AEz9J5|Sunnier Skies for Archon|sunnier-skies-for-archon|mod
+ot5k52kf|Spunky PVP Plus (Mobile)|spunky-pvp-plus-mobile|modpack
+LNLjMBDz|FrostClient|frost-client|modpack
+MQkboJhx|Isle of Berk (Claws of Berk)|new-berks-dawn|modpack
+kEotMYl3|Abnormals Compat|abnormals-compat|mod
+BYN9yKrV|Adrenaline|adrenaline|modpack
+t0YT91nL|Epic Structures: Dungeons|epic-structures-dungeons|mod
+WARrSvE8|oSzoukaua's: Lucky Blocks|oszoukauas-lb|mod
+1KVo5zza|Fabulously Optimized|fabulously-optimized|modpack
+nHr26oc2|Deeper Dark|deeper_dark|mod
+Jmx5kJiS|Cascades|hybrid-beta|mod
+8WzVT6LC|Leather Bundles|leather-bundles-1|mod
+BHCrWnHJ|Village Nullifier|village-nullifier|mod
+3sLJoaQH|Radical Gyms & Structures [Cobblemon]|radical-gyms-cobblemon|mod
+E091A6ZY|Horror+|horror-plus|modpack
+nc4mnBEo|CobblemonStarlightFusion|starlightfusion|mod
+B8XiXauo|CTOV - Iron's Spells 'n Spellbooks compat|ctov-irons-spells-n-spellbooks-compat|mod
+p5c2JVYR|GTA 5|gta-5|modpack
+Z5JdfNas|Chunklock|chunklock|mod
+q3duPzJY|Mustard Virus|mustard-virus|modpack
+Oz9ivd28|Spellblades Spell Tweaks|spellblades-spell-tweaks|mod
+IuVnevHX|Arboria: Biome Enhancement|arboria|mod
+5IpunicI|Zombie Horsemen|zombie-horsemen|mod
+cqIwxyhH|Wynncraft for Lunar Client|wynncraft-for-lunar-client|modpack
+vr011Hac|Gunpowder Recipe Mod|gunpowder-recipe-mod|mod
+B37WQ89b|Better MC [NEOFORGE] BMC5|better-mc-neoforge-bmc5|modpack
+vwgtbO0y|The Pixelmon Modpack|the-pixelmon-modpack|modpack
+QpeB9IbW|Gamingbarn's Morphs|gamingbarns-morphs|mod
+zXGThYpi|Random Island|randomisland|mod
+iaFWBDP2|Upgraded Mobs|upgraded-mobs|mod
+BynmO8IO|Neo Enchant+|neoenchant|mod
+tBsrANHA|Official FiskHeroes Server|fiskheroes-server|modpack
+Rmopk4aS|Farmer's Delight x No Tree Punching Cooking Pot|farmersdelight-notreepunching-pot|mod
+BBnzWsJf|Cobblemon Ori Starlight|cobblemon-ori-starlight|modpack
+eBiNxmRM|Saturated|saturated|mod
+4pYbn0ve|Vanilla Teleportation Technology|vanilla-teleportation-technology|mod
+MkY2yZlo|Laser's Fakemon Pack [Cobblemon]|lasers-fakemon-pack|mod
+8xOSkvVU|Low Res Trailer Recreation|low-res-trailer-recreation|modpack
+eNdleRJp|Raw Ores Processing|raw-ores-processing|mod
+J1obrPL3|The Broken Script Enhanced|netherite-the-broken-script-enhanced|modpack
+z6Dv80HK|Essential Sodium|essential-sodium|modpack
+5sHFy7O5|Zombie Apocalypse|zombie-apocalypse|modpack
+8jHBWQlK|Kimetsu no Yaiba (Demon-Slayer)|kimetsunoyaiba|modpack
+KsIs7qhw|Stronger Skill Tree|stronger-skill-tree-for-pufferfishs-skills|mod
+Jkb29YJU|COBBLEVERSE - Pokemon Adventure [Cobblemon]|cobbleverse|modpack
+rvZnCrhx|FokusAPI|fokusapi|mod
+6VWXftgW|Tim's Ultimately Comprehensive Cobblemon Edits of Destiny|tims-ultimately-comprehensive-cobblemon-edits-of-destiny|mod
+PhgBGZtJ|机械动力：更多附属与优化 Creat : More Attachments and Optimization|creat-more-attachments-and-optimization|modpack
+9eokjKUM|Vanilla+|vanilla-plus-data-pack|mod
+ulsDecfN|Cobblemon Raid Dens Addon - Raid Den Designs|cobblemonraiddens-typedesigns|mod
+6wSvZKQk|More Fossils|more-fossils|mod
+iV0hpqLt|Charm - BetterEnd Compat Datapack|charm-betterend-compat-datapack|mod
+6p1xQ7wU|BigChadGuys Plus|bcg|modpack
+sypq9eA6|Bigger Stack Size|bigger-stack-size|mod
+UKUcgltR|KawaMood's Waystones|waystones-data-pack|mod
+TK1lQFH6|Create & Explore (C&E)|create-explore-ce|modpack
+pBFoZh84|Everything Voxy|everything-voxy|modpack
+UXskcSKa|SkyBlock Sand Island|skyblock-sand-island|mod
+mHMxXbIu|Cobblemon Official Modpack [NeoForge]|cobblemon-neoforge|modpack
+xlldJYiz|Alaskan Wilderness|alaskan-wilderness|modpack
+glYcmYBi|Drop Head|drop-head|mod
+8yKzGJOG|Slimes Adventure|slimes-adventure|modpack
+fom4Ovsz|命运齿轮FOM机械动力航空学【Fate's Machinery】|fom|modpack
+mi57UBwo|Craftable Name Tag|craftable-name-tag|mod
+ZnZ8uqXN|Revamped Shipwrecks|revamped-shipwrecks|mod
+njITF4u1|Cobblemon Legends - Adds all Legendaries + Megas|cobblemon-legendaries|modpack
+nUay74Bn|All-in-One VeinMiner & TreeFelle|all-in-one-veinminer|mod
+KxWXUpxk|Arcomua Cloth|arcomua|modpack
+EvONmpn7|Tools for builders|tools-for-builders|modpack
+5kEBpFCd|MC Paint|mc-paint|mod
+Pwyu7to9|最小的机械动力|minimalcreate|modpack
+B3qfdQCh|FPS Booster|fpsbooster|modpack
+Q0Ftc1BB|No More Patrols|no-more-patrols|mod
+Or9UFKR8|Supernova Empires 2|supernova-empires-2|modpack
+ae8EZLiC|Unwrecked Ships|unwrecked-ships|mod
+gB7PH9X6|Shader +|shader-plus|modpack
+FgPj3nlF|Cobblemon x Create|cobblemon-x-creating|modpack
+iYN5XZIN|AHZNB Modpack|ahznb-modpack|modpack
+zHP6LZ7W|Unstable SMP Simulator|theunstablesmpsimulator|modpack
+1q7QX7Ne|Rapid Optimization|rapid_optimization|modpack
+4pbhwMQz|William Wythers' Overhauled Overworld (Datapack)|william-wythers-overhauled-overworld-datapack|mod
+TVhC6ZPD|Tetra's Delight|tetras-delight|mod
+BUn2XhG1|Myths and Legends Datapack|myths-and-legends-datapack|mod
+sLN1LU6K|Better Lush Caves|better-lush-caves|mod
+wr1BCv8H|Endercon|endercon|mod
+M4ZVd5nZ|OptiFine for NeoForge|optifine-for-neoforge|modpack
+bHUKuhiA|OptiFabric|optifabric-modpack|modpack
+aXZALOTh|Shinier Shinies|shinier-shinies|mod
+LbDPuvYD|More Enchants|moreenchantments|mod
+uPkIzDYf|the horrors in the fog|the-horrors-in-the-fog|modpack
+RZw0JtqY|Darceno's Minecarts|darcenos-minecarts|mod
+SfTr5hl1|Versatile|versatile|modpack
+rqoNUSYX|AnimateCraft: Lankeren|animatecraft-lankeren|modpack
+oTQsXi8U|Terralith: ReStoned|terralith-restoned|mod
+7KOwcKlK|Epic Structures: Witch Huts|epic-structures-witch-huts|mod
+WTzuSu8P|Sleep|sleep|mod
+7LEP4XD2|Crossbows Reloaded - Prominence 2 Balancing Datapack|crossbows-reloaded-prominence-2-balancing-datapack|mod
+kTa7HfI5|Conquest Reforged Modpack (Fabric)|conquest-reforged-modpack|modpack
+JMy1PlL1|Shalz One Block Survival Create|shalz-one-block-survival-create|modpack
+PXOlmnke|Leash Villager|leash-villager-dp|mod
+yVWMnzS8|Essentials++|essentials-plus-plus|modpack
+t1tOiUHZ|Create+|create_plus|modpack
+GyDrPQWy|mods for lucky block race|mods-for-lucky-block-race|modpack
+YBD42TvB|Badges for Radical Cobblemon Trainers (Compatibility Pack)|rct-cobblemon-pokemon-badges-compatibilty-pack|mod
+rQiXwLhB|BattleArmory TACZ|battlearmorytacz|modpack
+lz3ryGPQ|Elysium Days|elysium-days|modpack
+uZ30Htz0|No Caves|no-caves|mod
+Qx4KOI2G|Rising Legends|rl-craft|modpack
+l9m9tuPN|Zombie Invade 100 Days|zombie-invade-100-days|modpack
+iw8lsmHb|Island Utils|island-utils|mod
+1Zc00z4G|Better Overworld (BOW)|better-overworld-bow|modpack
+LwcpSm6L|Camera Overhaul Reforged|camera-overhaul-reforged|mod
+cQPcBgTD|Alex's Mobs Interaction|alexs-mobs-interaction|mod
+IwIZ8G9q|Max FPS|maxfps1.8.9|modpack
+itUvBzMx|Ultimate PVP Client|pvp-client|modpack
+nf68xfAw|Sparkweave Engine|sparkweave|mod
+TlQAWQCY|Create: Cyber Goggles|create-cyber-goggles|mod
+L4u8Yt14|Hold That Chunk V2|hold-that-chunk-v2|mod
+698W07Kj|Mas Effect Updated|mas-effect-updated|mod
+8OejNW7c|AsguhoClient|asguhoclient|modpack
+A4iTGxb0|Tensura: Reincarnated|tensura-suraimu|modpack
+UL4bJFDY|Vanish|vanish|mod
+H80QSt2v|Fast Items|fast-items|mod
+t9byj1DE|FroglightsReimagined|froglightsreimagined|mod
+laHabPbK|NijahPlay's Personal Pack|nijahplays-personal-pack|modpack
+AcNzBEc4|tacz+|tacz-plus-it.cool.dummy|modpack
+GUIbwsfo|no_moon.jar|no_moon.jar|mod
+Pf5cilBp|Titan Survival Modpack|titan-survival-modpack|modpack
+c1OpnQs3|CobbledGacha v.3 [Cobblemon 1.7] [Fabric/NeoForge 1.21.1]|cobbledgacha|mod
+dSAe4Su8|ALAND's Immersive Hypixel SkyBlock|alands-immersive-hypixel-skyblock|modpack
+b4628Bd1|Underwater Village|underwater-village|mod
+2Vp3Sdd5|Prominence II: 哈斯图尔纪元|prominence-2-chinese|modpack
+FLfgxlq8|Feather Standalone Boosted|feather-standalone-boosted|modpack
+wgWoAz3T|Create: Think Bigger!|ctb|modpack
+kgQZsYc8|MCA Revamp|mca-revamp|modpack
+rWuU52kn|Dawn of the Flood|dawn-of-the-flood-fl|modpack
+UL2FNweH|alternative_twilight|alternative_twilight|mod
+Vq1EpdZU|Solo leveling|solo-leveling|modpack
+fJee0CPJ|Book of Dragons|book-of-dragons|mod
+mT4tJQIo|Random Shulker Colours|random-shulker-colours|mod
+eRZJfmoj|Galaxy Odyssey|galaxy-odyssey|modpack
+2fXi8IpU|AxolotlClient (Modpack)|axolotlclient-modpack|modpack
+lsyJHPSm|Easy Optimized|ezopt|modpack
+Aa5L6RtV|Simply Optimized Reloaded|simply-optimized-reloaded|modpack
+VLzAPCXB|Minecraft: Console Edition|consoleedition|modpack
+WQSGUQ5I|Minecraft PS2|minecraft-ps2|modpack
+EnFnYkUj|The Vanilla Experience | TVE|the-vanilla-experience|modpack
+bu1hMLZ5|Cook in Skyland|cook-in-skyland|modpack
+CI2MbheN|Vanilla Sky: Everything From Nothing|vanilla-sky|modpack
+xHPl4iUd|Medieval MC [FABRIC] - MMC2|medieval-mc-fabric-mmc2|modpack
+wbzi0Wnn|Feather Boost|feather-boost|modpack
+GJJvpHfd|HReactor|hreactor|modpack
+zXChKcl4|Snapscream|snapscream|modpack
+D2VYCych|Fungal Outbreak|fungal-outbreak-fl|modpack
+N6I8tPv6|Legacy Console Experience|legacy_console_experience|modpack
+4Rhgiv1z|CS2!|cs2|modpack
+1NcxkDRu|Bedrock Reloaded|bedrock-reloaded|modpack
+E5YVNsbH|Followers Teleport Too|followers-teleport-too|mod
+jllZmspO|Better OneBlock [One Block]|better-oneblock|modpack
+ECx1dndo|Tech&Magic|techmagic|modpack
+kaiSQ3iq|Aged Light|aged-light|modpack
+3Rtc7hzR|MC Backrooms - Found Footage|mc-backrooms-found-footage|modpack
+MB4PRllV|Minecraft: Trailer Edition|mcte|modpack
+fMtqQjVf|TerraFirmaCraft Enhanced|terrafirmacraftmodpack|modpack
+BDQucwF0|Relics (RPG Series)|relics-rpg|mod
+AZomiSrC|Hydrogen|hydrogen|mod
+B2nZ0LBO|Create Plus Modpack|create-plus-modpack|modpack
+AlEkX559|FunDinoModpack|fdm|modpack
+F18pCEpG|Mine In Abyss Modpack|mineinabyss-modpack|modpack
+dOLVvHgi|Fabric Boosted|fabric-boosted|modpack
+n170orMc|Complementary SMP Modpack|compsmp|modpack
+gPsl7qlF|One Block Lucky Block|one-block-lucky-block|modpack
+SkMS8yyx|Distantly Optimized|distantly-optimized|modpack
+CjiAr673|TerraCraft:Confluence|terracraftconfluence|modpack
+TZkirKVU|Day of the Dead (Zombie Apocalypse)|day-of-the-dead-zombie-apocalypse|modpack
+NYlpEkL7|Feather Client|featherclnt|modpack
+s6iCqYhf|Shulkercraft's - Essentially Enhanced|shulkercrafts_essentially_enhanced|modpack
+4eW1c7Gj|Witcher (RPG Series Plus)|witcher-rpg-class|mod
+8aeV5uJW|ReMorphed | Identity-style Morphing, Rebuilt|remorphed|mod
+OSMu7zRz|Better Tab|bettertab|mod
+Wa26e3sV|Avalon Cobblemon Mobile|avalon-cobblemon-mobile|modpack
+1XXcoWoe|TameableMinisheep|tameableminisheep|mod
+yonXWV57|JoJo's Bizarre Modpack|jojos-pack|modpack
+PXY8IEra|Vulkan Droid|vulkandroid|modpack
+dEtk7LuO|Spirity BoostX|spirity-boostx|modpack
+syMvqMID|Berk Adventure|berk-adventure|modpack
+LBvAzWqU|CastCrafter CA14 Mische|cc-ca14|modpack
+tpc1QYk2|Walksy's Mod Folder|walksys-mod-folder|modpack
+x04dgBOV|Cobblemon PokeFactory|cobblemon-pokefactory|modpack
+DRol93FL|Showy's HT1 mods|showys-ht1-mods|modpack
+Wmfgn1eN|Elixir|elixir|modpack
+AlvqcCSq|Friends For Life|friends-for-life|mod
+AUTx6moG|VR Starter Pack (Vivecraft Fabric)|vr-starter-pack|modpack
+lWcpCPda|Mine Strike | CS 2|mine-strike|modpack
+ba5JSJuc|RLFabric|rlfabric|modpack
+spwhkPqk|Explore Ruins: The Aether - Dungeons & Structures|explore-ruins-aether|mod
+yqI9DldQ|Hermitcraft Server Pack|hermitcraft|modpack
+crIr2aOe|JJK Cursed Fate Survival+ (Full)|jjkcursedfatesurvival-plus-full|modpack
+lEzLZXS5|The Content Smp (Fan-Made)|the-content-smp|modpack
+pbF84hgG|Farming Experience|farming-experience|modpack
+t3Q1f0fh|TalonMC Cobblemon|talonmc-cobblemon|modpack
+sUOam6sY|Doomsday catastrophe - 末日灾变|doomsday-catastrophe|modpack
+uzW6Wehm|Actions & Java|actions-java|modpack
+7zO9UyHs|Shingeki no Kyojin (Attack on Titan)|shingeki-no-kyojin|modpack
+STeMPa5w|Black Guns and Weapons ModPack|black-guns-and-weapons-modpack|modpack
+nU0bz6EH|Dungeons Guide|dungeons-guide|mod
+pQFm0mAJ|TNT Countdown (TNT Timer)|tntcountdown|mod
+NgOKdS6v|Fishing Upgrades & More|fishing-upgrade|mod
+sc2Pektv|Basic Weapons|basicweapons|mod
+7RdFar5Z|[NEW] Cobblemon Cobbletwo - Best Cobblemon Experience|cobbletwo|modpack
+fuj91Net|Create Customised [Aeronautics]|create-customised|modpack
+Z5UgPxZL|OptiCraft|opticraft|modpack
+1hvyJNFb|ZTONMC|暮色森林|ztonmc_musesenlin|modpack
+LiP9Q3KV|Arsenal (RPG Series)|arsenal-rpg-series|mod
+fsc3VDsD|Pommel - Held Item Models|pommel-held-item-models|mod
+FezjvahK|The World Unforgiving|the-world-unforgiving|modpack
+TqN4Acfn|BedWars+|bwp|modpack
+IVWg2W8b|ERROR 422|error422modded|modpack
+fRQREgAc|Dynmap®|dynmap|mod
+r7CwLIIr|LunarFox|lunarfox|modpack
+UqwJzAeJ|The Boy And The Bath [Horror, not a Dweller] [Doctor Nowhere]|boy-and-the-bath|mod
+VFkNhLq7|UnstableSMP - 2v1000 Fight|unstablesmp-2v1000-fight|modpack
+vghf63Ct|Villager Hats|villager-hats|mod
+urVFfmm7|Create++|create-plus-plus|modpack
+nWCaRO9f|Legacies|legacies|modpack
+xuO7XvFT|My Biome Is So Beautiful|my-biome-is-so-beautiful|modpack
+Prk1zzOq|Cabricality|cabricality|modpack
+ETtNCPSk|Immersive Portals Mods|immersive-portals-mods|modpack
+BbqhcIra|Dragon Realm [FABRIC]|dragon-realm|modpack
+ercfLWTY|Create Train|create_train|modpack
+HG8ZFUBz|PVP & SMP|pvp-smp|modpack
+49PGeVge|TRACING LIGHT · DARK TIDE|nrg|modpack
+cLSI6Mcs|Atzlk's PMW|atzlks-pmw|modpack
+ol78gK3X|Pojavly Optimized|pojavly-optimized|modpack
+gKNwt7xu|Tempad|tempad|mod
+zi3Fnfmc|Etched|etched|mod
+LxAylKjG|Tales|tales|modpack
+TRGgrV7V|Xisuma's Hermitcraft Pack|xisumas-hermitcraft-pack|modpack
+eNX6hgQU|Void's essentially optimized pack|voids-essentially-optimized-pack|modpack
+ydXGXFMZ|[NEW] Cobblemon Poke Legends - Best Cobblemon Experience|poke-legends-cobblemon|modpack
+EBI612E3|One Piece Saga|one-piece-saga|modpack
+3jCB9cn2|Grassier Grass|grassier-grass|mod
+zgck6VQ1|Trailer Recreation Port (1.20-1.21.8)|trailer-recreation-port|modpack
+dGGbEGoV|WATERViSION: VideoPlayer|watervision|mod
+utInyO11|Create Ultimate Selection 2 - Create Aeronautics|create-ultimate-selection-2|modpack
+JUiD2Pv6|PvP|re-pvp|modpack
+taU1ZAqv|Realistic|entity-303-smp|modpack
+aT0W2vmx|Cracker's Wither Storm Performance|crackers-wither-storm-performance|modpack
+Cc9a9YwB|CreateOrigin|create-origin|modpack
+FP5EaXol|TNT Pack|tnt-pack|modpack
+5hl1btyZ|VanillaSquad|vanillasquad|modpack
+j0hgVgrP|Create Sky|create-sky|modpack
+ri8TSuVt|Palladium SuperHeroes Server|palladium-superheroes-server|modpack
+Ox5JszKu|TameableMossbloom|tameablemossbloom|mod
+DrmjSylV|Vampirism.co|vampirism.co|modpack
+rUjGTJu3|The Cloud Client Experience|the-cloud-client-experience|modpack
+2YgbLnog|SteamPunk|steam-punk|modpack
+l8rWP4Tc|Smart Particles|smart-particles|mod
+CiB0BMyt|Cobblemon Optimised|cobblemon-optimised-fabric|modpack
+pWxTsF2R|Ravenclaw's Ping Equalizer|ravenclaws-ping-equalizer|mod
+vhlFsBcX|Spunky's Better CPVP|spunkys-better-cpvp|modpack
+aZZHiAq7|VR experience | Immersion plus | [FABRIC] - [ 1.21.4!!]|vr-experience-immersion-plus|modpack
+BaiNKGEn|[BRE] Block Railway Engineering: MTR, Create, IR and more!|block-railway-engineering|modpack
+R4KddxOh|Nvidium Performance (Full)|nvidium-performance-full|modpack
+ELUD6BuN|Isle of Berk (Scales and Skies)|scales-and-skies|modpack
+PWXjsbYz|Tabller's RPG World|tabllers-rpg-world|modpack
+1LW7ibPy|ALAND's Optimized Hypixel SkyBlock|alands-optimized-hypixel-skyblock|modpack
+6Ikm2na1|跑酷文明|pkwm|modpack
+IrCRp09i|All The Fabric|atfb|modpack
+1oIpaoJo|Extreme Optimization!|extremeoptimization|modpack
+JmJCstqJ|Create Combined|create-combined|modpack
+Q3eJuKii|Dragon survival enhanced|dragon-survival-enchanted|modpack
+FqLdaV5a|Wynncraft Spell Caster|wynncraft-spell-caster|mod
+qJijOViI|A Quiet Place: Death Angels Horror|a-quiet-place-death-angels|modpack
+SX3EgkYd|Unearthed Journey|unearthed-journey|mod
+WgY8x86a|Forgeulously Optimized|forgeulously-optimized|modpack
+cBkyKbVt|Packtrix|packtrix|modpack
+9XJY0akS|The Solar Apocalypse|the-solar-apocalypse|modpack
+8Z8Pq6jV|Fabric Optimized|optimized-fabric|modpack
+gk6YFd2e|The Wither Storm- New Horizons|wither-storm-new-horizons|modpack
+3Nl3nT9y|MC Fly2|mc-fly2|modpack
+3DaOReKG|Onepie|onepie|modpack
+DBN4zFHp|100 days stranded in a container|100-days-stranded-in-a-container|modpack
+eklyOamd|Lost Souls|lost-souls-pack|modpack
+hgI7J6tf|One Block Challenge|one-block-challenge|modpack
+HqonU57y|Create+|jonklscreatemodpack|modpack
+fJ183v3D|Separate Sable Render Distance (Create Aeronautics Addon)|ssrd|mod
+plzVz20Z|Shake Tweaks|shaketweaks|mod
+J7XNEsZd|MTR Craft|mtr-craft|modpack
+M4vJe1FJ|caramelChat|caramel-chat|mod
+TfM45zVr|Alaskan Wilderness Reimagined - ForgeLabs Recreation [AWR]|alaskan-wilderness-reimagined|modpack
+zvWxq24d|[ARCHIVED] Aether Enhanced|aether-enhanced|modpack
+PSNgtzL0|Cozy Modpack by remkkic|cozy-modpack-by-remkkic|modpack
+8bLRp4SE|Project Zomboid|project-zomboid|modpack
+3OY4Vh0m|Builders Essentials|buildersessentials|modpack
+d0f1a75r|Simple Uncrafting Table|simple-uncrafting-table|mod
+RP4uOhYr|New Origins|new-origins|modpack
+hJxCDVXb|Minecraft 1.30 Update|minecraft-1.30-update|modpack
+II8o4caK|Avalon Cobblemon Oficial|avalon-cobblemon-oficial|modpack
+sv860NP4|Lucky Block Bedwars Skywardvoyager|lucky-block-bedwars-skywardvoyager|modpack
+RfxeySJK|coEBLmon|coeblmon|modpack
+P3Ru12oC|CozyHaven|cozyhaven|modpack
+fNRegoMv|Reminiscent Create|reminiscent-create|modpack
+Y6lfqf2C|Planeta Cobblemon|planeta-cobblemon|modpack
+pgvbOV8s|GOTS Spooky, Scary & Horror Pack|gots-scary-pack|modpack
+K0EHremu|[UO]Ultramodern optimization|uo.com|modpack
+W1ZUfWdr|Create: Coasters Simulated|create-coasters-simulated|mod
+BFJYazwY|EZ FPS And The Features For Pojav/Mojo/Zalith|ezfpspojav|modpack
+Qcm6A0mQ|Guns and Zombies|the-last-stand|modpack
+KWYwqtu7|The Walking Deceased|twd|modpack
+8pXSjgW8|Nemo's Transit Expansion|mtr-nte|mod
+5JRPZGh6|OptimizationHyperN(OPHN)|optimizationhypern|modpack
+YvB2dyqO|Photon Optimization|phtn|modpack
+PbfvYaOS|DB's Minecraft REFINED|dbs-minecraft-refined|modpack
+wd69bEKG|Best PVP.|the-best-pvp|modpack
+8AX2hHnX|Simple Music Control|simple-music-control|mod
+XepXTAL4|Isle of Berk Variant Loader|isle-of-berk-variant-loader|mod
+Xa8qdzPz|Cobblemon Freedom Frontiers|cobblemon-freedom-frontiers|modpack
+j4j1azFg|ArchorClient|archorclient|modpack
+ueaUjN7Z|Noyan ModPack|noyan-modpack|modpack
+Kapwny1O|Infinity SMP|infinity-smp|modpack
+jy1ZdycU|FlameFrags PVP pack|flamefrags-pvp-pack|modpack
+KUcJdnHe|ReCraft+ v2|recraft-plus|modpack
+OyiBBwGD|Conquest Reforged Modpack (Forge/NeoForge)|conquest-reforged-modpack-forge|modpack
+fCpuZIcM|Server Resourcepack Checker|server-resource-pack-checker|mod
+Bj1v3s2G|Simply Skyblock|simply-skyblock|modpack
+3KwAcCSv|Connected Doors|connected-doors|mod
+PgGeuJgC|DangerousWorld(危险世界求生)|dangerousworld|modpack
+hNGBYvQN|Sable Photomancy|sable-schematic-tool|mod
+t39KL6Cz|Seven Zero Meow Team's Zombie apocalypse|seven-zero-meow-teams-zombie-apocalypse|modpack
+sZ7SaWQJ|PVP Pack|pvpp|modpack
+V1hJku5c|CreatorSMP|creatorsmp|modpack
+bMs2ZGmU|Create Prepare to Dye|create-prepare-to-dye|modpack
+Hn8Ot3qH|Voices Of Wynn|vow|mod
+o0hnW3gN|I See My Armored Hand|ismah|mod
+qPrWu8wn|Breakneck Optimized|breakneck|modpack
+PednYg8E|Fernsfield Farming|fernsfield-farming|modpack
+d4ttJngQ|DragonBlockHispano|dragonblockhispano|modpack
+UNMsnAWW|Wonderland Modpack|wonderland-modpack|modpack
+WhCmeZLu|Vanilla Reimagined|vred|modpack
+3wVbTyNU|Vulkan Optimization|vulkan-optimization|modpack
+nL6Q5ZKq|Tornado Alley (ProtoManly's Weather)|tornado-alley-protomanlys-weather|modpack
+YpF1G8h6|DonutSMP Modpack|donutsmpmodpack|modpack
+sPeNDnZl|The Backrooms (spacepotato version.)|the-backrooms-spacepotato-version.|modpack
+olXhZC8X|glitch's modern warfare|glitchs-modern-warfare|modpack
+tpSnM3gT|FPS BOOST|fps-boost-name-taken|modpack
+Yzsebj2D|Fiyrthgu's Hypixel Skyblock Modpack|fiyrthgu-hypixel-skyblocks-modpack|modpack
+FiDptjtR|Origins: Classes|origins-classes|mod
+HFQTHzke|香草精华 Vanilla Essence|vanilla-essence|modpack
+jSVtuptz|Escape From Tarkraft|escape-from-tarkraft|modpack
+nCqErZJZ|Stardew Village 2|stardew-village-2|modpack
+sUbMm93i|Don't Clear Chat History|dcch|mod
+EN5xNG14|Counter Strike 2|counter-strike-two|modpack
+kzUBL6uf|Simply Crafted|simply-crafted|modpack
+ng06ZV3I|Pixelmon Jenny|pixelmon-jenny|modpack
+7ODqOXka|One Enough Lib|oelib|mod
+ZLb8cRk7|MineColonies+|minecolonies-plus|modpack
+GSPZvsxP|Enhanced FPS|enhanced-fps|modpack
+w5iAiCyL|Hydrogen|hydrogen-modpack|modpack
+rF8kEeHA|Inside the Darkness - Horror|inside-the-darkness|modpack
+rd9rKuJT|Disconnect Packet Fix|disconnect-packet-fix|mod
+DnDwQArY|Bits And Chiseled + Chiseled Me|bits-and-chiseled-plus-chiseled-me|modpack
+IL38ShhV|SimplyFine|sif|modpack
+WbsGPCdY|Kooplemon|kooplemon|modpack
+ghEB5cJJ|Horror OneBlock|horror-oneblock|modpack
+vsTzy16n|The Dark Fantasy|the-dark-fantasy|modpack
+WMjBYFp1|Wynnic Enchantments|wynnicenchantments|modpack
+S8mNuFSM|Zombies Reworked|zombies-reworked|mod
+4h4gX1M5|Heavy Optimized|heavy-optimized|modpack
+IKqth93h|Cobblemon Apex|apex-cobblemon|modpack
+DGaH8Rh0|Apothic Attributes|apothic-attributes|mod
+zkK9lPaS|Mob Player Animator|mob-player-animator|mod
+bItirkch|Wilderness Planecrash|wilderness-planecrash|modpack
+c2InZkkp|100 Days on a Desert Island|100-days-on-a-desert-island|modpack
+mZRnOv7m|Random Item Skyblock|random-item-game|modpack
+VEmBcuDP|Ice Boat Racing|ice-boat-racing|modpack
+sKLQJKy5|Wynntils Ultimate|wynntils-ultimate|modpack
+3M4Mn0k5|DUNQOL|dunqol|modpack
+t0mtiuRo|红石生电极速版【Redstone speed version】|rsv|modpack
+KBDTZigz|Hollow Knight|hollowknight|modpack
+yPerymAN|Gun n craft|gun-n-craft|modpack
+ROWnuRE2|NSO - Naruto Storm Online|nso|modpack
+M8vElGcL|Everest Client|everest-client|modpack
+FkhDr8p1|FatCat 100 Day Zombie Apocalypse|fatcat-100-day-zombie-apocalypse|modpack
+4PMPWH1j|Space Craft (Galacticraft)|spacecraft|modpack
+r6if8zDq|The official no_moon.jar modpack|no_moon.jar-modpack|modpack
+DrK7FwQ7|Magic and rituals|magic-n-dungeons|modpack
+tSMRrk9x|Fresh & Stuff|fresh-soft|modpack
+g86cHoHL|Shaders - Working|shaders-working|modpack
+AXZ8bDBH|Boosted FPS Fabric Edition|boosted-fps-fabric-edition|modpack
+ItIhxk5J|Create And Space|createandspace|modpack
+KFX3zFpe|Swords And Skills | RPG Series|swords-and-skills|modpack
+tx2cXhmh|Sodium Fps+|sodium-fps-plus|modpack
+8wA1vXYS|PvP mods with optimization|pvp-mods-with-optimization|modpack
+5OrL8C4a|Golem Dungeons|golem-dungeons|mod
+dbISuLXJ|Light Craft - FPS Boost Max|lightcraft|modpack
+iuZL1bXB|Not Enough Vulkan|not-enough-vulkan|mod
+D5cgMv16|Inventory Buttons|inventory-buttons|mod
+AWMWYMwC|EMI++|emixx|mod
+cCx9bgOd|From the Fog+|from-the-fog-plus|modpack
+gTQfzKNn|Luck Block Time|luck-block-time|modpack
+paxRcAGe|Atmos: Minecraft Edition|atmos_roguelike|modpack
+AWRXGq2t|Immersive Fixes|immersive-fixes|mod
+GQlpR4Kw|Hammer|hammer|modpack
+g0LyFgXL|mod pack for avaritia|avratia-mod-pack|modpack
+3z1Z8gDY|Squish|squish|mod
+nQYjpo27|OptimumFuse|optimum-fuse|modpack
+lkOufejh|FatCat Jujutsu Kaisen|fatcat-jujutsu-kaisen|modpack
+4vFHOYE2|Quantum Freedom 3|quantum-freedom|modpack
+CFb2Rsxd|Bloodmoon's Whisper|bloodmoons-whisper|modpack
+9JTbeXjU|SkyBlock Enhanced – Legacy Edition|skyblock-enhanced-legacy|modpack
+uiSE6uev|Dominated by fear 1|dominated-by-fear|modpack
+JzgNbcKE|Myths & Legends|myths-and-legends|mod
+g739PQYy|Better TaCZ Modpack [Unofficial]|better-tacz-unofficial-modpark|modpack
+K4VjODno|【机械动力生电优化】Electricity generation optimization|low-spec-integration-package|modpack
+Y5UhUxAD|Desolate Planet - A Crash Landing Remake|desolate-planet|modpack
+2i0gqJXe|The Harpy Express: Extended|the-harpy-express-extended|modpack
+IKFwb2l5|Speed Of Light FPS Booster (SOL)|sol|modpack
+w534qz53|wonderland.jar: legacy edition|wonderland-legacy-edition|modpack
+dNKPNLFT|100 Day's at Freddy's|100-days-at-freddys|modpack
+RtwuAAZi|Age of Berk|age-of-berk|modpack
+bdTciPx1|OreSpawn Adventure|adventure-orespawn|modpack
+3l2wnH4d|MojoLauncher FPS | Butterium Mobile|butterium-mojo|modpack
+uqnMI1kq|Inventory Tweaks: ReFoxed|inventory-tweaks-refoxed|mod
+5N6YuUTk|Waddon1's Performance Modpack|waddon1sperformancemodpack|modpack
+zwRzDVFP|CastCrafter CA12 Mische|castcrafter-ca12-mische|modpack
+IWnOJA2V|Simply Optimized & Up to Date|simply-optimized-up-to-date|modpack
+REzz58bs|Backrooms Next (BackroomsMC)|backrooms-next|modpack
+DIK1iGXK|Forge Optimized|forge-optimized-modpack|modpack
+8z96zRKL|The Last War - Guns And Adventure|the-last-war|modpack
+I8jSQm3a|Cobblemon Clumpy Bros Modpack|clumpy-bros-cobblemon-1.6-modpack|modpack
+E0xr5Gvo|Mc Spear-Mace Pvp|mc-spear-mace-pvp|modpack
+uNBP8Xul|Better Burning|better-burning|mod
+MI9jdH7C|Simply Optifine|simply-optifine|modpack
+Fz9h36S5|Verity + Optimized|verity-optimized|modpack
+uPSh09cj|Arcane Dragons [FABRIC]|arcane-dragons|modpack
+d9gGZola|Shingeki no Craft|shingeki-no-craft-fanfo|modpack
+gn8mHy13|Reminiscence|reminiscence|modpack
+FAAxCi0V|Mushoku Tensei (Jobless Reincarnation)|mushokutensei|modpack
+AEy7flvI|Hi Verity|hi-verity|modpack
+mGwAPysv|Ice and Fire Delight|ice-and-fire-delight|mod
+a5ilbDuo|CCreate Modpack|ccraftcreate|modpack
+gxfhpQic|Fresh Animations out of the box|faootb|modpack
+OBDHPuMR|Feather Fix|feather-launch-fix|modpack
+5fUBLqeW|Create Aeronautics: Toolgun|create-aeronautics-toolgun|mod
+rHVgQhUE|Casper (PvP Client)|casper-pvp-client|modpack
+UqDrtKTT|Roanoke Cobblemon|roanoke-cobblemon|modpack
+wXpaaM3G|Aether Plus|aetherplus|modpack
+mJvIXUUQ|JS Performance Pack|js-performance-pack|modpack
+C87ESYEN|Horror MC|horror-mc|modpack
+i5ZbnWml|S3eed Experience|s3exp|modpack
+TTZtsNrf|SerializationIsBad|serializationisbad|mod
+dDVF41rZ|Dominated by Fear 2 Containment Breach|dominated-by-fear-2containment-breach|modpack
+G2Hmyf0G|Canelex Keystrokes Revamp|keystrokes|mod
+v8WesXLL|Conquest Reforged Paintbrush|conquest-reforged-paintbrush|mod
+vRXn3MrA|ForgetMeChunk|forgetmechunk|mod
+rs3WgJvM|Create: Complete by Shalz|create-complete-by-shalz|modpack
+wkmHCNyM|All Of Create|all-of-create-fabric|modpack
+zhpyD8Y0|Simply More|simplymore|mod
+S1v2ASLQ|Freelook (Perspective Mod)|freelook-oneconfig|mod
+whbsULaw|Old School Minecraft|old-school-minecraft|modpack
+8hqOZzxM|Berserker (RPG Series Plus)|berserker-rpg-class|mod
+hFSq079M|Thumbnailing|thumbnailing|modpack
+Y5Ycp99C|[NEW] Cobblemon Essentials|cobblemonessentials|modpack
+Z2Qvv7Za|Vex's Broken Script|vexs-broken-script|modpack
+lP4RjrFH|Fantasy++|fantasy-plus-plus|modpack
+N49iwS4X|Kimetsu no Yaiba (Demon Slayer)|orca-kimetsu-no-yaiba|mod
+F1YkxWug|OptiFPS|opti-fps|modpack
+cx0uJ3m4|PvP Optimized|pvpoptimized|modpack
+Jt84UiCF|Naruto Shinobi Origins|naruto-shinobi-origins|modpack
+VhUy58Cq|Bundles Beyond|bundles-beyond|mod
+2fVb5bDt|Better FPS (Modpack)|betterfps|modpack
+7p6IBgGL|Create Aeronautic|createaeronautic|modpack
+pKnlbYuO|HorrorScape|horrorscape|modpack
+pMG48r3B|SenpaiSpider PvP Mods|senpaispider-mods|modpack
+fvMhZPuf|Botany Pots Tiers|botany-pots-tiers|mod
+xIB3CyCX|The One Piece Experience!|the-one-piece-experience|modpack
+vjBc6g02|More FPS|more-fps|modpack
+k0HF1JIb|Horror Island|horror-island|modpack
+yvC0d6Q6|Wynncraft 101|wynncraft|modpack
+NX36rCuV|Heroes|heroes|modpack
+ZhdTBGSf|Invincible Protocol|invincible-protocol|modpack
+XwZZEnUI|Crazy Craft 5.0 (Chaos Edition)|crazy-craft-chaos|modpack
+a3zhtpyl|TheoBalds PvP Map|theobalds-pvp-map|modpack
+xTYyXJN7|From the caves|from-the-caves|modpack
+oWY5f1vK|100 days on a Raft|100-days-on-a-raft|modpack
+2wkV8mHp|Server Optimization|server-optimizationn|modpack
+VWY4kaai|DarkN Cobblemon [Fabric] [Ultra Optimized]|darkns-cobblemon|modpack
+zLFGzmnZ|Adventures, Dungeon and Weapons|adventures-dungeon-and-weapons|modpack
+Rkfueyz7|Solo Leveling Modpack | SoloCraft|solocraft-modpack|modpack
+BXj6mm5u|Into The Wild: Realism ModPack|mc-2.0.0|modpack
+pChlYd7p|One Block Original|one-block-original|modpack
+eK9bKkiX|Zombie Apocalypse: Reborn|zombie-apocalypse-reborn|modpack
+E8iFweGt|DB's Farmtopia|dbs-farmtopia|modpack
+sHO3MhQx|Strut Your Stuff (Struts)|strut-your-stuff|mod
+vqIHpi0h|等价无尽机械 - PeojectE Avaritia Create|peojecteavaritiacreate|modpack
+a6r2vLKE|NotiFine|notifine|modpack
+zSCiKf8X|BetterMan|betterman|modpack
+E1PEVdVt|Lunar Fps|lunar-fps|modpack
+5roWs6VO|Bedrodium|bedrodium|mod
+SzRYBMyL|Roguecraft [OFFICIAL]|roguecraft-official|modpack
+rfj2v0X6|Size Shifting Potions|sizeshiftingpotions|mod
+fgDe5pB3|Spirity Optimized|spirity-optimized|modpack
+cVIr8Vz1|Simple Storage Network|simple-storage-network|mod
+Kww3CpCy|Changed +|changed-plus|modpack
+s41HfLjb|From The Caves|from-the-caves-official|mod
+KaKEuH9Q|Vanilla Notebook |notebook|mod
+BXJ8x9oT|Cobblemon Jenny|cobblemon-jenny|modpack
+CBtq0jWL|Collision Fix|collision-fix|mod
+QCUnCyr8|Control Craft|control-craft|mod
+XaT8sLP6|Trinkets Updated|trinkets-updated|mod
+CQ7pGNKT|Exline's Furniture|exlines-furniture|mod
+lOZBoyio|Comfortable Campfires|comfortable-campfires|mod
+84zcagOb|Voxy Server Side|voxy-server-side|mod
+JyeqOA7R|FOV Changer|fovchanger|mod
+vnpqfrJN|Material Rule Compiler|zmaterial-rule-compiler|mod
+IAao6ECB|Pufferfish's Unofficial Additions|pufferfishs-unofficial-additions|mod
+BSVvfllR|Music Control|music-control|mod
+rsBLWxD0|Fantasy Weapons (Medieval Series)|fantasy_weapons|mod
+yWZYDU0J|Time On Display|time-on-display|mod
+fin1PX4m|Inline|inline|mod
+bUNifErl|Oh My Gourd!|oh-my-gourd|mod
+mRBMgFpa|Fake Death Messages|fake-death-messages|mod
+K8pn1qHf|OAuth|oauth|mod
+Ewlys7Si|Zenith Attributes Renewed|zenith-attributes-renewed|mod
+H0x6CMOI|Third Person Maps|third-person-maps|mod
+3RUivYTo|Serene Shrubbery (Fabric)|serene-shrubbery-fabric|mod
+yE4MbG65|Concurrent Chunk Management Engine for Forge|c2mef|mod
+pLxsKvNt|Reliable Remover|reliable-remover|mod
+4UNJZ4cX|Legacy Skins|legacy-skins|mod
+taN3HInZ|KubeJS Thermal|kubejs-thermal|mod
+S4LrRnI7|Diggus Maximus|diggus-maximus|mod
+pp7kIrlM|Konfig|konfig|mod
+TkC4Gtkt|Lazurite|lazurite|mod
+Tg5fXO1x|Crafting on a Stick|crafting-on-a-stick|mod
+CAsFfbXy|Tensura:Dungeon|tensuradungeon|mod
+bj4a8NjJ|Village Taverns (RPG Series)|village-taverns|mod
+UblF21s1|Projectiles|projectiles|mod
+fYAofsi6|Smaller Nether Portals|smaller-nether-portals|mod
+wxWOoXgy|Wawla - What Are We Looking At|wawla|mod
+Hl4ARA1z|Reliable Recipes|reliable-recipes|mod
+aQBO03zj|Longer Following Time|longer-following-time|mod
+roxihOCb|Spice of Fabric|spice-of-fabric|mod
+nDTiZfjW|Skyblock Tweaks (1.21) – Hypixel Skyblock|sbt|mod
+j5LquiGA|Naturally Charged Creepers|naturally-charged-creepers|mod
+ePxok8ID|Cobblemon Utility+ (IVs, EVs, & More)|cobblemon-utility-plus|mod
+2tf0NTTM|Placement+|placement-plus|mod
+aLVC5usA|Create Aeronautics: Compatibility|create-aeronautics-compatability|mod
+rHpb85Mf|ZeroCore|zerocore|mod
+ONbfwGTw|Integrated Catalcysm|integrated-catalcysm|mod
+BOVAW87Z|More Hitboxes|more-hitboxes|mod
+GRqrodjM|Create More: Package Couriers|create-more-package-couriers|mod
+BngtDh26|ItemPhysic Lite Config|itemphysicliteconfig|mod
+5PsMUIsq|VinURL|vinurl|mod
+HNsMvuaQ|BBS mod|bbs-mod|mod
+MC6hfccQ|Item interactions mod|item-interactions-mod|mod
+MAuPqvf1|Create: Train Perspective|create-train-perspective|mod
+5eeNuTVB|Create: Copies & Cats|create-copies-cats|mod
+w1AXlLHd|Neutral Animals|neutral-animals|mod
+DHb4dWwO|Cobblemon Pokerus|cobblemon-pokerus|mod
+MD6yYHfJ|Path Under Fence Gates|pathunderfencegates|mod
+I3mWDgfy|Sable: Ragdolls|sable-ragdolls|mod
+gEWECBVL|Create: Gears n' Kinetics|gears-n-kinetics|mod
+vLhkn5ux|Dimensions of Alex's Caves|dimensions-of-alexs-caves|mod
+ecwMmZnK|LYIVX's Core|lyivxs-core|mod
+v1NZJevY|Adorable Eggs|adorable-eggs|mod
+tIKBCqVe|PTRLib|ptrlib|mod
+e4G0uSdm|Brewin' And Chewin' [Fabric]|brewin-and-chewin-fabric|mod
+kL7Bjgmw|Bard (RPG Series Plus)|bard-more-rpg-classes|mod
+FOXoL6St|Curse of Pandora|curse-of-pandora|mod
+rT4FBoKu|Mob Drops Recipes [End]|mob-drops-recipes-end|mod
+WOg9lm4u|Villager Recruits|villager-recruits|mod
+uJPRsP9Q|Rough Tweaks Revamped|rough-tweaks-revamped|mod
+z7dzpcw6|Additional Attributes|additional-attributes|mod
+uWn64pD9|Create: Harmonics|create-harmonics|mod
+XwvK7Tzg|Useful Spyglass|useful-spyglass|mod
+ip56ktP9|YANDO's Villager Names|villager-names|mod
+TkeWvQw9|No Double Sneak|no-double-sneak|mod
+nOUYhAZV|Sherds API|sherdsapi|mod
+fWANN5B2|VMinus|vminus|mod
+2vzHL83v|Dark Doppelganger - Irons Spells And Spellbooks Addon|dark-doppelganger|mod
+QXMadwaJ|StarSource|starsource|mod
+uDBLJfwG|Your Reputation (Jade)|your-reputation-jade|mod
+7hJZhArg|SoundTweaks|soundtweaks|mod
+iQYnQIfP|Realistic Torches|realistic-torches|mod
+yzNFLSqx|Screencapper|screencapper|mod
+3WAUHe3k|BedrockWaters|bedrockwaters|mod
+Hxpt6E6j|XiaoXingEEsStorageFoodEater|xiaoxingeesstoragefoodeater|mod
+Gv3VVf1s|Why stacks of 16?|why-stacks-of-16|mod
+HeyHGg62|Numerical Enchantments|numerical-enchantments|mod
+dvXkdgAc|Optimal Aim|optimal-aim|mod
+sElBpAJt|Expanded Combat|expanded-combat|mod
+NoznOJXq|Spiders Produce Webs|spiders-produce-webs|mod
+9kNC5Mrh|BuildPaste - Instant Structures|buildpaste|mod
+a7yNQPzW|Project Expansion|project-expansion|mod
+xzodQEJb|Ember's Underground Rooms|embers-underground-rooms|mod
+OpQzuo63|Black Bar Concealer|black-bar-concealer|mod
+Dc4g4seU|Online Emotes|online-emotes|mod
+Udc4ShgP|Protection Balancer|protection-balancer|mod
+HyKmtI3L|Furnace Recycle|furnace-recycle|mod
+G4jSHKNt|CICADA Cape Fix|cicada-cape-fix|mod
+gxoNIjg6|Create Track Map|create-track-map|mod
+vUaF67Ot|DragN's Valiant Vehicles!|dragns-valiant-vehicles|mod
+2n7aYFjU|FiveHead|5head|mod
+s8ArL8v9|Inferno|infernohttyd|mod
+QAQLxRo9|Caelum - ArdaCraft Edition|caelum-ardacraft-edition|mod
+2IyQrutX|AntiPortals|antiportals|mod
+ponNOBwQ|Arcane Vortex|arcane-vortex|mod
+7R2BqYPs|Spartan Weaponry Addon Toolkit|spartan-weaponry-addon-toolkit|mod
+U6d1TJQm|String Dupers Return|string-dupers-return|mod
+S7d8HCPo|JIngHui|jinghui|mod
+qekxLrOP|Cobblemon Info for REI / JEI / EMI|cobbledex-rei-emi-jei|mod
+vTvnv7qp|GTNH Lib|gtnhlib|mod
+JJ3q7W2X|Voiceless Survival|voiceless-survival|mod
+t7eXC8r7|Gear Core|gear-core|mod
+Jrmoreqs|Advanced Backups|advanced-backups|mod
+EvuYS8gZ|Sky's Overworld Netherite|skys-overworld-netherite|mod
+7x3oDLDY|Danny's AOT|dannys-aot|mod
+fW8woQj4|Podium|podium|mod
+GrWHmNse|Random Advancement Giver|random-advancement-giver|mod
+VqI5EAmI|Eat an Omelette|eat-an-omelette|mod
+SOw6jD6x|Advanced Peripherals|advancedperipherals|mod
+o2oFdqXS|Chat Calc|chat-calc-kt|mod
+X8CywXiK|Trotting Wagons|trotting-wagons|mod
+F9Vuwq3S|Immersive Ores|immersive-ores|mod
+kiByZ6gx|Map Link  (formerly Remote Player Waypoints for Xaero's Map)|maplink|mod
+PuR4vDBo|Items Displayed [NeoForge]|items-displayed-forge|mod
+YT5K34AB|Corail Tombstone|corail-tombstone|mod
+mHeNceaH|Yet Another Bingo|yet-another-minecraft-bingo|mod
+DNECjG17|ShadowizardLib|shadowizardlib|mod
+pJWTXnch|✨ Viner ✨|viner|mod
+KsqvI0hD|Drive-By-Wire with Sable|drive-by-wire-sable|mod
+gnwDU966|Better Than Wolves|better-than-wolves|mod
+13RpG7dA|Image2Map|image2map|mod
+1LtXIG7a|Serene Seasons Fix|serene-seasons-fix|mod
+g6bnDQis|Swashbucklers|swashbucklers|mod
+3nU27iQQ|Fast Xp|fast-xp|mod
+GMrNnOis|Create: The Air War|create-the-air-war|mod
+PiuygVWJ|Server Pack Unlocker|server-pack-unlocker|mod
+DHQA06r4|PlayerAbilityLib|pal|mod
+Vrr7WtS4|JinxedLib|jinxedlib|mod
+YD3LM4aF|Heart Indicator|heart-indicator|mod
+VZptDEBF| Server Tab Info|server-tab-info|mod
+bQ6A3XNE|Enhanced Sound Control|enhanced-sound-control|mod
+iWwn7s9U|Giant Spawn|giant-spawn|mod
+ZbFzEauY|Packed Up (Backpacks)|packed-up-backpacks|mod
+qpZgAErQ|NoFrills|nofrills|mod
+IkJ2gbjT|Cobblemon: Extra Structures|cobblemonextrastructures|mod
+qtPMklut|C2ME OpenCL Acceleration Module|c2me-ocl|mod
+65qOM4nb|Nether API|nether-api|mod
+EsYqsGV4|Sit!|sit|mod
+PRy8Khga|Auto Reconnect Reforged|autoreconnectrf|mod
+3tYsgtNr|[TACZ] DeltaForce Melee Pack|deltaforce-melee-pack|mod
+u9J9M7PQ|Butcher's Delight Foods|butchers-delight-foods|mod
+5quKCo8J|Tax' Cave Writer|taxcavewriter|mod
+DCPUF5Rv|Ultimate Car Mod|ultimate-car-mod|mod
+f3WJvB4r|Surveystones|surveystones|mod
+zf4Szzx2|Immersive Portals for (Neo)Forge|immersive-portals-neoforge|mod
+fKNwbN70|Cobblemon Pokedex (Cobbledex)|cobblemon-pokedex|mod
+4vM781yC|Manor's Bounty|manors-bounty|mod
+CZaz7aje|Create: Additional Logistics|create-additional-logistics|mod
+ilfn0HT9|Dynamic Music Updated|dynamic-music-updated|mod
+TXoSDUCh|CobblemonExtras|cobblemonextras|mod
+BnXpPaut|Fluidlogged|fluidlogged|mod
+P0w3IrnX|WATERMeDIA: Platform Extension|watermedia-platform-extension|mod
+biNmuvyg|Orbital Railgun|orbital-railgun|mod
+DH83K7CS|Miscellaneous Metals (Formerly Marbled's Core)|miscellaneous-metals|mod
+Bc74RbD1|Stackable|stackable127|mod
+jCrJ4iGH|Jade Sable Compat|jade-sable-compat|mod
+Pkj2hNRk|iron's spellbooks arcane essence blocks|irons-spellbooks-arcane-essence-blocks|mod
+V1CFwy2A|Lanterns Belong on Walls|lanterns-bow|mod
+lFr5Bbfo|SuperOreBlock|superoreblock|mod
+OoMgWV72|Fake Fabric Loader|fake-fabric-loader|mod
+6UbQDdoj|No More Poison with Regeneration|nmpr|mod
+VL4V3sqR|Shut Up MCD|shut-up-mcd|mod
+34yoGR5W|outln.frombelowland|outln.frombelowland|mod
+nqVt6aES|TARDIS Refined|tardis-refined|mod
+jfBHPmBR|Armor Set Bonuses|armor-set-bonuses|mod
+nbg22QFg|Crash Utilities|crash-utilities|mod
+UvEHlX52|Scaling Health|scaling-health|mod
+F33t24Wi|Shrines Structures|shrines|mod
+R7v2CVtM|No.IXAPI|no.ixmodapi|mod
+wQlT8uIq|Zombie Villagers From Spawner|zombie-villagers-from-spawner|mod
+f4hp6FTb|Grappling Hook Mod: Restitched|grappling-hook-mod-fabric|mod
+XWEESDPe|Extra Origins|extra-origins|mod
+eEpWUjwq|Farsighted Mobs|farsighted-mobs|mod
+2nz0kJ1N|NoExpensive|noexpensive|mod
+CETpiisl|Rats|rats|mod
+pgz6omHw|Jaggies Begone|jaggies-begone|mod
+AWGqBEjs|Mine Mine no Mi|mine-mine-no-mi|mod
+O3hKBfwC|Create Cafe|create-cafe|mod
+NKPOiJ04|Hit Feedback|hit-feedback|mod
+kXygSBVI|Traverse|traverse|mod
+4AiJdRfV|Radon|radon|mod
+q8MC5tW2|Bits And Chisels|bits-and-chisels|mod
+jInKP2Pu|Wiki Cobblemon|cobblewiki|mod
+ULzrAD1U|Create: SchematicChecker|createschematicchecker|mod
+6uYEuMuO|The Irritator [HORROR] [DWELLER] [CRYPTID]|the-irritator-dweller|mod
+YfOlc91N|Light Overlay|light-overlay|mod
+MnVl1TMN|Obfuscated - horror chat responder|obfuscated|mod
+th4Wn63R|Comics Bubbles Chat|comics-bubbles-chat|mod
+DohVVqgL|Disable Accessibility Screen|disable-accessibility-screen|mod
+Mcs3cqJ1|Even More Instruments!|evenmoreinstruments|mod
+LS20Llnw|Better Tab Info|bettertabinfo|mod
+K3RHGadZ|Panorama Screenshot|panorama-screenshot|mod
+kYIaHHfw|Alex's Mobs Continued|alexs-mobs-continued|mod
+rmFH8I1v|KryptonFoxified|krypton-foxified|mod
+v0cwu8bJ|Beacon Overhaul|beaconoverhaul|mod
+7UsJsd1y|Mowzie's Cataclysm|mowzies-cataclysm|mod
+6iAdBiSB|SimplesorterR|simplesorterr|mod
+ntz4ZX7h|EnlightenedBlockEntities|ebe-forge|mod
+ldWHqZwQ|Alternate Origin GUI|altorigingui|mod
+jUO7wMKn|New Visual Keybing|new-visual-keybing|mod
+EPgNYyCG|VexBot|vexbot|mod
+Ppny3rjF|First Join Message|first-join-message|mod
+9kp7blvl|Confluence: Otherworld|confluence|mod
+8MEn1Qsz|Scroll Tweaks|scrolltweaks|mod
+8O0Adq7w|WunderLib|wunderlib|mod
+XaPEV3Jl|The Dawn Era (DISCONTINUED)|the-dawn-era|mod
+Pt0JOpyz|Capsule|capsule|mod
+FdbVHPk2|Reign of Nether RTS|reign-of-nether-rts|mod
+g2HPYy8r|Show Durability|show-durability|mod
+cnIatHrN|Universal Shops|universal-shops|mod
+C255PPUX|Map Atlases|map-atlases|mod
+SIKMQqt0|PantheonSent|pantheonsent|mod
+HJKyXwfF|Tensura: KumoDesu|tensura-kumodesu|mod
+Wtv23AFN|Mythic Metals Decorations|mythicmetals-decorations|mod
+oa0DLzIW|Music Sync|music-sync|mod
+SMeShcIT|Exclusive Weapons, Armor and Tools|exclusive-weapons-armor-and-tools|mod
+lmbZMkEZ|Create: Rustic Structures|create-rustic-structures|mod
+PKoLkD98|Immersive Overlays|immersive-overlays|mod
+Df7RucLK|Respiteful|respiteful|mod
+WNpBjL0h|TaCZ Additions|tacz-additions|mod
+qRG5vR8U|Feur Extension Desert|feur-extension-desert|mod
+kSsLSjEt|Alex's Caves (Unofficial Port)|alexs-caves-unofficial-port|mod
+3FEg0A8D|Cataclysm: Spellbooks|cataclysm-spellbooks|mod
+santxgdT|Perspektive|perspektive|mod
+OwtcCsNI|Only Hammers And Excavators|only-hammers-and-excavators|mod
+ZmLgjf6f|Zetter — Painting Mod|zetter-painting-mod|mod
+3nxF3zrJ|Evil Hunter|evil-hunter|mod
+xu15hkKT|More Zombie Villagers|more-zombie-villagers|mod
+Dafp0il6|Experimental Settings Disabler|experimental-settings-disabler|mod
+fZ324GMc|Ars Creo|ars-creo|mod
+JUCZmH05|Cobble Contests|cobble-contests|mod
+UNanzCXS|MTR - Moog's Temples Reimagined|mtr-moogs-temples-reimagined|mod
+HwGFylw6|Borderless Windowed Vulkan|borderless-windowed-vulkan|mod
+H3a6cFKr|Beautiful Potions [MOD EDITION]|beautiful-potions-mod-edition|mod
+JCEMZgpO|EMI Compat|emi-compat|mod
+6CCeZxnF|Hotwire|irenehotwire|mod
+X0uEaA4Z|Ender Relay|ender-relay-ff|mod
+x6jGQw8H|CorndumGuardianReborn|corndumguardianreborn|mod
+XAqp0XTf|Fancy Warp Menu|fancy-warp-menu|mod
+ZeVD5ZBy|Alien Evolution|alienevo|mod
+YcTfIoOe|HTP CIT Resewn Optimizer|htp-citoptimizer|mod
+rDPwXXZ4|Suggestion Provider Fix|suggestionproviderfix|mod
+ZEmnOZbp|Extra Compat|extracompat|mod
+8EoIMfd7|Cobblemon Drop Loot Tables|cobblemon-droploottables|mod
+Ka02nVNv|TaCZ: Chamber Clarity|tacz-chamber-clarity|mod
+iviBLetS|(Legacy) Cake's Cosmetics|cakes-cosmetics|mod
+ZZwVawuB|Mob Drops Recipes [Nether]|mob-drops-recipes-nether|mod
+kDFtUgr8|Liquid Burner|liquid-burner|mod
+HaIJSYr6|Snow Pig [Fabric]|snowpig-fabric|mod
+KHwGUCPn|Nether Coords|nether-coords|mod
+H7ktFfSH|Dark Window Bar|dark-window-bar|mod
+oiuNWinn|Camera Mod|camera-mod|mod
+jKFstkn1|Overworld Piglins|overworld-piglins|mod
+yMtiecO6|Tinkers' Thinking|tinkers-thinking|mod
+Bm1xIawU|LeadPhysics|leadphysics|mod
+w5L2PHJU|Guide-API VP|guide-api|mod
+Xb4PfX4O|Eyelib|eyelib|mod
+lRF5nzIz|Better Conduit Placement|better-conduit-placement|mod
+jxuxsA0D|TieFix|tiefix|mod
+9jI6pmNs|ExpOrbRecall|exporbrecall|mod
+UWxXQFc7|Crab Claws|crab-claws|mod
+70LWU0bA|New:Sim-U-Kraft|new-sim-u-kraft|mod
+IJI3QuK8|Ars Énergistique|ars-energistique|mod
+rpuC10sK|Lucky TNT Lib|lucky-tnt-lib|mod
+VPPMiyrF|Hold My Items - Reforged|hold-my-items-reforged|mod
+v9fBe3H0|Goety & Spillage|goety-spillage|mod
+Jch00SNX|Surface Mushrooms|surface-mushrooms|mod
+1PfY6b5p|REI Plugin Compatibilities|roughly-enough-items-hacks|mod
+qjlkcVfy|Modefite - Item Definition Backport|modefite-item-definition-backport|mod
+l4qoXLzx|Horse Stats Vanilla|horsestatsvanilla|mod
+LF4WFeMi|CookeyMod|cookeymod|mod
+M0aimenU|Isometric Renders|isometric-renders|mod
+xVbeCJyB| Customizable Player Models Simple Voice Chat compat|cpmsvcc|mod
+2BXykn9u|SkyGuide|skyguide|mod
+aecUorJQ|Super Factory Manager|super-factory-manager|mod
+eHGYGKJz|Spice of Life Onion|spice-of-life-onion|mod
+sPhqHDEb|The Cardinal Sins|the-cardinal-sins|mod
+3j0bB3uL|Forgeshot|forgeshot|mod
+66H5fc9R|Dyed Flames|dyed-flames|mod
+q4N9H96q|Faewulf's Lib|faewulfslib|mod
+fB1gJLGX|e4all|e4all|mod
+tEJPA4Ty|Porting Lib|porting_lib|mod
+JBthPdnp|Akashic Tome|akashic-tome|mod
+flmhXQgb| Client Side Noteblocks|clientsidenoteblocks|mod
+97Az7HCf|Cobblemon Extra Data|cobblemon-extra-data|mod
+MIxwm5GN|Create: Armory|create-armory|mod
+yiMHYcdp|[TaCZ] ChaosCraft's Apocalyptic Arsernal|chaoscrafts-apocalyptic-arsernal|mod
+axZDcOCH|Wizard's Reborn|wizards-reborn|mod
+dwxBClup|Cobblemon Fixed Starter IVs|cobblemon-fixedstarterivs|mod
+iRzbJEus|Red Core|red-core|mod
+vNU5pyXC|Bigshot|bigshot|mod
+rizRiwPL|ImproperUI|improperui|mod
+k3lrwGqk|Dark Mode Everywhere|dark-mode-everywhere|mod
+fExf3hZa|Craftable Horse Armour & Saddle [CHA&S]|cha-s|mod
+ko8Qabo1|Notes|notes|mod
+emXFPmJd|Eldritch Mobs|eldritch-mobs|mod
+xEu0FTVG|Separated Leaves|separatedleaves|mod
+h2jXvxNR|Starcatcher|starcatcher|mod
+znQnhrkQ|Voxy Extra|voxy-extra|mod
+KU8N7kPc|Better Mob Combat|better-mob-combat|mod
+oPU4euBQ|BetterBlockZ|betterblockz|mod
+kc2GyRHY|Portals Gui|portals-gui|mod
+5e65FGXQ|Simple Resource Loader|simple-resource-loader|mod
+Agw7MFEL|Head in the Clouds|head-in-the-clouds|mod
+AfaWrHwE|Five Nights at Freddy's: Management Wanted | FNAF MW|management-wanted|mod
+QRYqnI15|Scout|scout|mod
+cJz6vYNZ|Age of Weapons - Reforged|age-of-weapons-reforged|mod
+8pBLL0kb|Weapons Expanded|weaponsexpanded|mod
+t7aboUWc|GD656Peek|gd656peek|mod
+lDzXAiqs|Scorched Guns 2|scorched-guns-2|mod
+yasvseig|Always Eat|always-eat|mod
+2tSS2Gg9|Arda Paths|arda-paths|mod
+NDcygmHf|World Play Time Reborn|world-play-time-reborn|mod
+7tG215v7|GregTech CEu Modern|gregtechceu-modern|mod
+fPdy2fCM|Baubley Heart Canisters|baubley-heart-canisters|mod
+EWmBPx3X|Koremods|koremods|mod
+ZZLWU8jS|Potion Bundles|potion-bundles|mod
+IQSOHVhI|Hexerei|hexerei|mod
+hIO8IsD8|RFTools Base|rftools-base|mod
+QjzFB2iK|Beneath the Wetlands|beneath-the-wetlands|mod
+aMcWnMHI|Chat Block|chatblock|mod
+5vV6tCDu|钠-汉化模组（Sodium Chinese Localization Mod）|mc1.16.5-sodium-chinese-localization-pack|mod
+MDljZreW|Reach Behind|reach-behind|mod
+oXgmplvv|Doggy Talents Next|doggy-talents-next|mod
+1KLyhGRz|Item Filters|item-filters|mod
+Qx6M2WkT|Cobblemon: Parting Gifts|cobblemon-release-rewards|mod
+RLrPqrNI|EmuNO|emuno|mod
+LvTzhSqu|Caged Mobs|caged-mobs|mod
+hCdWhw9o|Aurae!|aurae|mod
+Tsw8vbks|Ars Ocultas|ars-ocultas|mod
+3ElBohKg|Werewolves|werewolves|mod
+blQC9FUr|Colourful Earth|colourful-earth|mod
+6mVXdiOT|Ancient Aether|ancient-aether|mod
+x2wZP9kQ|Cobblemon Party Extras|cobblemon-party-extras|mod
+nJ5Q892C|TetraClip|tetraclip|mod
+jrDKjZP7|Inv View|invview|mod
+3b1CFIR5|Mob Plaques|mob-plaques|mod
+LrLZEnPl|Name Tag Tweaks|name-tag-tweaks|mod
+tHu3oHNo|Unusual Prehistory|unusual-prehistory|mod
+NSHJxibg|Elytra Pitch|elytrapitch|mod
+GkKw6pl3|MoreAvaritia|more_avaritia|mod
+VaCl9OtG|Waystones Teleport Pets|waystones-teleport-pets|mod
+6OgYdPlK|HORROR - Fake Join/Leave Messages|fake-join-leave-messages|mod
+mzgtK8pY|Punchy! Moves|punchymoves|mod
+43gwKokf|Create: EntityControl|create-entity-control|mod
+doqSKB0e|Styled Chat|styled-chat|mod
+pOQTcQmj|Charm|charm|mod
+g1BboDNl|LambDynamicLights [Unofficial NeoForge]|lambdynamiclights-unofficial-neoforge|mod
+GYK6Gk8R|Ars Additions|ars-additions|mod
+tNai0h2Y|Sleep Tight|sleep-tight|mod
+s4B19O5h|Macaw's Oh The Biomes You'll Go / We've Gone|macaws-byg-bwg|mod
+s86X568j|Chunky Border|chunkyborder|mod
+SOLWeImS|Ok Boomer|ok-boomer|mod
+BaqCltvf|Curios API Continuation|curios-continuation|mod
+jImqv1M5|Climbable Ropes for Create Aeronautics|create-aeronautics-climbable-rope|mod
+nvQ28o2i|Datapack Load Error Fix|datapack-load-error-fix|mod
+IgftU6Mn|Cool Rain Reforged|cool-rain-reforged|mod
+XM0ifg8q|Create Ratatouille|create-ratatouille|mod
+OeGdeWEj|Create: Wizardry|create-wizardry|mod
+WWLeFuHa|Voice Messages|voicemessages|mod
+XgPGTppa|The God|the-god|mod
+DwE83ioX|Redstone Pen|redstonepen|mod
+ywwXJDli|Lootrmon: Lootr & Cobblemon Gilded Chest Compatibility|lootrmon|mod
+awWvXlb2|Fright's Delight|frights-delight|mod
+Tv58SCnQ|Touhou Little Maid: Orihime|touhoulittlemaid-orihime|mod
+oUoetxfR|Wall-Jump TXF|wall-jump-txf|mod
+9Ue9jzVu|Bewitchment Tweaks|bewitchment-tweaks|mod
+b9aFBeGb|Zombie Variants Overhaul|zombie-variants|mod
+xsFn8GIq|Clear Void|clear-void|mod
+DcxOJQkT|Healthy Water|healthy-water|mod
+shVMaevq|Toggle Sprint Display|toggle-sprint-display|mod
+bxn6Iwdo|Mixin Booster 🦀 Sp🧽nge Mixin Ultimate ⚡ Exterminator ☠️ MK2|mixinbooster|mod
+yYE9h4iu|CITResewnNeoPatcher|cit-resewn-neopatcher|mod
+QgxY6tZf|You Died|you-died|mod
+srqzRpcV|Fluffy Fur|fluffy-fur|mod
+FDqBVN2B|Punchy! x Tiny Takeover|tiny-takeover-x-punchy|mod
+MnavVAzj|Veinminer|sgtveinminer|mod
+LYhFZWpP|Mob Drops Recipes [Overworld]|mob-drops-recipes-overworld|mod
+LUwpuw0l|Yet Another Recipe Conflict Fixer (YARCF)|yarcf|mod
+ofdM7yJE|Ecliptic Seasons|ecliptic-seasons|mod
+2zhQmVfn|mrqx`s Slashblade Core|mrqxs-slashblade-core|mod
+rqFWfVlz|Apotheosis|apotheosis|mod
+5m2kV8xK|[NTGL] NukaTeam's Gun Lib|ntgl|mod
+IcERKldh|BetterEnd: New Dawn|betterend-neoforge|mod
+O6Sh7btX|Grabby Mobs|grabby-mobs|mod
+iRE67WIn|Piglin Proliferation|piglin-proliferation|mod
+6DdCzpTL|mclo.gs|mclogs|mod
+7jOxn6qJ|Mahou Tsukai|mahou-tsukai|mod
+RCVgMVGI|Ender Pearl Swap|ender-pearl-swap|mod
+FFeAJNCx|Preloading Tricks|preloading-tricks|mod
+WfPGKC8F|Born in a Barn|born-in-a-barn|mod
+pSd78c83|Cobblemon Unimplemented Items|cobblemon-unimplemented-items|mod
+ZYLnkiVu|Flat Bedrock|flat-bedrock|mod
+wCbFXJKH|Darker Depths|darker-depths|mod
+LcafSQPm|Inventorio|inventorio|mod
+7KCNsGPM|Create: Gunsmithing|cgs|mod
+BT6ySFDE|Queen Bee|queen-bee|mod
+g0mmcQV2|Undead Nights - Zombie Horde Nights / Hordes|undead-nights|mod
+Nw0MStSd|Missing Wilds|missing-wilds|mod
+ugIdhQx4|PackagedAuto|packagedauto|mod
+JVIyMkGt|Early Loading Screen|early-loading-screen|mod
+H9Ib63lK|EtSTLib|etstlib|mod
+WpXfePbg|Fowl Play|fowlplay|mod
+gEUERjxK|Data Loader|dataloader|mod
+ktECB2Rv|Architect's Palette [Fabric]|architects-palette-fabric|mod
+mzD0SMDk|Mob Catalog|mob-catalog|mod
+kytQQtog|SlashBlade Resharped RenderFix Patch|slashblade-resharped-renderfix-patch|mod
+6jH64T6j|Ice and Fire: Dragon Finder|ice-and-fire-dragon-finder|mod
+pzR01ieE|Endless Biomes|endless-biomes|mod
+74g7isNi|Omnixerio Modding Library|ultreonlib|mod
+HZmhgdJk|WunderLib: New Dawn|wunderlib-neoforge|mod
+sdQwPACz|Dreamshift|dreamshift|mod
+q8k4zHw5|Trimmed|trimmed|mod
+cK0i8gTV|EMICompat|emicompat|mod
+DMDVFZSF|[Let's Do] Lili's Lucky Lures|lets-do-lilis-lucky-lures|mod
+RpUNthCL|Aggro Indicator|aggroindicator|mod
+QQHfjcrs|Whispers of the Wendigo|whispers-of-the-wendigo|mod
+38pHU3u5|Custom Portals|custom-portals|mod
+JyytxgF6|MultiBeds|multibeds|mod
+rhlxxfpH|SaveMod|savemod|mod
+T8h6Gr5g|Sophisticated Storage in Motion (Unofficial Fabric port)|sophisticated-storage-in-motion-unofficial-fabric-port|mod
+yr0jD7dM|Alpha's Rise|alphas-rise|mod
+crxsDbEo|Easy Mob Farm|easy-mob-farm|mod
+oDobngty|Homeostatic|homeostatic|mod
+eNF4Bfla|Now Playing|now-playing|mod
+rJvxBgdw|Legacies and Legends|legacies-and-legends|mod
+AGwutJJF|Biome Moss|biome-moss|mod
+RV4ezinu|Call of Yucatán|call-of-yucutan|mod
+LlSMGYzF|Very Many Players (Forge)|vmp-forge|mod
+LQlQFBH9|Stacked Blocks: Farmer's Delight|stacked-blocks-farmers-delight|mod
+iYVih5qu|Blossom|blossom|mod
+Tlo2tahX|Extra Disks|extra-disks|mod
+FZb6dmQf|Create: Ironworks|create-ironworks|mod
+2FJutzEL|Oreganized|oreganized|mod
+4paZYryj|VzlingLib|vzlinglib|mod
+jv8hXuHT|Valkyrien Pirates|valkyrien-pirates|mod
+Ui0aohNY|Cobbled Armor & Tool Trims - Cobblemon|cobbled-armour-trims|mod
+FaUysFni|Vampires Need Umbrellas|vampires-need-umbrellas|mod
+qtL9D2UT|Tensura: Reincarnated Addon|tr-addon|mod
+PJvJUdGw|Armory (RPG Series)|armory-rpg-series|mod
+tEcCNQe7|Improved Signs|improved-signs|mod
+EpKz6cxj|Map In Slot|map-in-slot|mod
+LQdpBqdS|Time in a bottle|time-in-a-bottle-universal|mod
+wvCSIW08|VM Translation Utility|vmtu|mod
+3PLAyBxz|Bigger Sponge Absorption Radius|bigger-sponge-absorption-radius|mod
+gFlYdPkO|The Deep Void|sombrius-the-deep-void|mod
+bofl4NBM|Player Health Indicators Invisible Support|player-health-indicators-invisible-support|mod
+BnayHqNs|Unknown5473lib|unknown5473lib|mod
+gJKLGvbS|Ghost|ghost|mod
+uveZLBGh|Skeletal Remains|skeletal-remains|mod
+b5JMdB5V|Squat Grow|squat-grow|mod
+yaRitiLw|Walkie-Talkie|walkie-talkie|mod
+dnVvH3YP|Pickable Pets|pickable-pets|mod
+yxfPh2QX|Angling|angling|mod
+OHdWexoI|Refined Storage (Fixes) Mixin|mct-refined-storage-mixin|mod
+kVIxLqso|Create Train Utilities (Create Train Doors)|create-trainutilities|mod
+N5EQhK31|SmartSearch|smartsearch|mod
+l1qibtk8|Secret Routes Mod|secret-routes-mod|mod
+j7CRHkQ6|AshVehicle|ashvehicle|mod
+kr8MOAlY|Mob Collision Off|mob-collision-off|mod
+OZhUIuou|Create: Deployer API|deployer|mod
+rVTSwggw|Classic and simple status bars|cssb|mod
+TjdLmzvL|Shade & Saturation Slider|shadeandsaturation|mod
+tVeR4oKO|Diggus Maximus Reborn|diggus-maximus-reborn|mod
+HfTvoVqY|On Soul Fire|on-soul-fire|mod
+rTvWs5Jz|tetracelium|tetracelium|mod
+aElOPygl|ShowFPS|showfps|mod
+PTGd6dWp|Mo' Structures (NeoForge/Fabric)|mo-structures|mod
+GS5Qkj3H|Backup Manager|backup-manager|mod
+3Gdi7Qgq|Sky GUIs|sky-guis|mod
+Pl40cz5L|Command Block Sceptre|command-block-sceptre|mod
+1Q8vmqRK|This boat is MINE!|this-boat-is-mine|mod
+PsS0ZPEe|Wetland Whimsy|wetland-whimsy|mod
+jZ1T46Hr|HorseInBoat|horseinboat|mod
+lW22drsL|Fake Date|fakedate|mod
+yp54zbH9|Pandora's Box|pandoras-box|mod
+GriMtaoD|Conjuring|conjuring|mod
+jCWscvFw|PVP OPTIMIZER|pvp-optmizer|mod
+V1UmcEMX|VLib|vlib|mod
+yl6ylodU|Third Person Shooting: Zero|third-person-shooting-zero|mod
+bvgy8HrZ|CC: VS|cc-vs|mod
+Og8URFfs|ArdaCraft LODs Downloader|ardacraft-lods-downloader|mod
+qVZh767G|Create: Vintage|create-vintage-unofficial-port|mod
+9cz66Qto|Uncraft Everything|uncraft-everything|mod
+GOKA9KZY|Better Beacon Placement|better-beacon-placement|mod
+OAbHh6LQ|Disable Structures|disable-structures|mod
+YCPmkFAm|Create: Dynamic Village|dynamic-village|mod
+G62vhGwQ|JoJo: Ripples of the Past|ripples-of-the-past|mod
+GDpe4LHD|Desired Servers|desired-servers|mod
+cpbKeMPQ|Librarian Trade Finder|librarian-trade-finder|mod
+UUErFmkX|JourneyPAC|journey-pac|mod
+UCovMYfx|Elysium Core|elysium-core|mod
+Bnsrfd1o|ConfigAnytime|configanytime|mod
+FCzmUKBr|Inventory Interactions|inventory-interactions|mod
+ScHJEcrM|[SBW] Vintage Vehicle Pack|sbw-vintage-vehicle-pack|mod
+gNPz4Cy4|Egg Delight|egg-delight|mod
+y7TzXi4L|Berry Pouch [Cobblemon]|berry-pouch|mod
+h3r1moh7|Command Macros|command-macros|mod
+10UMLVgM|KubeJS Diesel Generators|kubejs-diesel-generators|mod
+DYtNBtIy|NPC Studio|npc-studio|mod
+XLsvc8Ld|KubeJS Iron's Spells|isskjs|mod
+Ct11Kuii|Kaleidoscope Cookery Refabricated|kaleidoscope-cookery-refabricated|mod
+BFiJtNgD|NoHurtCam+|nohurtcam-plus|mod
+7qPEjpyt|Move Boats|move-boats|mod
+iu1jkWqa|XNet|xnet|mod
+HUVG5gEu|Tridents 'n' Stuff|tridents-n-stuff|mod
+J3VVx8dO|Wooden Shears|wooden-shears|mod
+tWqI1yhH|Freecam (Fair Play)|legacyfreecam|mod
+6QQe8Ldy|Hodgepodge|hodgepodge|mod
+ur82ldLX|Chance Cubes|chance-cubes|mod
+sdSn3wvy|Hephaestus|hephaestus|mod
+Hc74m2Yc|Giantess Toki & more|giantess-toki|mod
+oPwMsrcf|FTB Quests Optimizer|ftb-quests-optimizer|mod
+RtmujAUl|Softer Hay Bales|softer-hay-bales|mod
+cqC8Bgcm|Recipe Book Delight|recipe-book-delight|mod
+idkvShUy|Extreme Reactors|extreme-reactors|mod
+qlYgxL0E|Jujutsu Kaisen: Cursed Fate|cursed-fate|mod
+SevsTfWN|GlintColorizer|glintcolorizer|mod
+razcXGXv|ScreenshotToClipboard|screenshottoclipboard|mod
+RJ4U0qmn|Server-Side Horror|server-side-horror|mod
+EuTS81Z3|Modular Routers|modular-routers|mod
+EiEOyeoL|JEITweaker|jeitweaker|mod
+htaRjgnu|MoreLeads|moreleads|mod
+wZNh7SDS|SmoothHud|smooth-hud|mod
+9Qm19XSM|Create Horse Power|create-horse-power|mod
+Ye73E82r|Horse Combat Controls|horse-combat-controls|mod
+7n3HbHSE|RFTools Utility|rftools-utility|mod
+e00stJKZ|FermiumBooter|fermiumbooter|mod
+DqIJgy14|Bouncier Beds|bouncier-beds|mod
+xmhmr70o|Electrodynamics|electrodynamics|mod
+mb68eIfx|Sky Villages|sky-villages|mod
+MxjO3Kkh|One Key Miner|onekeyminer|mod
+oQCVgXIL|Hadean Breathe|hadean-breathe|mod
+FH4YDbIf|Custom Glint|custom-glint|mod
+HXsmHiKu|RollingGate|rolling-gate|mod
+FRBxogjw|OriginsTweaks|originstweaks|mod
+Yr9J16k6|View Bobbing Options|viewboboptions|mod
+UYrNpKJN|Stacked Blocks|stacked-blocks|mod
+zEcqovh2|EfficientHashing|efficient-hashing|mod
+e6vNsbAm|VintageFix|vintagefix|mod
+kcZ7kwxx|Create Optical|create-optical|mod
+oCBQFmrZ|Phosphor Legacy Forge|phosphorlegacyforge|mod
+Vod0bt60|Barista - Window Title Editor|barista|mod
+W6j9FmVg|TACZ: Plus|tacz-plus|mod
+nqagUeq9|Armor Hud by Mcjunky33|armor-hud-by-mcjunky33|mod
+z7WhFkyW|Moyai|moyai|mod
+CORVJbiT|Wynnventory|wynnventory|mod
+puTJzCb0|Lava Fishing|lavafishing|mod
+j5gjLUvf|AvaritiaNeo|avaritianeo|mod
+ZGxtWu73|Aeronautics Camera Sync|aero_cam_sync|mod
+f12ixI8d|The Midnight|the-midnight|mod
+tRdRT5jS|Click Mobs|clickmobs|mod
+23PBx0DP|Telepistons|telepistons|mod
+2a8fg8M6|Unnamed Sea|unnamed-sea|mod
+xgjvEen1|Warium|warium|mod
+Mi8k2ip4|Unlocked Typing|unlocked-typing|mod
+p5wmRC3H|Only Hammers|only-hammers|mod
+vITmEkpU|Elytra Swapper|elytra-swapper|mod
+16vhQOQN|MiniMOTD|minimotd|mod
+w1viOIl8|Panorama ScreenMake|panorama_screen|mod
+JnrDtPAE|Better Runtime Resource Pack (BRRP)|brrp|mod
+45CeEOgI|Trinkets and Baubles Reforked|trinkets-and-baubles-reforked|mod
+1hE7Zixf|GD656MotionHUD|gd656motionhud|mod
+Xt7qZAZo|NarrusYeetus|narrus-yeetus|mod
+aXReRvgU|McMouser|mcmouser|mod
+CDo9Niyy|Not So Essential|notsoessential|mod
+n0S5OkPo|Extra Alchemy|extraalchemy|mod
+L6TtRc14|e4mc Retro|e4mc-retro|mod
+GgG2my3y|Armor Hider|zannaghs-armor-hider|mod
+cUhi3iB2|TabTPS|tabtps|mod
+yGr5XHdT|Feur Extension Fossil|feur-extension-fossil|mod
+AqHNT5iP|Delightful Burgers|delightful-burgers|mod
+Pqlv7VM3|Villager Workers|villager-workers|mod
+lIQY64qr|TipTapShow|tiptapshow|mod
+Y9qsR64e|Art of Forging: A Tetra Addon|art-of-forging-tetra|mod
+OCvCFPNR|Custom LAN|custom-lan|mod
+Eyw0UxEx|The One Probe|the-one-probe|mod
+rYeGeBaO|Beryl|beryl|mod
+SI5hDEuA|BetterEnd Elytra Fix|betterend-elytra-fix|mod
+yFIPn94r|Seasonal Let's Do|seasonal-lets-do|mod
+QgrK9rtJ|Create: Addon Compatibility|createaddoncompatibility|mod
+QtkeMX9L|Create: Connected Fabric|create-connected-fabric|mod
+TuSTyEIp|Limited Damage Indicator Particle|limited-damage-indicator-particle|mod
+L3eFR8i3|Thermal Locomotion|thermal-locomotion|mod
+bPTEaC7v|Chococraft|chococraft|mod
+toGHjw6t|Mekanism Community Edition CORE|mekanism-community-edition|mod
+CUQhzQjg|Ender Zoology|ender-zoology|mod
+uQorKjjW|Recipe Generator|recipe-generator|mod
+kpMfA312|Universal Grid|universal-grid|mod
+DuiEs193|Alex's Mobs - Naturalist Compat|alexs-mobs-naturalist-compat|mod
+8auYYPlH|CIT Resewn Continuation|cit-resewn-continuation|mod
+EqvAy5kA|SolLib|sollib|mod
+bRa9yz7E|Global Datapacks|datapacks|mod
+YDYPZdGj|ClickCrystals|clickcrystals|mod
+Mv7E5lAP|Cosmic Horizons|cosmic-horizons-cosmos|mod
+knrLSB8n|Create: Deep Dark|create-deep-dark|mod
+C3WmGbRg|BN Blood Particles (Forge/NeoForge)|bn-blood-particles|mod
+KEwZNpc5|AudioThrottle|audiothrottle|mod
+2CL6BDdJ|Luminous: Nether|luminous-nether|mod
+jckrUoUe|Portable Hole|portable-hole|mod
+TmYVaklx|Not Enough Items|nei|mod
+HtRy1shF|Cobblemon Expeditions|cobblemon_expeditions|mod
+RnxjxXAI|Horse Statistics|horse-statistics|mod
+MpQFUorJ|PvP BOT|pvp-bot-fabric|mod
+90Bv2iLE|Simple Nick Hider|simple-nick-hider|mod
+4IM1Rjlr|Legendary Block Entities|legendary-block-entities|mod
+lKY2kyjj|What Durability?|what-durability|mod
+t1p8V2nl|Yori3o's Grappling Hooks|yori3os-grappling-hooks|mod
+KdXn7uch|No Render Name Tags|no-render-name-tags|mod
+mAHz905I|Splinecart|splinecart|mod
+Lk3EWIOE|Casino Rocket|casino-rocket|mod
+hnruzXAw|Better Snow Coverage|better-snow-coverage|mod
+BTilh4Mp|Netherite Tweaks|netherite_tweaks|mod
+PfGFkH7g|The man from the shadow (horror)|the-man-from-the-shadow-horror|mod
+LrSy5gex|Slashblade Murasame|slashblade-murasame|mod
+XpGUobxt|VR Combat|vr-combat|mod
+7bdKEtKC|BCLib: New Dawn|bclib-neoforge|mod
+V8qsCwta|Audaki Cart Engine (Faster Minecarts)|audaki-cart-engine|mod
+ffLYPaWN|Just Enough Immersive Multiblocks|jei-multiblocks|mod
+HT2F6lNL|Luminous: Overworld|the-luminous-mod|mod
+W3alKOSq|Pure Discs - Tricky Trials|purediscstrickytrials|mod
+sFgqI5oP|Sound Culling|sound-culling|mod
+BvnRxzIF|Too Many Entities|too-many-entities|mod
+qAHEe69a|Archon Renewed|archon-renewed|mod
+7b5VoITI|What's That Slot?|whats-that-slot|mod
+Zoz5HQjH|Skip Transitions|skip-transitions|mod
+6uNpi7nI|Area Effect Clouds 3D|area-effect-clouds-3d|mod
+9ewe2JHJ|Utility Belt|utility-belt|mod
+Y4vhKn2h|Tinkers' Delight|tinkers-delight|mod
+Oo4rJCDP|Unloaded Activity|unloaded-activity|mod
+1QV9wNCJ|CobblemonTrainers (Discontinued)|cobblemontrainers|mod
+7qOxePw2|Create: Oppenheimered|create-oppenheimered|mod
+iLlwyhcZ|Moog's Glow Up|moogs-glow-up|mod
+O2WJc0f3|Brainier Bees|brainier-bees|mod
+ayPSrrVb|Brazil Legends|brazil-legends|mod
+OC1Ud2T4|SchematicPreview|schematicpreview|mod
+21JTaupZ|Create: Tank Defenses|create-tank-defenses|mod
+o5GUN4b1|PlayerEx|playerex|mod
+Uk12PwL9|Overclocked Watches|overclocked-watches|mod
+3jtC58cg|Fog Looks Modern Now|fog-looks-modern-now|mod
+LVN9ygNV|Ledger|ledger|mod
+IavCsUgJ|Happy Ghasts Boost|happy-ghasts-boost|mod
+E8eHF2Yl|Create: Tracks+|create-tracks-plus|mod
+B3INNxum|MC VR API|mc-vr-api|mod
+i0hioBIg|Culinary Construct|culinary-construct|mod
+YNXsr9uf|Unnamed Framework|unnamed-framework|mod
+FwyGRcXc|RFTools (Legacy)|rftools|mod
+9rFShhmC|SCP: Overtime|scp-overtime|mod
+m9rs3JWq|ArdaRegions|ardaregions|mod
+k2XSGtXz|HE: HariEntity|he-harientity|mod
+ZdbrmhGV|Smart Tooltip Scroll|smart-tooltip-scroll|mod
+5NYPwQRn|FastWorkbench|fastworkbench|mod
+e0IclJLr|RFTools Builder|rftools-builder|mod
+7VBSfzFP|Umapyoi|umapyoi|mod
+jnkd7LkJ|SpeedRunIGT|speedrunigt|mod
+2ygdYUcf|Coastal Waves|coastal-waves|mod
+fNJfw6Ix|Tinkers' Things|tinkers-things|mod
+OjcK2Epc|Mushroom Quest|mushroom-quest|mod
+Sza3GgEL|Create Aeronautics: Gadgets & Gizmos|create-aeronautics-gadgets-and-gizmos|mod
+c85whkNB|Cycle Paintings|cycle-paintings|mod
+aR9FhY20|AA4 Atlas|aa4-atlas|mod
+aR7rykgE|Tactical Aid|tactical-aid|mod
+F0yI8Qcm|Obsidian Equipment Reworked|obsidian-equipment-reworked|mod
+SQVj0uCB|Auto Fishing Deluxe|autofishingdeluxe|mod
+qcz8IJ9L|Dark Matter|dark-matter|mod
+kRaE85yQ|Just Enough Mekanism Multiblocks|just-enough-mekanism-multiblocks|mod
+4xxMfxFO|CravenCraft's Bloody Bits|cravencrafts-bloody-bits|mod
+hDKfXb0T|Zombie Proof Doors|zombie-proof-doors|mod
+hZw3uqi3|CMDCam|cmdcam|mod
+PjDhruSC|Skill Tree (RPG Series)|skill-tree|mod
+LPZkep5R|Kaleidoscope Grilling|kaleidoscope-grilling|mod
+sc4Mu9Zu|Linkart|linkart|mod
+CWbHbRfF|GJEB (GammaJustExtremeBright)|gjeb|mod
+jD6r2uLf|Music Player|music-player|mod
+Xkw3TXqP|Caelum|caelum|mod
+rvq6KsSD|Day Counter|ag-day-counter|mod
+IDI5Ie1o|Roundabout: The JoJo Mod|roundabout_the_jojo_mod|mod
+xrnTxPpP|Unfortunate Development (Discontinued)|unfortunate-development|mod
+fokFjwwh|Keybind Atlas|keybind-atlas|mod
+TjHVU1tK|dolphin-fix|dolphin-fix|mod
+g8z96oVH|Tinker's Planner  Reborn|tinkers-planner-reborn|mod
+QYfKDJOV|Gipples Galore|gipples-galore|mod
+R8uGDQpB|WorldWeaver: New Dawn|worldweaver-neoforge|mod
+preyrsIh|Projectile Trajectory Preview [PTP]|ptp|mod
+iv2jCzkP|Xaero's Maps x Waystones|xaeros-maps-x-waystones|mod
+rylMOguI|Entangled|entangled|mod
+a378ICDH|Haunted Harvest|haunted-harvest|mod
+PCLfY264|NewNeoBlåhaj|newneoblhaj|mod
+phrqJM0N|Right Click, Get Crops|right-click-get-crops|mod
+cfrxss4E|Screenshot Compression|screenshot-compression|mod
+uYwn8IP5|Every Compat (Stone Zone)|stone-zone|mod
+UZiq3QVW|Create: Northstar - Redux|northstar-redux|mod
+mtIxmNw5|Beautified Chat [Client]|beautified-chat-client|mod
+6ekmo61Y|Hypixel AutoTip|hypixelautotip|mod
+RGKUGobH|Custom Tooltip API|custom-tooltip-api|mod
+XrD3Auyv|Creative Fly|creative-fly|mod
+4C4XkPCE|Secure Skins|secureskins|mod
+5jVtTQGY|SkinChanger|skinchanger|mod
+gajeT6A2|Infinity Golem Boss Fight|infinity-golem-boss-fight-beta|mod
+Yr92MC4d|AAA Particles: World|aaa-particles-world|mod
+eLHPztEV|Zombies+|zombies-plus-frenzied-horde|mod
+4TSI7dRt|Dynamic Surroundings: Remastered Fabric Edition|dynamicsurroundings_remasteredfabric|mod
+uv6GyJOZ|Crosshair Tweaks|crosshairtweaks|mod
+zO7tsTJN|yyz's backpack|yyzs-backpack|mod
+QUJksyeZ|Pet Pass: Trade Your Pets!|pet-pass-trade-your-pets|mod
+UU7VUYKE|AlinLib|alinlib|mod
+tfjmPSbI|Caverns & Chasms|caverns-and-chasms|mod
+CrDd9QcD|Salt|salt|mod
+W7jJo1Cx|Ani's Tensura Add-on|anitensura|mod
+12e2QV8Q|Cobblemon Trainer Structures|cobblemon-trainer-structures|mod
+1ZpIVjxk|Testosterone Tweaks|testosterone-tweaks|mod
+6LzngQIs|Mace but 3D|mace-but-3d|mod
+ht0eTMEs|Factory Blocks|factory-blocks|mod
+Soft45xC|Create: Metallurgy|create-metallurgy|mod
+4QitwNm0|Mino++|minopp|mod
+S1jG5YV5|Simple Voice Chat Discord Bridge|simple-voice-chat-discord-bridge|mod
+p4yw0BYs|CinematicZoom Original|cinematiczoom-original|mod
+wbFL8rKi|The John Mod Reborn|john_mod_reborn|mod
+iQ2U9xwG|Underground Villages|underground-villages|mod
+4BeAEBIb|Chunksmith|chunksmith|mod
+qEZofcZM|Viltrumite|viltrumite|mod
+Vr2eDeCw|In-Game NBTEdit Reborn|nbtedit-reborn|mod
+PnhmwLM0|Create: Origins|create-origins|mod
+gH2XNhDh|Zombie Apocalypse Addon|apocolypseaddon|mod
+Obi0OZ4c|Experienced Crops|experienced_crops|mod
+2EPioYNN|Extractinator|extractinator|mod
+qyulnpBL|Korean Chat Patch|korean-chat-patch|mod
+pAmItJ0c|Mob Battle Music|mob-battle-music|mod
+XlwMlNhH|XK's Decoration|xks-decoration|mod
+VtMfe1Va|S-Lib|s-lib|mod
+L1FFB418|YAML Config|yaml-config|mod
+nIGZuP7R|Particulate💦|particulate|mod
+Ia5AwBus|Doctor Nowhere mod|doctor-nowhere|mod
+7iJ65LNI|Create More Automation|create-more-automation|mod
+Ahdn1OE0|Quality Food|quality-food|mod
+lkU3QIjf|Twilight Treehouses|twilight-treehouses|mod
+MNlxJdtO|Photonics: A raytracing engine|photonics|mod
+IQRVlbit|CB: Compressed Blocks|cb-compressed-blocks|mod
+YqFnwJHf|Scannable|scannable|mod
+w2O2In9c|WorldgenFeatureFix|worldgenfeaturefix|mod
+vo7reSUa|Bloxy's Structures|bloxys-structures|mod
+4lDrPSXX|Longview|longview|mod
+yjpXhps7|Better Enchanted Books|better-enchanted-books|mod
+ktgrt7RD|Fix Attack Lag|fix-attack-lag|mod
+DOk6Gcdi|Styled Nicknames|styled-nicknames|mod
+JrrZfsph|Lightweight Inventory Sorting|lightweight-inventory-sorting|mod
+Ud3A1Fat|Dense Flowers|dense-flowers|mod
+YiAbZis2|OpenComputers|opencomputers|mod
+Cj8jrU7n|Cobblemounts|cobblemounts|mod
+z1Dv56jq|Boss Checklist|boss-checklist|mod
+Kfr0BQO9|Enchantments-Plus|enchantments-plus|mod
+Eb9MCw6F|Soulmaster|soulmaster|mod
+KmyhssPl|Underground Village, Stoneholm|underground-village-stoneholm|mod
+lPSTdJm7|EXP Counter|exp-counter|mod
+5cWCtJmf|Furnish|furnish-furniture|mod
+JpVB2WA8|Move Minecarts|move-minecarts|mod
+R1LxuhQe|Some More Blocks|some-more-blocks|mod
+KKLrfZbI|Sprint Indicator|sprint-indicator|mod
+gPEcet33|Better Taskbar|better-taskbar|mod
+1HwCh5vX|Exp Ore|exp-ore|mod
+Kbr7Q6dr|Touhou Little Maid: Heart Pact|touhou-little-maid-heart-pact|mod
+pbYEE5qs|Off the grid dragons|off-the-grid-dragons|mod
+qlDkBPij|Jasione|jasione|mod
+WkBD5Cw5|Let Me Feed You!|let-me-feed-you|mod
+BxhPGfcK|Waystones: Sable (Create Aeronautics Addon)|waystones-sable|mod
+DUx05jFK|Dragon Mounts Remastered|dmr|mod
+3rc31Hgo|Spectrum|spectrum|mod
+tUpIHo95|Illager Warship|illager-warship|mod
+EutyxFnb|SIHYWTCAMD|difficulty|mod
+lTyodfFR|ManaitaPlus Legacy|manaitaplus-legacy|mod
+rbJ7eS5V|Discord Integration|dcintegration|mod
+wFyCClLQ|Data Attributes|data-attributes|mod
+ws61xB67|Valkyrien Space War|valkyrien-space-war|mod
+ohimQydb|Mystiques of the Wilds (Formerly Hybrids Plus)|hybrids-plus|mod
+AJzlbbzZ|Translucent Glass|translucent-glass|mod
+RlrMSsUI|EMI Farmer's Delight|emi_farmersdelight|mod
+8ThKJGCF|GokiSkills|gokiskills|mod
+emvwKT0u|Loot Table Modifier|loot-table-modifier|mod
+qelfSMnn|AE2 Import Export Card|ae2-import-export-card|mod
+n9mFA0ax|Memory Usage Screen|memory-usage-screen|mod
+CFJWaa89|Cinematic Respawn|cinematic-respawn|mod
+wcTF0Tg1|Campfire Spawn and Tweaks|campfire-spawn-and-tweaks|mod
+XUztKPS9|Aether's Delight|the-aethers-delight|mod
+TLfqKtxl|Simple Villager Follow|simple-villager-follow|mod
+tyg1IZwj|Horseshoes|horseshoes|mod
+ryYcxeeA|Rechiseled: Chipped|rechiseled-chipped|mod
+F3WCdx29|Hole Filler Mod|hole-filler-mod|mod
+2GLXmVz9|Remember My Txt|remember-my-txt|mod
+DFKpjlu6|Create: Synthetic Pressure|create-synthetic-pressure|mod
+pC9ELBuh|WaxedIcons|waxedicons|mod
+FqlAuAzY|Chest Search Bar|chest-search-bar|mod
+F1DelhsT|ProjectJJK|projectjjk|mod
+Ov5T9Rht|Connectored C2ME (C2ME fork for connector) (C3ME)|connectored-c2me-c2me-fork-for-connector|mod
+Nf2vFbov|Infinite Night Vision|infinite-night-vision|mod
+PPRbie2R|Create: Amazing Trading|create-amazing-trading|mod
+rVUtrHuM|Backported Spears|backported-spears|mod
+hReJ61of|Nyf's Quivers|nyfs-quivers|mod
+20zpzIT1|Tropicraft|tropicraft|mod
+sUbuUC7R|Actually Harvest|actually-harvest|mod
+iKEBtaGY|Leaf's Variants - An Isle Of Berk Addon|leafs-variants|mod
+5L9FxTN2|Cook your food|cook-your-food|mod
+OeM72JOF|Scuba Gear|scuba-gear|mod
+srzJgOEn|Alfheim|alfheim-lighting-engine|mod
+P5Jjjezm|Showcase Item|showcase-item|mod
+e8JtTY4h|Underwater Enchanting|underwater-enchanting|mod
+aNPQU8kd|KuroLIB|kurolib|mod
+ee0PXgfZ|Smoother Server Cosmetics|smoother-server-cosmetics|mod
+fasdaXH5|Farmer's Respite|farmers-respite|mod
+sTkQBVyo|Xander's Sodium Options|xanders-sodium-options|mod
+7TJKW5TX|Dred Dragon's|dred-dragons|mod
+zFiY2Go0|Blockus|blockus|mod
+HORzKF5l|Nametag Tweaks|nametagtweaks|mod
+2wFaq89h|Brute force Rendering Culling|brute-force-rendering-culling|mod
+aH4Sud5i|Nuclear Science|nuclear-science|mod
+xweQBqAC|MC Dungeons Artifacts|mcdar|mod
+Oi7N0Tkn|EpicFight: Annoying Villagers|epicfight-annoying-villagers|mod
+mCT9ubLg|Cobblemon Effectiveness|cobblemon-effectiveness|mod
+J6U9o3JG|HuskHomes|huskhomes|mod
+MvvRLmKg|Obsidian Equipment|obsidian-equipment|mod
+8dmJJTC3|Create Missiles|create-missiles|mod
+CNYyGWn5|CompactStorage|compact-storage|mod
+GwyFsKOX|Perspective Mod Redux|perspective-mod-redux|mod
+aeW9oim1|Create: Easy Stone Generators|create-stone-generators|mod
+1l7Rzc6k|YDM's Red Panda|ydms-red-panda|mod
+tptzZZl3|Create Aeronautics Physics Gantry|create-aeronautics-physics-gantry|mod
+sq1f0DCq|Cumulus|cumulus|mod
+JbqjOoQj|Carry On Extend|carry-on-extend|mod
+8Si3j2v5|Age of Steam  AW2 Generators|age-of-steam-aw2-generators|mod
+LBLc8Exy|DaylightChangerStruggle - ArdaCraft Edition|daylightchangerstruggle-ardacraft-edition|mod
+6mO8vMsw|Grimoire of Gaia|grimoire-of-gaia|mod
+wz31BboV|Laser Bridges & Doors|laser-bridges-and-doors|mod
+M11EPNE5|OstOverhaul|ost-overhaul|mod
+zBuk6egG|Create: Winery|create-winery|mod
+M0vIQZbt|Vestiges of the Present|vestiges-of-the-present|mod
+Kc5MpHfb|Age of Steam|age-of-steam|mod
+JGpHPgID|Ancient Warfare 3 NPCs|ancient-warfare-3-npcs|mod
+tOucrGJ4|Create: Cobblemon Industrialized|create-cobblemon-industrialized|mod
+31TqAmXC|Mod Menu (NeoForge Edition)|mod-menu-neoforge-edition|mod
+b1LdOZlE|Spirit|spirit|mod
+tBbdvEJc|Sculk Horde|sculk-horde|mod
+R2gjKEpa|Multiblocked2|multiblocked2|mod
+VvbPfXJ9|Wormhole Artifact|wormhole-artifact|mod
+Y2cfRBmm|FireClient|fireclient-smp|mod
+hs52Gjzm|Dragon Compass|dragon-compass|mod
+X8s97ySO|The Outer End|the-outer-end|mod
+X5AVmtaX|DulkirMod-Fabric|dulkirmod-fabric|mod
+y0E9vcbS|Confirm Reset Keys|confirmresetkeys|mod
+LwwtuiRk|RelicEx|relicex|mod
+URxm65AM|Better Search|bettersearch|mod
+tsc9D2wh|Burnt + Additions|burnt|mod
+onBSJreQ|E33Chat|e33chat|mod
+KzaFOUnM|DragonMine Z - Dragon Ball in Minecraft!|dragonminez|mod
+z6d6n7ve|Accessible Step|accessible-step|mod
+eWX2m1eM|Eidolon:Repraised|eidolonrepraised|mod
+BiSrUr8O|Somnia Awoken|somnia|mod
+j5axkwld|Spooky Doors|spooky-doors|mod
+TiXnKmME|Russian Metro Addon|russian-metro-addon|mod
+Si383TIH|Flan|flan|mod
+KzjvlKEN|GooeyLibs|gooeylibs|mod
+YX0eip4b|Lifesteal|lifesteal-mian|mod
+fFPOjWlN|Loot Beams Up|loot-beams-up|mod
+Ap78bKTp|Roxy|roxy|mod
+zS8uflwP|EaseGUI|easegui|mod
+nuBOPsPE|Construct's Casting|constructs-casting|mod
+cpBmCs66|GraphUtil|graphutil|mod
+NYGhKUS6|Snuffles|snuffles|mod
+rtLQjYeH|Blue Archive Halo|blue-archive-halo|mod
+pkI4SefA|Methane|methane|mod
+8CK1n7Uz|Tinkers' Advanced|tinkers-advanced|mod
+YTVu0oG8|VanitySlots|vanity|mod
+uY7EYHum|Destroy|destroy|mod
+z4qKvISN|Foi1ys Lantern Corps|foi1y-lantern-corps|mod
+bZRPxKjL|WF's Cave Overhaul|wfs-cave-overhaul|mod
+UZJuyOGB|Villagers: Far From Home|villagers-far-from-home|mod
+wmyqU46J|Delightful Sandwiches|delightful-sandwiches|mod
+v7VZE8kh|Wild Battle API|wild-battle-api|mod
+HUZkxNTQ|Mekanism Extra|mekanism_extra|mod
+8fkJAnZL|Finite Water|toffelsfinitewater|mod
+Gou1gmGj|Low Fire|low-fire|mod
+MjVuY1gY|AFK Cinematics|afk-cinematics|mod
+yzkasIPx|KryptonReno's Fabric Patcher|kreno-fpatcher|mod
+KQwxMOPD|Mekanism: Ad Astra Ores|mekanism-ad-astra-ores|mod
+t87XZEqv|Kilt|kilt|mod
+UCpxwAAu|Big Sign Writer|bigsignwriter|mod
+KzZmszIP|Viltrumite Flight|viltrumite-flight|mod
+41B2buzz|Primal|mod-primal|mod
+bnA2BmQ7|Elytra/Chestplate Swapper|elytra-chestplate-swapper|mod
+HLbPoouI|Create Aeronautics: Portable Engine Liquid Fuel|create-aeronautics-portable-engine-liquid-fuel|mod
+59WpRx9h|Why Does My Glass Sound Like That|wdmgslt|mod
+yTSyrZpM|Potion Cauldron|potion-cauldron|mod
+6awFMFjR|Ragdoll Reactions|ragdoll-reactions|mod
+FtXZNeim|Enchanted Fishing Line|enchanted-fishing-line|mod
+aMJdzVWL|Mugging Villagers|mugging-villagers|mod
+gwvWgK9g|Crimson Steve's Mutant Mobs|crimson-steves-mutant-mobs|mod
+YXlDPkfV|Burst Door Open|burst-door-open|mod
+CKI6qOiK|Overworld Quartz|overworld-quartz|mod
+BfFhIqA7| Sculk Horn|-sculk-horn|mod
+cVHhspsL|Ancient Warfare 3 Worksites|ancient-warfare-3-worksites|mod
+lNK9A4rh|Mystical Customization|mystical-customization|mod
+QKXofFZC|Terrastorage|terrastorage|mod
+3I9L4Wzz|Fabricbridge|fabricbridge|mod
+VXFg68YU|HitColor|hitcolor|mod
+KOHu7RCS|Moonrise|moonrise-opt|mod
+TNVjaBGX|Join AutoSprint Mod|join-autosprint-mod|mod
+3cnkUCbj|Jurassic Reborn|jurassic-reborn|mod
+75Ons9AY|CobbleBoom|cobbleboom|mod
+cNrIBpSY|[HUGE UPDATE] Fisherman's Haven|fishermans-haven|mod
+kzdWjLDh|Towers of the Wild: Additions|towers-of-the-wild-additions|mod
+3c2KVWQ6|MEDIEVAL CRAFT|medieval-craft-structures|mod
+SAXNvj8Z|Ancient Sands|ancient-sands|mod
+flwl1qw1|Old MC Logo|old-mc-logo|mod
+na1dL51S|Durability Plus|durability-plus|mod
+nJnsdzNR|Harmful smoke|harmful-smoke|mod
+Mjoo9rPv|Random Optimization|random-optimization|mod
+HTjxjxqK|Origins: Classes (Forge)|origins-classes-forge|mod
+6gKEW2ql|Nirvana Library|nirvana-library|mod
+SZQ5qcdn|Scorchful|scorchful|mod
+MYxjEv5n|Apprentice's Codex|apprentices-codex|mod
+MZFE37e3|Unusual Furniture|unusual-furniture|mod
+9Ya7Yyre|StrawberryLib|strawberrylib|mod
+XLhounCW|Resource Library|resource-library|mod
+fpM0odPN|MCMod Splashes PlusPlus|mcmod-splashes-plusplus|mod
+rfMJRd3C|Modern Lucky Block|modern-lucky-block|mod
+gKU2sJEW|Tetratic Combat Expanded|tetratic-combat-expanded|mod
+8k8SjeJB|TACZ Turrets|tacz-turrets|mod
+dTcj11Mz|Titlebar Changer|titlebar-changer|mod
+jEcog5Ts|Bedrock Inventory Animations|bia|mod
+cUtsYbG5|MCInstance Loader|mcinstance-loader|mod
+nwjkaKe9|Pigzilla|pigzilla|mod
+fRAVnRE7|flaming(火焰熊熊)|flaming|mod
+71LJXmxX|Create: Love & War|create-love-war|mod
+orgY0JIo|Sophisticated Inventory Interactions|sophisticated-inventory-interactions|mod
+WUvGZLgB|Shuffle|shuffle|mod
+9ggA4qiy|StepItUp|stepitup|mod
+qs326NDd|Survival Instinct|survival-instinct|mod
+EkEzjF3t|Fabric Seasons: BYG Compat|fabric-seasons-byg-compat|mod
+BKyMf6XK|Leashable Players|leashable-players|mod
+kS90mr4y|Create: Better Villagers|create-better-villagers|mod
+An633Gxh|Block Pack|block-pack|mod
+XGvP5TBn|GrowableOres|growableores|mod
+e74hc5Bq|Armor HUD Numbers|armor-hud-numbers|mod
+EE4vxUHj|Greenlight|greenlight|mod
+52I7r11d|Plants & Zombies|plants-and-zombies|mod
+xl3myxch|ApexCore|apexcore|mod
+RI1bg1tX|Better Swords Trims|better-swords-trims|mod
+smYLXoRt|Immersive Winds|immersive-winds|mod
+BX3at1x4|Technopig|technomodel|mod
+JQ8ejbmx|Spartan Weaponry: Ice and Fire|spartan-weaponry-ice-and-fire|mod
+9pubtjcn|Blocky Bubbles|blocky-bubbles|mod
+8DudH9k4|Silly's Auto Totem|sillys-auto-totem|mod
+hrVBD9fd|BLAST|blast|mod
+MdWygI5q|Rainbows|rainboows|mod
+RCRxC1tD|LittleTiles|littletiles|mod
+nFmetpvY|Mechanical Pump|mechanical-pump|mod
+MCF15nCy|Balkon's WeaponMod: Legacy|balkons-weaponmod-legacy|mod
+uIfluo9C|Create: Broken Bad ReBroken|create-broken-bad-fabric|mod
+WQC4Wtzw|Modern Splash|modern-splash|mod
+gMz0rZEq|Animal Garden - Owl|animal-garden-owl|mod
+c7sFoV9J|Not Enough Bandwidth|not-enough-bandwidth|mod
+c3Ja659P|Contagion - A Zombie Infection / Infectious Mod|contagion|mod
+tHHGzOFQ|Grappling Hook Mod: Skybound|grapplemod-skybound|mod
+tL46tfY9|Hero's Elytra Optimizer|lytra|mod
+bdPeAbPS|Pam's HarvestCraft 2 - Food Extended|pams-harvestcraft-2-food-extended|mod
+HobpdbGn|View Model|view-model|mod
+LFmwnba0|Carpet PvP Practice|carpet-pvp-practice|mod
+djv5t1An|Advancement JS|advancementjs|mod
+INs9o4St|The Ravenous|ravenous|mod
+GqdixiwC|Tool Trims Mod|tool-trims-mod|mod
+7VESbzyX|Mine Spawners|mine-spawners|mod
+bpUgmHBo|Plushables|plushables|mod
+ea7aacaC|Village Names|village-names|mod
+cGHt9WgV|Animated Loading Screen|animated-loading-screen|mod
+GON0Fdk5|skin overrides|skin-overrides|mod
+AgqoIu86|Game Discs|game-discs|mod
+TnzHcrvV|[SBW] Frontline Combat Pack|frontline-combat-pack|mod
+iW1mqMeb|You Thief: Remastered Edition|you-thief-remastered-edition|mod
+NUFDZAKS|Beltborne Lanterns|beltborne-lanterns|mod
+I8oNjZdJ|Tool Leveling+|tool-leveling|mod
+Djpjjz6B|moonstone|moonstone|mod
+LIhJdOPR|JasonConfig|jsconf|mod
+KknnracL|Flame Sweeping|flame-sweeping|mod
+4jBWaiuq|TooltipRareness|tooltiprareness|mod
+lpin1bEg|Pistorder|pistorder|mod
+rXSy9m41|Twilight Delight|twilightdelight|mod
+NHjSAFFN|Sleep Sooner|sleep-sooner|mod
+euFF2Eux|From Another World|from-another-world|mod
+SPMW1tzD|Happiness (is a) Warm Gun|happiness-is-a-warm-gun|mod
+ITCqumHN|Litematica-Printer-Easyplace-Extension|litematica-printer-easyplace-extension|mod
+T1E4i1qj|Camera Tweaks (zoom, freecam, fullbright and more!)|cameratweaks|mod
+MTt789wo|CIT: Hotfix for Enchanted Books|cit-enchanted-books-hotfix|mod
+Y2YGBPDD|Farlands Reborn|farlands-reborn|mod
+6su8A6OH|BugTorch|bugtorch|mod
+IY6pSlUL|ARLib|arlib|mod
+5GZUvxmB|Expanded Bow Enchanting|expanded-bow-enchanting|mod
+RPXnAvtA|Multiplayer Server Pause|multiplayer-server-pause|mod
+FOiJ92uI|Too Many Bows|too-many-bows|mod
+5JMG1gql|Extended Crafting|extended-crafting|mod
+aZj58GfX|EasyAuth|easyauth|mod
+rrAGfOzL|Countered's Settlement Roads|countereds-settlement-roads|mod
+KN33kvHF|Create: Missions|missions|mod
+OPNBxiZD|CC: Sable|cc-sable|mod
+1BGsoydA|Warrior Rage|warrior-rage|mod
+EiMzaPzk|FreeCamMC|freecammc|mod
+uWsLN21d|Better Client|better-client-enc|mod
+oTpvm1tF|Scorched Guns 2: Flintlocks|scorched-guns-2-flintlocks|mod
+EcH8taup|The Slumbering Omen|the-slumbering-omen|mod
+rU60qFq2|Item Restrictions|item-restrictions|mod
+py6EMmAJ|Yet Another World Protector|yawp|mod
+NYveE6yC|Ji AFK Cinematic|ji-afk-cinematic|mod
+nmJ9dZtI|Expanded Axe Enchanting|expanded-axe-enchanting|mod
+HIhV91PH|Hide Hands|hide-hands|mod
+74oZhrEe|The Roads More Travelled [TRMT]|the-roads-more-travelled|mod
+gtsvJo80|Villager Converting|villager-converting|mod
+ZD4RcHBZ|Nicer Portals|nicer-portals|mod
+xkSomfKs|Dragonfire AA Expansion|dragonfire-aa-expansion|mod
+xzWsG6hc|The Masquerade (Illager Boss)|the-masquerade-illager-boss|mod
+JKuinnWa|Keybind Fix Plus|keybind-fix-plus|mod
+VQhDBNs8|AEInfinityBooster|aeinfinitybooster|mod
+2emUKbOT|Controller Support Mod|controllermod|mod
+uOVMgoil|Theurgy|theurgy|mod
+bqOyYdKi|Gravity Changer (qouteall fork)|gravity-api-fork|mod
+LBKcRJTu|Cinematic Zoom (Fabric)|cinematic-zoom-fabric|mod
+yTTpfxdS|Easier Sleeping|easier-sleeping|mod
+FOaR4sIZ|More Banner Features|more-banner-features|mod
+SXmIbFhs|Enchanting Plus|enchanting-plus|mod
+u8V1OwVf|Identity Fix (Morph)|identity-fix|mod
+VjQ4FVMx|Better Fluid Pipes|better-fluid-pipes|mod
+xdViuRM9|Universal Mod Localizer|universal_mod_localizer|mod
+qap5C41G|ModListMemory|modlistmemory|mod
+Iairjv0A|Stellar View|stellarview|mod
+hoXcy0f7|NetMusic: LoginNeed|netmusic-loginneed|mod
+gVFdvNDw|HealthIndicator|healthindicator|mod
+KkHnyaL6|Aquarius Libs|aquarius-libs|mod
+5lpsZoRi|Flywheel (Legacy)|flywheel|mod
+jcOSOvm1|Sort It Out!|sort-it-out|mod
+d4SaGURo|EternisStarrySky|eternisstarrysky|mod
+q5i9RTSJ|Create: Metalwork|create-metalwork|mod
+lPe25xOt|Scatha-Pro|scatha-pro|mod
+wjFTvIvm|Pale Garden Backport: The Garden Awakens|pale-garden-backport|mod
+U8LaJjly|Texture Pack Folders (Like Recursive Resources)|pack-folders|mod
+MLwpdyw5|Simple Shulker Preview|simple-shulker-preview|mod
+PmLlAay9|Disable Fog|disable-fog|mod
+yRrY3XII|ExtraDelight|extradelight|mod
+eM9ZvCo1|Drawers Tooltip|drawers-tooltip|mod
+VzdCnMqW|Create: Pantographs & Wires|create-pantographs-and-wires|mod
+VrbUxhCI|Corpse x Cosmetic Armor Reworked Compat|corpse-x-cosmetic-armor-reworked-compat|mod
+8dI2tmqs|FabricProxy-Lite|fabricproxy-lite|mod
+ptis34fZ|Creeper no Break Blocks|creeper-no-break-blocks|mod
+dgkLv3Nj|Spice of Life: Maids' Dream|spice-of-life-maids-dream|mod
+FS7yzdnX|Create: Sweets & Treats|create-sweets-and-treats|mod
+hmAeYRJT|Better Spawner Control|better-spawner-control|mod
+WoKBoi0o|Cull Clouds|cullclouds|mod
+NsrKuKLH|Age of Steam  Workshop Expansion|age-of-steam-workshop-expansion|mod
+AdgLkXjp|Glowing Illagers|glowing-illagers|mod
+UcVTWyCI|Cyclic|cyclic|mod
+CdTnUpve|Here 'n' There|herenthere|mod
+L9iy5vJ3|Ballista|ballista|mod
+y7cEIWv4|UltimateSpawn|ultimatespawn|mod
+pTXV6gwq|Easy Mob Spawn Control|easy-mob-spawn-control|mod
+xhf0jJmq|Info Overlay|fpsoverlay|mod
+lqQsKUma|Wool Tweaks|wool-tweaks|mod
+SFBuyD9e|Crying Ghasts|crying-ghasts|mod
+8jJHxtdz|Pillager Caravans|pillager-caravans|mod
+qmTmOySQ|CustomCrafting|customcrafting|mod
+MmUmcwom|Soulbound Enchantment|soulbound-enchantment|mod
+a8Jk9kpK|EdivadLib|edivadlib|mod
+LWEC5GA8|WaypointsPlus|waypoints-plus|mod
+kVLbclwX|Soulful Nether|soulfulnether|mod
+TASFM9Js|Portable Spawners|portable-spawners|mod
+74piZbBF|Simple Planes|simple-planes|mod
+Hkc2j5Bf|Bundle Recipe|bundle-recipe|mod
+HnePtkev|Gym Badges|gym-badges|mod
+DhBtjMiv|TConJEI|tconjei|mod
+hFW7KOhm|Survivalist Essentials|survivalist-essentials|mod
+vgvGqW1E|ItemFig|itemfig|mod
+tFLdoQMh|Sit|stairsit|mod
+TvL1V8O5|NoRecipeBook|norecipebook|mod
+esFadCt9|Valkyrien Sails|valkyrien-sails|mod
+qm0tEl8v|item placer USE IPLA INSTEAD|item-placer|mod
+JN22OHFs|Research Station|research-station|mod
+hRxKc8ZK|Twilight Forest Cave Fix|twilight-forest-cave-fix|mod
+MXnT4UYG|Cave Dweller Evolved (Fabric)|cave-dweller-evolved-fabric|mod
+S8VritJf|Quickjoin|quickjoin|mod
+7rBlSqmp|SiliconeDolls|silicone-dolls|mod
+woulhAPh|BetterTab|better-tab|mod
+NbPqFmZs|Hidden Recipe Book|hidden-recipe-book|mod
+upBx6tuB|Epic Fight & Other Mods Weapons Compabilities|efmcompat|mod
+ylYAPOKe|Faster Ladder Climbing|faster-ladder-climbing|mod
+EnHNgJd3|A Man With Plushies|a-man-with-plushies|mod
+AWfVANdh|Better With Minecolonies|better-with-minecolonies|mod
+AtposSQj|CodeChicken Core|codechicken-core|mod
+YaZEkFmd|VS / Sable Hose Connectors|vs-hose-connectors|mod
+cRJuLZ2D|ChickensShed|chickensshed|mod
+TrneBt3p|LivelierPokemon|livelierpokemon|mod
+xTJanN3v|ArchaicFix|archaicfix|mod
+5bKeBHw2|Firmalife|firmalife|mod
+ilvNBzFn|Critical Strike|critical-strike|mod
+koiNUJ8V|Goodall|goodall|mod
+9Vo2deFq|Vampire's Delight|vampires-delight|mod
+MQyX33RX|Whisperwoods|whisperwoods|mod
+Yrq1Kyga|StartupTone|startuptone|mod
+BrGJp2pm|Kaleidoscope：Dimensions wine|kaleidoscopedimensions-wine|mod
+lwSm57fu|[Deprecated] Aquamirae - Boss Music Tweaks|aquamirae-mod-extra-music|mod
+2Vw36Ezz|Curtain|curtain|mod
+YaZ1fUTg|JourneyMap  Web Map|journeymap-web-map|mod
+yANxwqSX|filament|filament|mod
+jH6iiqkd|Productive Bees|productivebees|mod
+XQ6CZtXV|Macaw's Mystic's Biomes|macaws-mystics-biomes|mod
+iUGLCJTI|Distant Horizons SeedGen|distant-horizons-seedgen|mod
+SZhi7Jwt|Shulker Preview|shulker-preview|mod
+BSD4Ohjo|Better Block Sounds|bbs|mod
+8H6RXl2q|EnhancedTooltips|enhancedtooltips|mod
+GoCfVRkX|Celestria|celestria|mod
+ybgcuKbF|Extra Enchantments and Curses|extra-enchantments-and-curses|mod
+3oX3JnAP|Carpet Sky Additions|carpet-sky-additions|mod
+xr109llC|ExtendedAE-Plus|extendedae-plus|mod
+YtDL53HG|Entity Pin Cushions|entity-pin-cushions|mod
+f63ZlDVt|Better Narrator Error|better-narrator-error|mod
+7tl2Pt3c|MythicBotany|mythicbotany|mod
+b8Q0BxnV|Dimensional Doors|dimensionaldoors|mod
+EUmBPkQn|Plonk|plonk|mod
+SQhWMwht|Arsenal|arsenal|mod
+fxX3RlL5|BetterNether: New Dawn|betternether-neoforge|mod
+s1I3BT95|Flowing Fluids|flowing-fluids|mod
+2LREk0YS|DontCry (Horror) (Stalker) (Terror) (Scary)(Twixxel)|dontcry|mod
+uGKlslKZ|Potion Particle Pack|potionparticlepack|mod
+1r5vvCad|Flower Mimics|flower-mimics|mod
+JsJ52MHU|Wallpapers|wallpapers|mod
+K0LQpdmm|Just Enough Archaeology|just-enough-archaeology|mod
+tF7P4IlX|Dynamic Fullbright|dynamic-fullbright|mod
+aSymSNSe|Pearl Optimizer|pearl_optimizer|mod
+kFs9AeXi|Industrial Revolution|industrial-revolution|mod
+xzeX4hke|Dont Drop Your Compass|ddyc|mod
+6eYjvXFw|MmdSkin|mmdskin|mod
+BourW9Nc|Durability Tooltip|durabilitytooltip|mod
+IkQufrWh|Zigy's Player Animator API|playeranimatorapi|mod
+kvPlmCLX|Armor Visibility|armor-visibility|mod
+ccz0Dj7d|Random Mob Sizes|random-mob-sizes|mod
+y2AyXKE2|Ping Display|ping-display|mod
+47ZEUyzl|Dragon Feed|dragon-feed|mod
+dY183GiL|🔨 Frame API|frame-api|mod
+c89BhsB1|Two Players One Horse|two-players-one-horse|mod
+onz2NN2n|Armor Model API|armor-model-api|mod
+5mTUz0VW|Inventory Sorter (Configurable)|inventory-sorter-configurable|mod
+UpkHNO8R|Screenshot Message Enhancer|screenshotmessageenhancer|mod
+pOf4Y6Oo|No Shield Delay|no-shield-delay|mod
+KZOjyOXV|Time Stop Clock|time-stop-clock-mod|mod
+jD7tenmB|Shifting Wares|shifting-wares|mod
+Q7VPWopC|Auroras|auroras|mod
+ZnmdXAk2|Galacticraft-Legacy|galacticraft-legacy|mod
+eQ1Vl5eh|FromAnotherLibrary|fromanotherlibrary|mod
+ll2RO0er|Thin Air|thin-air|mod
+2GNqVOLH|ExtraLib|extralib|mod
+dWUOweyL|Animated Mojang Logo|animated-mojang-logo|mod
+9MEmQKkF|Create: More Drill Heads|create-more-drill-heads|mod
+KvhelBPU|Anchor Optimizer|anchor-optimizer|mod
+7SDalH12|Shield Lib|shieldlib|mod
+ljgxd2P8|Tom's Peripherals|toms-peripherals|mod
+l3tS9WUS|Talk Balloons|talk-balloons|mod
+ndvjwWJd|ucrashedlol|ucrashedlol|mod
+Mksh0eV4|Time Control|time-control|mod
+9iE55lp5|Loading Screen Tips|loadingscreentips|mod
+4K7Q3nqd|Actually Additions|actually-additions|mod
+EjqfdsbN|The Afterdark|the-afterdark|mod
+nCk7Sfz8|Wireless Chargers|wireless-chargers|mod
+vdIUVEqI|Copper Rails|copperrails|mod
+2HqqM3UT|Prehistoric Paintings|prehistoric-paintings|mod
+6ZPDXDaj|000.jar|000.jar|mod
+hBxmUw1S|Apocalypse|apocalypse|mod
+XGzo2c0O|MEDIEVAL CRAFT (weapons)|medieval-craft-weapons|mod
+fya5EiEr|Invasion Code Red Reborn(Illager Boss)|invasion-code-red-reborn|mod
+rLJ1qF79|Teal Lib|teallib|mod
+Z6se2s8f|ViaForge|viaforge|mod
+d4zJxq8p|Minimega|minimega|mod
+NHRXB9Bi|Create: Track Map (UNOFFICIAL FORK)|create-track-map-unofficial-fork|mod
+JWCzrgCa|Cataclysm Dimension|cataclysm-dimension|mod
+gQIpdGQl|Fancy Door Animations - Hold My Doors|fancy-door-animations|mod
+TwYypE5e|Clearviews|clearviews|mod
+CRh10iJF|AeroEngine|aeroengine|mod
+Z9OywhE4|Pam's HarvestCraft 2: Food Core|pams-harvestcraft-2-food-core|mod
+kFU5UCQz|Picture Mode|picture-mode|mod
+ECATbUJL|Bounding Box Outline Reloaded|bbor|mod
+6P28kqbu|Vein Vantage|vein-vantage|mod
+E7uiJ5bx|Dark Graph|dark-graph|mod
+1UjQ96Vt|CosmeticArmorCompatibility|cosmeticarmorcompatibility|mod
+5QMhNIHB|Spooky Music Trader|spooky-music-trader|mod
+DqKMBArS|Dumplings Delight Rewrapped|dumplings-delight-rewrapped|mod
+8lUQapTY|Wilder Flowers|wilder-flowers|mod
+1CVpKaSj|Armor Damage Limit|armor-damage-limit|mod
+EM9fahS3|Guide-API|guide-api-legacy|mod
+XeEYk41R|Ballistix|ballistix|mod
+j7Ux0G0U|Not interested!|not-interested|mod
+OQ8To4FT|Disenchanter|disenchanter|mod
+Vtzg2pos|Shifty Hotbar|shifty-hotbar|mod
+H3eKhxi7|Arc Lib|arc|mod
+QFxgeSVF|toNekoMod|tonekomod|mod
+o1BM1Yuz|Fix Experience Bug|fix-experience-bug|mod
+Ym1A9kza|TheTitansNeo|thetitansneo|mod
+VPQwbMgx|Aviator Dreams|aviator-dreams|mod
+wQpKGqNJ|Create Waystones Recipes|create-waystones-recipes|mod
+iHLDc0eo|Better Advanced Tooltips|better-advanced-tooltips|mod
+SpoXB0Dc|Skillcloaks|skillcloaks|mod
+ZVeEm331|AHZNB's Naruto Chakra Addon|ahznbs-naruto-mod-chakra-addon|mod
+R0GPb3QZ|GUI Effect Timer|gui-effect-timer|mod
+aDIwNM7S|Clean View|cleanview-particles|mod
+ZrvT3v2D|Cobblemon Mass Outbreaks|cobblemon-mass-outbreaks|mod
+LtZfKhel|Simple Clouds|simple-clouds|mod
+l0h5MtkA|Windswept|windswept|mod
+1ufrSla2|NoNarrator|nonarrator|mod
+7jXyH8Xk|Create: Simple Ore Doubling|create-simple-ore-doubling|mod
+VVE4g4rD|Cobblemon: SirDoof [1.7]|sirdoof|mod
+HgkivEjC|Teleport Master|teleport-master|mod
+ZFHzHVLh|Tokusatsu Hero Instrumentality Project|tokusatsu-hero-instrumentality-project|mod
+agTMcrPN|Cobblemon Quests Reloaded|cobblemon-quest-reloaded|mod
+uLWeFJiL|AntiBlocksReChiseled|antiblocksrechiseled|mod
+lr5YSsF9|Debug Keys (F3+T) Everywhere|f3-t-everywhere|mod
+WXhDTEXL|Farmer's Delight TFC|farmers-delight-tfc|mod
+Q2rI8IqW|Custom Glow Enchantment Outline|custom-glow-enchantment-outline|mod
+bqmWbUVO|Glore|glore|mod
+lkqOlxmM|Simply Bows|simply-bows|mod
+A3VSiTms|Health Bars|new-health-bars|mod
+zNuzb72d|Substrate|substrate|mod
+nbkDyHgy|HitBox+|hitboxplus|mod
+vg4qcCBb|Survive|survive|mod
+6X5wjPTJ|BuildCraft|buildcraft|mod
+QFCkBuIh|Create: Transmission!|create-transmission|mod
+uLZglE65|Wolf Port|wolfport|mod
+EMQzFaJ1|fuy.gg|fuy_gg|mod
+U1ACi6eg|Furniture Expanded|furniture-expanded|mod
+w5xYJ4ml|LostEra Coremod|lostera-coremod|mod
+hkanUwBv|Relics: Alex's Caves Compat|rac-compat|mod
+i7UykFeR|Modern Warfare Cubed|modern-warfare-cubed|mod
+DItE655o|BucketLib|bucketlib|mod
+9NkAnmTN|Playmate (horror)|playmate-horror|mod
+yWFc98F4|Crazy Chocobos!|crazy-chocobos|mod
+A3oZ8vhW|[TACZ] NPCs|tacz-npcs|mod
+CnalMsa0|Borderless Window|borderless-window|mod
+bG2afBot|Bottle Your Xp|bottle-your-xp|mod
+wAqah5gr|XP Obelisk|xp-obelisk|mod
+B05EUil9|DLC Manager|dlc-manager|mod
+G26sLP13|Crystal Carpet Addition|crystalcarpetaddition|mod
+aqmlcBrn|Error 404 Not Found (Horror Entity)|error-404-not-found|mod
+hlVtb1H0|Mods Optimizer|mods-optimizer|mod
+pAqS7wsC|Baubles Expanded|baubles-expanded|mod
+YXWD6pbz|Longwings|longwings|mod
+c3I7Akgu|AppleCore Unofficial 1.7.10|applecore-unofficial|mod
+ghTSyem0|More Villagers|more_villagers|mod
+T34cBZKl|ExtraStorage|extrastorage|mod
+W5NORTN9|Tome of Blood: Rebirth|tome-of-blood-rebirth|mod
+dxTydNDF|Just Enough Guns New(unofficial port)|just-enough-guns-neoforge|mod
+5nraCxl9|Slabbed|slabbed|mod
+rvR0de1E|CreatureChat™|creaturechat|mod
+ZxVa4ICg|Chat Highlight & Sound|chat-highlight-n-sound|mod
+pqfVJxqj|Changed: Minecraft Mod|changed-minecraft-mod|mod
+NBY6AFje|Heartstone|heartstone|mod
+5xKA7hq8|BigChadGuys Plus, Vol. 2 Music Discs|bigchadguys-plus-musics-discs|mod
+6Z8wT5tM|Content Creator Integration|content-creator-integration|mod
+31qnTHav|Diversity|faewufs-diversity|mod
+mR1LCArJ|Polished GUI|polished-gui|mod
+PriJM6Wm|OPAC-UI|opac-ui|mod
+OUhp5O2m|Tesseract|tesseract|mod
+smCbbfMv|SchemNexus|schemnexus|mod
+zUHF7oUB|[Tacz]Maxstuff|maxstuff|mod
+y7bA0M36|Custom Hitboxes|custom-hitboxes|mod
+MehxyiU4|Cataclysmic Combat|cataclysmic-combat|mod
+DbtUGm3z|Snowy Sniffer|snow-sniffer|mod
+is7374ZC|Replanter Plus|replanter-plus|mod
+6aRXFBGk|GUI Tween|gui-tween|mod
+qCvSZ8ra|ServerReplay|server-replay|mod
+YdsAOij6|Tinkers Construct Delight|tinkers-construct-delight|mod
+6SWRzDjk|DBTools for Axiom|dbtools|mod
+J1ueTDcI|FuelInfo|fuel-info|mod
+X8jWsfhs|Resource Gamma Util / Fullbright|resource-gamma-utils|mod
+oQxD3huq|Traveler Tool Belt|traveler-tool-belt|mod
+AhcCiL7x|Pumpkin Pie Delight|pumpkin-pie-delight|mod
+PNEi3GLK|Atum|atum|mod
+syUFsyMr|CTM Refabricated|ctm-refabricated|mod
+N2XKPu4u|MoreBeeInfo|morebeeinfo|mod
+lDYpnxit|Drive-By-Wire:Typewriter|drive-by-wiretypewriter|mod
+fmudhH0S|Create: Propulsion|create-propulsion|mod
+xDwJf4pi|Everlasting Abilities|everlasting-abilities|mod
+DfvI9QGt|Defile|defile|mod
+GMc9eFJe|Blood N Particles Mod|blood-n-particles-mod|mod
+ynxotL0Y|Alex's Mobs Extra Music|alexs-mobs-extra-music|mod
+L5xaBiBb|APTweaks: Core (11.x Classic)|adaptive-performance-tweaks-core|mod
+u8PbVnZR|Berk Furniture|berk-furniture|mod
+7No3zYTb|Squid No Glitch|squid-no-glitch|mod
+ItTQpuBn|Stellaris|stellaris|mod
+zNKzjsZM|Jade VS|jade-vs|mod
+l6n94pax|Easy Piglins|easy-piglins|mod
+6b2RpJpx|Origins Extra Keybinds|origins-extra-keybinds-fabric|mod
+p6prwv2Q|Permanent Sponges|permanent-sponges|mod
+RtE3n4Jo|Wither Skeleton Tweaks|wither-skeleton-tweaks|mod
+46RgF8H2|Create: Stam1o Tweaks|create-stam1o-tweaks|mod
+hezpkOYP|Create: Quality of Life|create-qol|mod
+NApIzVVy|Cobblemon Trainer Battle Commands|tbcs|mod
+zVVpzurY|OtterLib|otterlib|mod
+xc8SNPzT|Highlighter|highlighter|mod
+w2SFICvx|Compact Chat|compact-chat|mod
+1bUvJALH|create-schematic-compute|create-schematic-compute|mod
+3dsI6Hle|Stormie's Spiders|stormies-spiders|mod
+BtTpbdm3|BountifulBaubles:Reforked|bountifulbaublesreforked|mod
+lvqPItJV|Widgets|widgets|mod
+xX5VOqpH|Classic Pipes|classic-pipes|mod
+LKglrRtV|Heartistica Health Indicator|heartistica|mod
+1mPcAmuy|Forgelin-Continuous|forgelin-continuous|mod
+bItnQGg6|Torches 'n' Trinkets|torches-n-trinkets|mod
+wTncj5gs|Industrial Craft|industrial-craft|mod
+dWOPoahl|SnappyTappy|snappytappy|mod
+Ir9eTVLd|Modular Force Field System|mffs|mod
+7ZsHKFX3|ModTweaker|modtweaker|mod
+DfhBvciR|Counter Strike Grenades|counterstrikegrenade|mod
+pnIz9L5P|Sawmill House|sawmill-house|mod
+lL35xmSR|Your Items Are Safe|your-items-are-safe|mod
+bu1hACOl|Mineral Chance|mineral-chance|mod
+aSIFLYIc|BetterEnd: Before Dawn|betterend-forge|mod
+ZUQINcGy|Better Respawn|better-respawn|mod
+i2u9r3li|Omni-Hopper|omnihopper|mod
+IcQqb1sW|hud armor|hud-armor|mod
+TnfgLqW5|Replant Swamp Trees|replant-swamp-trees|mod
+dnFDmCeB|Point Blank: Recipe|point-blank-recipe|mod
+RQ7OrTFx|Panda's Extra Details|pandas-extra-details|mod
+jxtyw6LI|Raids:Enhanced|raidsenhanced|mod
+DoH2V0z5|Panorama|swd-panorama|mod
+iu3upNjC|Otyacraft Engine|otyacraft-engine|mod
+JRC9aXm9|Void Fog|void-fog|mod
+uX4Rl6YL|Luminous Tag|luminous-tag|mod
+9xiCbKmM|Create Aeronautics: Throwable Rope Connector|create-aeronautics-throwable-rope-connector|mod
+TWPLl9TB|Shards|shards|mod
+BOwymOaY|Primal Winter|primal-winter|mod
+P48mHi2j|JAOPCA|jaopca|mod
+FL4iBpQn|TaczAttributeAdd|taczattributeadd|mod
+awyrq9la|Stop Unloading My Resourcepacks [SUMR]|stop-unloading-my-resourcepacks|mod
+9B9c6QcJ|Vehicle Upgrade|vehicle-upgrade|mod
+tEfrqNtJ|Alexs Caves: Stuff & Torpedoes|alexscaves-torpedoes|mod
+P0Pb6K4u|Tianjin Metro|tianjin-metro|mod
+Cf92nkgs|NumismaticClaim|numismaticclaim|mod
+FpA7WWnj|Tekst|tekst|mod
+E1XS8bXN|Leashable Collars|leashable-collars|mod
+qu8ckNJQ|Nocturnal Bats|nocturnal-bats|mod
+6vtFbyaJ|Sophisticated Storage in Motion|sophisticated-storage-in-motion|mod
+9bIWo80j|End Remastered ProMax|end-remastered-promax|mod
+WJRzpgpq|Aylyth|aylyth|mod
+daZwiCIT|Better Mipmaps|better-mipmaps|mod
+xeRVd78z|Puddles & Floods|puddles-floods|mod
+61XQmq6p|Exposure: Expanded|exposure-expanded|mod
+J90dLs0h|End Villager Outpost|end-villager-outpost|mod
+VepYPOdy|Custom Portal API Reforged|custom-portal-api-reforged|mod
+FK1iFY2x|Pams HarvestCraft|pams-harvestcraft|mod
+z2Ihxkgp|Croptopia Delight|croptopia-delight|mod
+UggVUKPz|SlashBlade: Refabricated|slashblade-refabricated|mod
+mPg0PTH3|RestApi|rest-api|mod
+ll44Jqwj|Forkcart|forkcart|mod
+rUqAxhy1|Damage Engine|damage-engine|mod
+n2G0Tyys|Royal Variations|royalvariations|mod
+9Ae5gWms|Freeze the Happy Ghasts|freeze-the-happy-ghasts|mod
+aVyWAtot|Tab Tweaks|tabtweaks|mod
+XHXMTS5X|Soul Candles|soul-candles|mod
+XDGYMuZ6|Slipstream|slipstream|mod
+aRSw5ou4|TofuDelight|tofudelight|mod
+kMpXC38Q|Ars Artifice|ars-artifice|mod
+2C0marwF|Modern UI mVUS|modernui-mc-mvus|mod
+q3tICGpu|Wiretap|wiretap|mod
+R2gvNqxX|Not Enough FPS|not-enough-framerate|mod
+5QyCeANZ|Northern Compass|northerncompass|mod
+vqnOCHgM|BoatView360|boatview360|mod
+E3aKSGBI|Fabridge|fabridge|mod
+RQ6INv2n|Fancy Entity Renderer|fancy-entity-renderer|mod
+8y8sDTPF|Mobvote 2023 - Crab|mobvote-2023-crab|mod
+TbGPEeYZ|Modify Camera Collision|modify-camera-collision|mod
+lqLPTalI|Faunify|faunify|mod
+X2Zy7Oi6|ChatShot|chatshot|mod
+6cpT8CUC|Cosmetic Armor Reworked Forked|cosmetic-armor-reworked-forked|mod
+at26R0TN|Wolves Of Other Furs (W.O.O.F)|wolves-of-other-furs|mod
+LmvnWWSV|CB Multipart|cb-multipart|mod
+Zy4AnNGt|The Last Smith|the-last-smith|mod
+zhVN1dvW|ChatImage|chatimage|mod
+Kd03i2oU|Enchantment Disabler|enchantment-disabler|mod
+1cENlqGZ|Mace Optimizer|mace_optimizer|mod
+8hdkMUPs|OS Cobblemon Library|os-cobblemon-library|mod
+zgVJyCgK|AutoTools|minecraft_autotools|mod
+uiAP959w|Arthropocolypse|arthropocolypse|mod
+1keAhoAI|Moff's AddonAPI-DynLoad|addonapi|mod
+zSJW5sNv|Cosmos Heroes|cosmos-heroes|mod
+HAVlno45|More Density Functions|more-density-functions|mod
+D0D7J5Jj|Coords HUD|coords-hud|mod
+Dd6vT4jF|Battle Arts|battle-arts|mod
+jK2xMxSG|Display Delight Fabric|display-delight-fabric|mod
+M7fxJvf2|Tinted Campfires|tinted-campfires|mod
+GTIrlvJk|Skyblock Mod (Hypixel Skyblock)|skyblockmod|mod
+rGNbA0lR|StutterFix - Refurbished!|stutterfix-refurbished|mod
+SRDQqMfX|Roughly Enough Trades|roughly-enough-trades|mod
+8nh1ehhB|GTNH Mixins|gtnhmixins|mod
+yso5yMlC|SkyCofl - Hypixel Skyblock AH&bazaar|skycofl|mod
+VOUckZSf|No AI Spawn Eggs|no-ai-spawn-eggs|mod
+dXudHaYl|Cracker's Wither Storm Mod: V-Sides Soundtrack|crackers-wither-storm-mod-v-sides-soundtrack|mod
+ibcDWYTR|Pillager Queen|pillager-queen|mod
+HEds12HI|VisualKeys|visualkeys|mod
+Ld5F150B|Adapted Origins - An Origins Addon|adapted-origins|mod
+sGezPIC1|Old Potions|oldpotions|mod
+W0C544GP|Mutants and Zombies|mutants-and-zombies|mod
+uocRFZWB|ArdaMaps|ardamaps|mod
+YHdR6hMt|Enchantment Lore|enchantment-lore|mod
+2x0ULgTj|Better Library|better-library|mod
+Eg2PfUjr|TinyInv|tinyinv|mod
+q2fB1j2F|Joe's Daily Shop|daily-shop|mod
+ERg04BbS|Crumbling Hearts|crumbling-hearts|mod
+vETxChiy|Headpat a Friend!|headpat|mod
+EL95Q1AM|Villager Pickup|villager-pickup|mod
+I3Sx4TFv|Villainous Fish AI|villainous-fish-ai|mod
+eMWmEr1R|Embers Rekindled|embers|mod
+4v5Na7b9|Sword Blocking Mechanics|sword-blocking-mechanics|mod
+vKDSSPpv|TimelessLib|timelesslib|mod
+EHjFQKek|Pick Your Poison|pick-your-poison|mod
+2i7tg1Wv|Auto-Run|autorun|mod
+kjZCvAn6|No Man's Land|no-mans-land|mod
+nsHXyrFh|This Rocks! (Forge)|this-rocks-forge|mod
+DQKdq5re|BetterHurtCam|legacy-betterhurtcam|mod
+1wDWP1tN|Thaumic Horizons|thaumic-horizons|mod
+XlUm5I57|Icy's Better Horses|icys-better-horses|mod
+5ybsVotd|Keep That Music|keepthatmusic|mod
+s5pYJlew|Simple Update Checker|simple-update-checker|mod
+N29BujGY|Apothic Combat|apothic-combat|mod
+yv9f5EAG|Hybrid API [HAPI]|hybrid-api|mod
+nH02ielQ|Trinkets Canary|trinkets-canary|mod
+wEWnF0xx|Create Aeronautics Lift Patch|create-aeronautics-lift-patch|mod
+7dLiTaTa|Ipla (item placer 2)|ipla|mod
+5rSUyK0f|Beautiful Campfires|beautiful-campfires|mod
+Si3V1hU5|Hit Indication|hit-indication|mod
+4x4b2R5n|Hyper (Discontinued)|super-hyper|mod
+P43RxVjo|Geocluster|geocluster|mod
+9Tp2Becg|Villager API|villagerapi|mod
+qYJdIoAx|Create: Electro Energetics|create-electro-energetics|mod
+VD1aynYU|Inventory Tabs|inventory-tabs|mod
+zn26DYtG|Signed Paintings|signed-paintings|mod
+8L5i5hyX|Fullbright|full-bright|mod
+ImLcpTqm|mcaic-forge|mcaic|mod
+LWhRxaou|Face of Horror|face-of-horror|mod
+sNpla5PF|Furnitury - Vanilla Styled Furniture|furnitury|mod
+EV5wjtvP|JourneyMap Teams|journeymap-teams|mod
+M4Z75E5X|Hbm's Nuclear Tech Mod|ntm|mod
+69TY9iyJ|Resource Config API|resource-config-api|mod
+vtzPfzFT|MTLib|mtlib|mod
+JOGZQCse|MagicLib Dev|magiclib-dev|mod
+vVXPbodS|Fluidlogged API|fluidlogged-api|mod
+fx5N8Hgd|TaCZ Pack Upgrader|tacz-pack-upgrader|mod
+PFb7ZqK6|squaremap|squaremap|mod
+VQjLRoqQ|Realistic Explosion Physics|realistic-explosion-physics|mod
+DhOXUfnP|VillagersTradingPlus|villagerstradingplus|mod
+K1y8brkJ|pv-addon-soundphysics|pv-addon-soundphysics|mod
+nWOFI2Xj|WizardEx|wizardex|mod
+jzaTHh0C|Shrink|shrink|mod
+kYsKe2qV|Scroll Walk|scroll-walk|mod
+Ktr5lJNt|Brooms Unofficial|brooms-unofficial|mod
+e8mI328p|Quick Right-Click|quick-right-click|mod
+HzcBKN2C|Gods and Heroes (Palladium)|gods-and-heroes-palladium|mod
+yyPO9w1V|Sable Explosions Fix|sable-explosions-fix|mod
+mbBFD52c|Expanded Armor Enchanting|expanded-armor-enchanting|mod
+yDx6WroB|noclip|noclip|mod
+OaKmV2nB|SkyBlock Item List|skyblock-item-list|mod
+tgyKU1oY|Caerula Arbor|caerula-arbor|mod
+hhfNpvRV|THE UNDEAD REVAMPED|the-undead-revamped|mod
+HFk2Vqdv|Awesome 3D Mace|awesome-3d-mace|mod
+4MxFpxyi|DarkBosses|darkbosses|mod
+hErQiboW| Advanced Tooltips|advanced-tooltips|mod
+vtYpD93u|VanillaConfig|vanillaconfig|mod
+To1L7Q0X|Menu Music|menumusic|mod
+4dNGXeZO|HyInfo|hyinfo|mod
+8GRDQ9XB|The Sound of Rain|the-sound-of-rain|mod
+Fws7jX8r|BiomeInfo|biomeinfo|mod
+1UlR7p7y|TaCZ: Immersive Ballistic|immersive-ballistic|mod
+wZYKBvd2|Foils Marvel Stuff|foils-marvel-stuff|mod
+hxGLlCnq|Jobs+|jobsplus|mod
+v0j2ftEp|Little Joys|little-joys|mod
+UMblNdlF|Kaleidoscope Tavern Refabricated|kaleidoscope-tavern-refabricated|mod
+1vwtOeW2|Reaper|reaper|mod
+IhVCYgCW|Screenshot Gallery|screenshot-gallery|mod
+2kXK3iBI|Gigeresque|gigeresque|mod
+n1B6JCKV|Immersive Portal Gun|portal-gun|mod
+kc9FSsYx|Glassential Renewed|glassential-renewed|mod
+fQMVANbQ|TriadTech|triadtech|mod
+RMW7bKVL|Sophisticated Item Actions|sophisticated-item-actions|mod
+xakOmmYI|Blaze Client|blazeclient|mod
+ArBFNu9T|Companions!|companions-mod|mod
+BykykDiv|Ambience|ambience-v2|mod
+ZHKrK8Rp|Fast Backups|fastback|mod
+P6czZwFh|Wunderreich|wunderreich|mod
+JsjifJaW|Flashside|flashside|mod
+Pf8PJBb5|True Darkness Refabricated|true-darkness-refabricated|mod
+UyRIwQM1|Woodlands:Extra|woodlandsextra|mod
+gi80Z09B|Starter Structure|starter-structure|mod
+kNRdoqTP|Eugene's Guan Dao|eugenes-guan-dao|mod
+aJewFWOb|Synaxis|synaxis|mod
+4gTwBSot|Mob Control|mob-control|mod
+Xw6zG9hl|GeOre|geore|mod
+T61qr8P3|Titanium|titaniumod|mod
+1UdKJCjq|RightClickHarvest Supplementaries Compat|rch-supplementaries-compat|mod
+7GxZi46W|Transcending Trident|transcending-trident|mod
+a8jxvM0T|Enchanting Table Descriptions|enchanting-table-descriptions|mod
+vwBog0Jm|Unique Accessories|unique-accessories|mod
+xpMUaXfK|Soulbound|soulbound-turnbattle|mod
+k3TlcLvL|Drippy Early Loading Module|drippy-early-loading-module|mod
+JOlyQnh1|Vitalize|vitalize|mod
+weAHXUvw|Kind’s Crystal Optimizer|kinds-crystal-optimizer|mod
+7dqAlUms|Tinkers' Compatibility|tinkers-compatibility|mod
+yCDkPh3W|Chested Companions|chested-companions|mod
+vbBQ6dVH|Carpet TCTC Addition|carpet-tctc-addition|mod
+a9wYa7e8|Dragon Wars Variants|dragon-wars-variants|mod
+TUoNu1nC|EAS Addon for ProtoManly's Weather Mod|eas-addon|mod
+cCWebKvF|Prehistoric Dinosaurs|prehistoric-dinosaurs|mod
+qEqAvibY|dokimobs|dokimobs|mod
+82nEyXEm|The First City ($50,000 MrBeast Mod)|the-first-city|mod
+OoXncSHG|Skin Swapper|skinswapper|mod
+US8EsYXT|Lightman's Currency Tech|lc-tech|mod
+2Agd6VfX|Scroll for WorldEdit|scroll-for-worldedit|mod
+SWZGEk5x|Quests & Teams Fixes|quests-teams-fixes|mod
+M8MasaZG|Noisiumed|noisiumed|mod
+jKzIQ1it|Gravestone: Core|gravestone-core|mod
+UiVm8hgI|Subterrestrial|subterrestrial|mod
+VzR5wiLo|Refined Storage - JEI Integration|refined-storage-jei-integration|mod
+Oeb74GyG|Bot's Lib|bots-lib|mod
+Z7rKZJ8k|Better Tooltips|better_tooltips|mod
+oTNK0RPW|Wondrous Wilds|wondrous-wilds|mod
+gglzOxJ8|VulkanMod Extra|vulkanmod-extra|mod
+rItLmRo4|Mishang Urban Construction|mishang-urban-construction|mod
+vr3sruWD|FTB X EMI Compat|ftb-x-emi-compat|mod
+9aNz8Zqn|Kirin|kirin|mod
+44mGKYce|The Root of Fear|the-root-of-fear|mod
+WJLLirmC|Traveler's Compass|travelers-compass|mod
+NoajjpZQ|Fire Arrows Ignite Fire|fire-arrows-ignite-fire|mod
+tb7kCxSW|Extended block shapes|extshape|mod
+7Jy4rK9m|Ace's Spell Utils|aces-spell-utils|mod
+frSNDQkA|Chaos Awakens|chaos-awakens|mod
+dl88rsIq|Dye Depot|dye-depot|mod
+j4Tr5Ve2|devonian - hypixel skyblock|devonian|mod
+E6t8m3zu|True POWER|true-power|mod
+CewvovqI|more ships|more_ships|mod
+onIPcQeK|Zombie Apocalypse Drops|zombie-apocalypse-drops|mod
+oo0NF2YQ|Skin Changer|skin-changer|mod
+7jh4pFKK|Better Crossbows|better-crossbows|mod
+JCCAvv9N|Kaleidoscope Contraption|kaleidoscope-contraption|mod
+4erSrc0h|Sketch|sketch|mod
+p3tHpNXb|CroakLib|croaklib|mod
+qqNV8oWg|No Nether Portal|no-nether-portal|mod
+QWTmZu53|Loot Beams: Relooted!|loot-beams|mod
+HQpcCFZg|Night Auto Config|night-auto-config|mod
+kQBKK3h1|Hide Item Frame|hide-item-frame|mod
+BuHxYToz|Eternal Winter|eternal-winter|mod
+ajdfGxGU|Visible Barriers|visiblebarriers|mod
+kYywajl8|XP Obelisk Additions|xp-obelisk-additions|mod
+SrlfFSm8|Universal Mod Core|universal-mod-core|mod
+7vrSE44N|Perspective Nametag|perspectivenametag|mod
+n9JEiXFi|Bad Dreams|bad-dreams|mod
+SXwBmSQG|Mob Origins|moborigins|mod
+f0m6woH5|Spore&Underground Bunker Spawner Compat|sporeunderground-bunker-spawner-compat|mod
+aa4EyFDP|Expanded Weapon Enchanting|expanded-weapon-enchanting|mod
+G4udXdNu|Bedrock Miner|next-fabric-bedrock-miner|mod
+lLZGl43R|Endless Music|endless-music|mod
+SsYtMfSi|Dragons of the Cosmos (Isle of Berk Addon)|dragons-of-the-cosmos|mod
+xgqlV2a1|AHZNB's Naruto Mod|ahznb-naruto-mod|mod
+IYsrJ4jX|Thermal Endergy|thermal-endergy|mod
+Z0uZlmbF|Cull Particles MultiLoader|cull-particles-multiloader|mod
+g1eaCZgs|Air Hop|air-hop|mod
+RJW88pUc|CC Synaxis Connector|cc-synaxis-connector|mod
+ImlP9deQ|Ensorcellation|ensorcellation|mod
+4d7eGKIA|Macaw's Regions Unexplored|macaws-regions-unexplored|mod
+3VF0kOsp|Cloud Tweaks|cloud_tweaks|mod
+7ZoK90Xo|Windows Priority Boost|windows-priority-boost|mod
+pYVzGeNA|Mobs Always Drop|mobs-always-drop|mod
+m9Ae6Puo|Nether Dungeons|nether-dungeons|mod
+xnSuzkaS|ViveCraft Compat|vivecraft-compat|mod
+t01BRUXb|AntiShulkerDupe|antishulkerdupe|mod
+7JCIgcfe|Realistic Fire Spread|realistic-fire-spread|mod
+yuZ87vqR|Surge|surge|mod
+6roN0iTa|Majrusz's Accessories|majruszs-accessories|mod
+q2Zfl4Oo|Elytra Recipe (Vanilla Edition)|elytra-recipe-vanilla|mod
+9fT7HUaI|Improvable Skills|improvable-skills|mod
+MzCqE56H|Only Paxels|only-paxels|mod
+D2Q91keW|Earth2Java|earth2java|mod
+UsLNxQgK|Cable Tiers|cable-tiers|mod
+ndV543Q3|NeOculus|neoculus|mod
+tbBs6vYE|Cobblemon: Paleontology|cobblemon-paleontology|mod
+WZ49g0N6|Dawn of the Flood - "Madrigal"|dawn-of-the-flood|mod
+eByvfL7B|Toggle Toggle Sprint|toggle-toggle-sprint|mod
+R1xYzY0M|Time & Weather Changer|time-weather-changer|mod
+32A5wpl8|Apex Hosting Partner Link|apex-hosting-partner-link|mod
+M5XCScux|create-blueprint-tweaks|create-blueprint-tweaks|mod
+nBWRHqI9|ping-offset-miner|ping-offset-miner|mod
+CmDgNtOI|Incapacitated|incapacitated|mod
+7Z7a9JyH|Prometheus|prometheus-api|mod
+wofAHCXj|Charm Fixer|charm-fixer|mod
+IGVrnkhH|Create: Flight Control|create-flight-control|mod
+CIfCvYLI|Enchanted Bookshelves|enchanted-bookshelves|mod
+KL57SLEk|CBCModernWarfare|cbcmodernwarfare|mod
+IhBYAM6m|Enhanced Workbenches|enhanced-workbenches|mod
+Z5MPKEul|XiaoXue's Delta Force mod|xiaoxues-delta-force-mod|mod
+TR0G6vEd|Datapack/Gamerule Menus|packrule-menus|mod
+A82glthi|Pylons|pylons|mod
+lhppmvoe|elytra Bug Fix|elytrabugfix|mod
+d6Sr184v|Cartoon Dweller|cartoon-dweller|mod
+noogFnLJ|ROARING|roaring|mod
+kxuXGLth|Aroma Dimensional Fix|aroma-dimensional-fix|mod
+4Xu8f6VS|Healer|healer|mod
+5DJpA9qi|VanillaTweaks|vanillatweaks|mod
+kNEVW1RJ|Sleep Rework|sleep-rework|mod
+wjn6tPiY|Item Banning|item-banning|mod
+XxO7e7xt|Bura|bura|mod
+pfNveXQV|Husk Spawn|husk-spawn|mod
+9Y3a7djB|Hbm's Nuclear Tech - Extended Edition|ntm-extended|mod
+DSA6X7rF|FreeLook|freelook-og|mod
+uSdcnlts|AutoSwitch|autoswitch|mod
+gmVdcG6g|One Click Join|one-click-join|mod
+Wx8hDV5V|Better Pie Chart|better-pie-chart|mod
+FDbnFfSg|You  Bandit!|you-bandit|mod
+yMou0v20|Modern Networking|modernnetworking|mod
+nDHcEOt3|Consistency+|consistencyplus|mod
+2LPywrDb|Sophisticated Sorter|sophisticated-sorter|mod
+xxaCKdq3|Create Big Cannons: Going Ballistic|create-big-cannons-going-ballistic|mod
+pUaHg1ry|Changed Addon Plus|changed-addon-plus|mod
+4cnrKlAs|[SCM] Simply Create Model Mod|simply-create-model-mod|mod
+WgFy7xcE|Craftable Gunpowder[MOD]|craftable-gunpowdermod|mod
+4im8hCxA|Treeplacer|treeplacer|mod
+9kMGkRHe|Undead Unleashed - Continued|undead-unleashed|mod
+7n9H9NyG|Auto Attack|auto-attack|mod
+xedaBnSm|Put A Plug In it! (PAPI)|put-a-plug-in-it|mod
+PVCiYbMM|Immersive Railroading|immersive-railroading|mod
+ulY7WPQy|Colytra|colytra|mod
+RO5lZ748|In Your World|in-your-world|mod
+DlSXkZVT|SleepWarp (Updated)|sleep-warp-updated|mod
+Z6clHfIZ|Jumpy Boats|jumpy-boats|mod
+Tgl5fiFC|Rotted|rotted|mod
+HmJkmcXO|No Hotbar Looping|nohotbarlooping|mod
+fgqpjvEk|Just Enough Beacons Reforged|just-enough-beacons-reforged|mod
+rO6kKst6|Railcraft Reborn|railcraft-reborn|mod
+nr7cSJlY|Patbox's Brewery|brewery|mod
+pezpt98N|Skniro's Furniture|skniros-furniture|mod
+O7B5FVvG|Good Ending|good-ending|mod
+txMuoRai|Epic Knights: Addon|epic-knights-addon|mod
+PTj85Anz|My Resource Pack, My Choice|my-resource-pack|mod
+oTcSRMh7|Real Stars|real-stars|mod
+cVconmno|Create:Egg Production|createegg-production|mod
+6nHZTTjQ|Wormhole (Portals)|wormhole|mod
+CJ0YrpAC|Snow Pig [Forge]|snowpig|mod
+ohBLEEj5|Nocturnal Dweller|nocturnal-dweller|mod
+yeJMtJfW|Lightning Grim Anticheat|lightning-grim-anticheat|mod
+8NXo97Wy|Cobblemon PocketSMP Badges|cobblemon-pocketsmp-badges|mod
+T0alwZVT|Origin Furs|origin-furs|mod
+abiELH6a|Drop Spread 2|drop-spread-2|mod
+cITo67ow|Fancy VFX|fancy-vfx|mod
+Dt8M1EnB|Simple Health Indicator|simple-health-indicator|mod
+fPJLcvRR|Logarithmic Volume Control|logarithmic-volume-control|mod
+uBKACKpl|Shimmer|shimmer|mod
+A4pJeHgM|Bad Horse Fix|bad-horse-fix|mod
+22DjjzSP|Twixxel's Stalker (port)|twixxels-stalker-port|mod
+gW1httFP|Awesome Dungeon Nether|awesome-dungeon-nether|mod
+qPhGj08K|Old Walking Animaton|old-walking-animation|mod
+vNrAMqZV|Straw Dummy|straw-dummy|mod
+c47YxuuI|Create: Nowheel|create-nowheel|mod
+bFe2rvv4|Progressive Mechanics Library|progressive-mechanics-library|mod
+iaH7LvLy|KeybindsPurger|keybindspurger|mod
+sGwWd97l|Hundred Years Warfare|hundred-years-warfare|mod
+UJOmjHfx|Tensura: Ancient Artifacts|tr-ancient-artifacts|mod
+zBOfzARU|Cobblemon Firework Capsules|cobblemon-firework-capsules|mod
+IDOSfa6c|Command Block IDE|command-block-ide|mod
+6pVlXMty|Bronze|bronze|mod
+azBgcZIk|Waystone Towers|waystone-towers|mod
+okdvXKzG|Almost Unify Everything|almost-unify-everything|mod
+VwYIUgbk|Create: Steel armor blocks|sab|mod
+XTzhksrl|WayGL|waygl|mod
+6pku8gW1|Energized Power|energized-power|mod
+EHGtwpJv|Ornithe Standard Libraries|osl|mod
+fLFueTjP|NightVision|nightvision|mod
+fM4mOw7u|GUI Scaler|auto-gui-scaler|mod
+qbqWvc0D|Bag Of Holding|bag-of-holding|mod
+qE8FcmJP|SIRIUS Ui|alan-unified-ui|mod
+Ny7u54yS|Sprint After Death|sprint-after-death|mod
+OI3FlFon|Bendable Cuboids|bendable-cuboids|mod
+SRrgBVwQ|Dietary Statistics|dietary_statistics|mod
+rnTvRqwF|SelectiveBounds|selectivebounds|mod
+op2i7EQi|Persistent Parrots|persistent-parrots|mod
+b313lC4Y|Mod Sets|mod-sets|mod
+DZ81JNQ1|Audio Engine Tweaks|audio-engine-tweaks|mod
+jR6HKqHv|Curious Armor Stands|curious-armor-stands|mod
+E458mw0Z|Toggleable PieChart|toggleable-piechart|mod
+5uSvd1Ca|Macaw's TerraformersMC|macaws-terraformersmc|mod
+fJUppOop|Custom Armor Bar|custom-armor-bar|mod
+tnd2BYam|Cult of Azazel|cult-of-azazel|mod
+aUlP5oV2|Brigo|brigo|mod
+ulX7Vdlf|Cobblemon Shearems|cobblemon-shearems|mod
+WajYWUam|MidnightControlsExtra|midnightcontrols-extra|mod
+xk6QJbVG|Custom Item Despawn Duration|custom-item-despawn-duration|mod
+C9eoybL0|Impact Frames|impact-frames-pvp|mod
+haEej4hJ|TarotCards: Remastered|tarotcards-remastered|mod
+Xw7lTsbM|BlossomLib|blossomlib|mod
+sXYZ4LGL|BTWR: Shared Library|btwr-shared-library|mod
+uWKQfxMw|Auto Totem+|autototem-plus|mod
+5hppfLUZ|Roughly Enough Loot Tables|roughly-enough-loot-tables|mod
+LeqaEyxB|PetProtect|petprotect|mod
+VLAWWg1B|Useful Backpacks|useful-backpacks|mod
+n38qCKN4|Player Mobs|player-mobs|mod
+uDMPYwAN|KronHUD|kronhud|mod
+s6LHnDpR|Shiny Horses|shiny-horses|mod
+JcEFpckH|Create Aeronautics: Gyro Stabilizers|create-aeronautics-gyroscope-stabilizers|mod
+g4AhyGgi|More Barrel Variants|more-barrel-variants|mod
+wNlielYC|Draftout|draftout|mod
+6kKLK5i1|Eclipse's Tweakeroo Additions|eclipses-tweakeroo-additions|mod
+5710VC7f|PolyDecorations|polydecorations|mod
+1aEzsYFA|Essential Patcher|essential-patcher|mod
+3aeFezQk|Dimension Viewer|dimension-viewer|mod
+5JY3QNIB|Just Enough Advancements (JEA)|jea|mod
+xXNP32XJ|Illagers Wear Armor|illagers-wear-armor|mod
+AyzF4cmc|Tritium|optitritium|mod
+IO0hAHwQ|Table Top Craft|table-top-craft|mod
+flsPN5I7|Not Enough Pets|not-enough-pets|mod
+3XBLA2Jm|Ancient Manuscripts|ancient-manuscripts|mod
+gCV2e3CO|Potion Combiner|potion-combiner|mod
+JDtt43My|Temporal API|temporal-api|mod
+Q3sBkcn0|Cobblemon Fossil Tweaks|cobblemon-fossil-tweaks|mod
+xVY2l4TW|The Five Nights at Freddy's | FNAF Mod|the-five-nights-at-freddys-mod|mod
+WuFpWV0M|Fowl Play Unofficial|fowl-play-unofficial|mod
+mDD42Ylx|Destroying MC|destroying-minecraft|mod
+7I1fu1km|KubeJS Offline|kubejs-offline|mod
+IRfoIXHf|I See What You Did There!|i-see-what-you-did-there|mod
+3MBhOT2G|Glow Trims|glow-trims|mod
+s4DtR8IM|Better "Add Server"|betteraddserver|mod
+9LFj5OCy|Tensura EP Scaling|tensuraepscaling|mod
+yUGpMO4t|GGTU|ggtu|mod
+C5ECgibq|orbital-strike+ (TNT/Skull Cannon)|orbital-strike-plus|mod
+Ou0WNFNa|Cobblemon Raid Dens Icons|cobblemon-raid-dens-icons|mod
+QEF20av3|ForgeSkyboxes|forgeskyboxes|mod
+X2ZdQA3m|Create: Immersive TaCZ Integration|create-immersive-tacz-integration|mod
+NmYBBHLU|More Relics|more-relics|mod
+N8s60DWW|Voice Chat Soundboard|voicechat-soundboard|mod
+L49j7sQG|Doors Closed|doors-closed|mod
+2lAPv09G|Timestamp Chat|timestamp-chat|mod
+4sQDl6he|Colorize|colorize|mod
+mO6KzcvH|FishingOverhaul|fishingoverhaul|mod
+ZgoSA17g|Food Expansion: Reimagined|food-expansion-reimagined|mod
+OA8dQgG0|Tacz: Presence|tacz-presence|mod
+iMAVG2nH|Analog Audio|analog-audio|mod
+R6YQjhwo|Industrial Foregoing: Souls|industrial-foregoing-souls|mod
+aUC4k2Yu|Split Self|split-self|mod
+um30W0gE|Into The Omniverse: AlienEvo AddonPack|into-the-omniverse|mod
+XzVY6HIJ|Tiny Dragons|tiny-dragons|mod
+9mtJ8MHP|Create: Teleporters|create-teleporters|mod
+v1Oe3UNY|Carpet mace fix|carpet-mace-fix|mod
+BmVw9C1J|Nether Villager Trader|nether-villager-trader|mod
+pkoueEKA|Quick Exp|quick-exp|mod
+qbpMoy9I|Ninshu: Origins Naruto Mod|ninshu-origins-naruto-mod|mod
+wAP4f8Jf|DarkTitleBar|darktitlebar|mod
+AHH3ZcfB|Armor Indicator|armor-indicator|mod
+fvd7vyoL|Copper Golem Mod|copper-golem|mod
+DQIfKUHf|Styled Player List|styledplayerlist|mod
+yeVTVdYd|Kits|kits|mod
+YWbLuPa1|RFTools Power|rftools-power|mod
+J9pKOkxP|Potentials|potentials|mod
+5sIJPqAj|Maid Storage Manager|maid-storage-manager|mod
+L51gT4Cp| DynamicLights Patch|dynamiclights-patch|mod
+Gh3tnMca|Simple Login|simple-login|mod
+HZEbpmoE|EnchantmentLevelBreak|enchantmentlevelbreak|mod
+BHUz7jn9|Fast Minecart|fast-minecart|mod
+29RFArLV|Broken Lead Warner|broken-lead-warner|mod
+RY1ITisM|Elemental enchantments|elemental-enchantments|mod
+hOq8z2B6|Berezkas library|berezkas-library|mod
+DepfI76f|No Hurt Animation|no-hurt-animation|mod
+yY9ix3J0|Vintage Animations|vintage-animations|mod
+Upv1bw1P|Key Overlay|keyoverlay|mod
+hYq29QmW|Rock'n Roller|rocknroller|mod
+tTKSJOdG|Immersive Damage Indicators|immersive-damage-indicators|mod
+Mn8ylt8U|Civilizations|civilizations|mod
+Arx7g8V4|Create: Cold Sweat|create-cold-sweat|mod
+6pY6oEMg|Metal Bundles|metal-bundles|mod
+vuISAWPc|AnvilCraft|anvilcraft|mod
+bzzq7Auj|Create: Unbreakable Tools|create_unbreakable|mod
+AVQnOXtr|Tilt Break (Old Damage Tilting)|tilt-break|mod
+D2HLNWaE|Cobblemon - Dex Rewards|dex-rewards|mod
+IeYLjzpn|Gadgets Against Grind|gag|mod
+6M87Z355|Dark Enchanting [NeoForge/Fabric]|dark-enchanting|mod
+oxBNHOmi|Shippy Ships|shippy-ships|mod
+RIVcpMU0|Lot' a Melees (Formerly Marbled's Melees)|lot-a-melees|mod
+mCNtqH4S|No Tutorial Toasts|no-tutorial-toasts|mod
+owQyCHo4|Iris Veil Compat|iris-veil-compat|mod
+jwslX1Al|Why Am I on Fire?|why-am-i-on-fire|mod
+VlPGqnKZ|Easy Install|easy-install|mod
+itHGiR2v|Fixed Villager Trades|fixedvillagertrades|mod
+FCTyEqkn|Where Is It|where-is-it|mod
+ZVv4e6pP|More Stick Variants (MStV)|more-stick-variants|mod
+YdsLXFph|Solo Craft: Reawakening|solo-craft-reawakening|mod
+qDJXZJTz|Mekanism:More Machine|mekanismmoremachine|mod
+xZUFmYJ5|Merge Enchantments|merge-enchantments|mod
+TQyaHwzF|Harvest Scythes|harvest-scythes|mod
+JBjInUXM|Mine Little Pony|mine-little-pony|mod
+4n01lSmJ|Skytils|skytils|mod
+gSeQTNSE|CERBON's Better Beacons|cerbons-better-beacons|mod
+setnaI8o|Bobber Begone|bobber-begone|mod
+XFk4dAJX|Rain should extinguish campfires|rain-should-extinguish-campfires|mod
