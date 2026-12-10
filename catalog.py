@@ -160,7 +160,7 @@ async def open_item(cq: CallbackQuery):
         if f:
             rows.append([keyboards.InlineKeyboardButton(
                 text=i18n.t(chat_id, "send_file"),
-                callback_data=f"dl:{project_id}:{section}:{page}")])
+                callback_data=f"dl:{project_id}:{section}:{page}", style="success")])
             rows.append([keyboards.InlineKeyboardButton(
                 text=i18n.t(chat_id, "download"), url=f["url"])])
     rows.append([keyboards.InlineKeyboardButton(
