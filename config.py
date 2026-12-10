@@ -23,6 +23,10 @@ PAGE = 10         # items per page, search included
 # --- Premium Lifetime ---
 # سعر العضوية بالنجوم، مرة واحدة. صفر يعني السعر لسه ما اتحددش ومفيش فاتورة.
 PREMIUM_PRICE_STARS = int(os.environ.get("PREMIUM_PRICE_STARS", "0") or "0")
+# البيع مقفول على الكل لحد ما المفتاح ده يتفتح. صاحب البوت (ADMIN_ID) دايمًا مسموح له،
+# عشان يجرب الدورة كاملة قبل ما الناس تشتري.
+PREMIUM_SALES_ENABLED = (os.environ.get("PREMIUM_SALES_ENABLED", "").strip().lower()
+                         in ("1", "true", "yes", "on"))
 # التحويل اليدوي بيفتح بس لو المفتاح ده مفتوح والتعليمات مكتوبة تحت.
 PREMIUM_MANUAL_ENABLED = (os.environ.get("PREMIUM_MANUAL_ENABLED", "").strip().lower()
                           in ("1", "true", "yes", "on"))

@@ -7,11 +7,13 @@ import html
 import logging
 
 from aiogram import F, Router
+from aiogram.filters import Command
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import BufferedInputFile, CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 
 import config
+import db
 import premium
 import premium_text as pt
 
@@ -357,3 +359,53 @@ async def export(cq: CallbackQuery):
             caption=f"📤 تقرير الاشتراكات: {len(subs_rows)} مشترك · {len(orders_rows)} عملية")
     except Exception as e:
         log.info("[pma] export failed %s", type(e).__name__)
+
+
+@router.message(Command("premrefund"))
+async def premrefund(message: Message):
+    """استرجاع دفعة Stars لعضوية، وبيتسحب معاها العضوية.
+
+    الاستخدام: /premrefund <charge_id> [user_id]
+    الـ user_id اختياري لو الدفعة مسجلة في payment_orders.
+    """
+    if not premium.is_admin(message.from_user.id):
+        await message.answer(_deny())
+        return
+    parts = (message.text or "").split()
+    if len(parts) < 2:
+        await message.answer("الاستخدام: /premrefund &lt;charge_id&gt; [user_id]")
+        return
+    charge = parts[1].strip()
+    try:
+        order = await db.fetchrow(
+            "SELECT * FROM payment_orders WHERE transaction_reference = $1", charge)
+    except Exception:
+        order = None
+    raw_uid = parts[2].strip() if len(parts) > 2 else str((order or {}).get("user_id") or "")
+    if not raw_uid.isdigit():
+        await message.answer("مش لاقي المستخدم بتاع الدفعة دي، ابعت الأمر ومعاه الـ user_id.")
+        return
+    user_id = int(raw_uid)
+    try:
+        ok = await message.bot.refund_star_payment(
+            user_id=user_id, telegram_payment_charge_id=charge)
+    except Exception as e:
+        log.info("[pma] refund failed %s: %s", type(e).__name__, str(e)[:120])
+        await message.answer(f"❌ الاسترجاع فشل: {type(e).__name__}: {str(e)[:140]}")
+        return
+    if not ok:
+        await message.answer("تيليجرام رفض الاسترجاع، الدفعة غالبًا مش مؤهلة.")
+        return
+    if order and order.get("order_id"):
+        await premium.order_set(order["order_id"], "refunded", message.from_user.id,
+                                note=f"refund {charge}")
+    await premium.revoke(user_id, message.from_user.id, f"refund {charge}")
+    log.info("[pma] refunded charge=%s user=%s", charge, user_id)
+    await message.answer(f"✅ اترجعت الدفعة {charge} للمستخدم {user_id}\n"
+                         "واتسحبت العضوية واتسجلت العملية.")
+    try:
+        await message.bot.send_message(
+            user_id, "تم استرجاع الدفعة بتاعتك، والعضوية اتقفلت.\n"
+                     "لو حصل خطأ كلم الدعم من /paysupport.")
+    except Exception as e:
+        log.info("[pma] refund notify failed %s", type(e).__name__)

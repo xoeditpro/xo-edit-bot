@@ -104,13 +104,21 @@ async def home(cq: CallbackQuery, is_premium: bool = False, member=None):
             log.info("[pm] home send failed %s", type(e).__name__)
 
 
+def _buy_open(chat_id):
+    """الشراء متاح لصاحب البوت فقط لحد ما البيع يتفتح للكل."""
+    try:
+        return bool(config.PREMIUM_SALES_ENABLED or int(chat_id) == int(config.ADMIN_ID))
+    except Exception:
+        return bool(config.PREMIUM_SALES_ENABLED)
+
+
 @router.callback_query(F.data == "pm:buy")
 async def buy(cq: CallbackQuery):
     chat_id = cq.message.chat.id
     if await premium.is_premium(cq.from_user.id):
         await _ack(cq, pt.t(chat_id, "pm_already"), show_alert=True)
         return
-    if config.PREMIUM_PRICE_STARS <= 0:
+    if config.PREMIUM_PRICE_STARS <= 0 or not _buy_open(chat_id):
         await _ack(cq, pt.t(chat_id, "pm_closed"), show_alert=True)
         return
     await _ack(cq)
@@ -257,6 +265,9 @@ async def pre_checkout(pq):
         return
     if await premium.is_premium(pq.from_user.id):
         await pq.answer(ok=False, error_message="عندك عضوية بالفعل")
+        return
+    if not _buy_open(pq.from_user.id):
+        await pq.answer(ok=False, error_message="البيع لسه مقفول")
         return
     await pq.answer(ok=True)
 

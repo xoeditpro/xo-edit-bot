@@ -72,6 +72,9 @@ async def main():
     log.info("shop: price=%s stars, sales_enabled=%s, affiliate=%s",
              config.SERVER_PRICE_STARS, config.SALES_ENABLED,
              "set" if config.AFFILIATE_URL else "empty")
+    log.info("premium: price=%s stars, sales_open=%s, manual=%s, ai=%s",
+             config.PREMIUM_PRICE_STARS, config.PREMIUM_SALES_ENABLED,
+             config.PREMIUM_MANUAL_ENABLED, config.PREMIUM_AI_ENABLED)
     try:
         await bot.set_my_commands([
             {"command": "start", "description": "القائمة الرئيسية"},
