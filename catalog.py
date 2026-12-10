@@ -101,6 +101,26 @@ async def start(message: Message):
     await message.answer(i18n.t(chat_id, "menu"), reply_markup=keyboards.main_menu(chat_id))
 
 
+@router.message(Command("setdesc"))
+async def setdesc(message: Message):
+    """Owner-only: set the bot description and read it back from Telegram."""
+    if message.from_user.id != config.ADMIN_ID:
+        await message.answer(i18n.t(message.chat.id, "admin_only"))
+        return
+    body = (message.text or "").partition(" ")[2]
+    if not body.strip():
+        await message.answer("usage: /setdesc <text>")
+        return
+    ok = False
+    try:
+        ok = await message.bot.set_my_description(description=body)
+        cur = await message.bot.get_my_description()
+        log.info("[desc] set=%s readback=%r", ok, (cur.description or ""))
+    except Exception as e:
+        log.info("[desc] failed %s %s", type(e).__name__, e)
+    await message.answer("✅" if ok else "❌")
+
+
 @router.message(Command("help"))
 async def help_cmd(message: Message):
     await message.answer(i18n.t(message.chat.id, "menu"), reply_markup=keyboards.main_menu(message.chat.id))
