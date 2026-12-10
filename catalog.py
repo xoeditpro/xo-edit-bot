@@ -313,6 +313,7 @@ async def run_search(message: Message, query):
         if not cands:
             await message.answer(i18n.t(chat_id, "no_results"))
             return
+        log.info("[fz] miss %r -> %s (%d shown)", query[:40], cands[0]["title"], len(cands))
         sec = arquery.SECTION_NAME.get(cands[0].get("project_type") or "mod", "mods")
         ars = await _summaries(chat_id, cands)
         lines = [f"🤔 <b>{i18n.t(chat_id, 'maybe_you_mean')}</b>\n"]
