@@ -12,12 +12,14 @@ from aiogram.types import Update
 from aiohttp import web
 
 import config
+import db
 import modrinth
 import bedrock
 import catalog
 import onboard
 import pack
 import shop
+import tickets
 import translate
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -37,11 +39,13 @@ async def main():
         sys.exit("BOT_TOKEN missing")
     bot = make_bot()
     dp = Dispatcher()
+    await db.connect()
     dp.include_router(pack.router)
     dp.include_router(onboard.router)
     dp.include_router(bedrock.router)
     dp.include_router(shop.router)
     dp.include_router(catalog.router)
+    dp.include_router(tickets.router)
     log.info("routers: pack_cb=%d catalog_cb=%d catalog_msg=%d",
              len(pack.router.callback_query.handlers),
              len(catalog.router.callback_query.handlers),
