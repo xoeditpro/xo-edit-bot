@@ -28,6 +28,9 @@ router = Router()
 log = logging.getLogger("craftmods.shop")
 
 PAYLOAD_PREFIX = "srv"
+DONATE_PREFIX = "don"
+# Telegram has no tips on XTR invoices, so each amount is its own invoice.
+DONATE_AMOUNTS = (1, 10, 50, 100, 1000)
 ORDERS_PATH = os.path.join(config.DATA_DIR, "orders.json")
 
 TERMS = (
@@ -127,6 +130,42 @@ async def paysupport(message: Message):
     kb = InlineKeyboardMarkup(inline_keyboard=[[
         InlineKeyboardButton(text="💬 كلّم الدعم", url=f"tg://user?id={config.ADMIN_ID}")]])
     await message.answer(PAYSUPPORT, reply_markup=kb)
+
+
+DONATE_TEXT = ("<b>ادعم البوت ❤️</b>\n\n"
+               "البوت مجاني، والدعم هو اللي بيخليه شغال ومتطوّر.\n"
+               "الدعم اختياري تمامًا، ومفيش مقابله منتج أو خدمة، ومش مرتبط بأي طلب.\n\n"
+               "اختار المبلغ اللي يناسبك:")
+
+
+@router.callback_query(F.data == "donate")
+async def donate(cq: CallbackQuery):
+    await cq.answer()
+    rows = [[(f"⭐ {a} نجمة", f"don:{a}")] for a in DONATE_AMOUNTS]
+    rows.append([("🔙 رجوع", "menu")])
+    await cq.message.edit_text(DONATE_TEXT, reply_markup=_kb(rows))
+
+
+@router.callback_query(F.data.startswith("don:"))
+async def donate_amount(cq: CallbackQuery):
+    try:
+        amount = int(cq.data.split(":")[1])
+    except (IndexError, ValueError):
+        await cq.answer("مبلغ غير معروف", show_alert=True)
+        return
+    if amount not in DONATE_AMOUNTS:
+        await cq.answer("مبلغ غير معروف", show_alert=True)
+        return
+    await cq.answer()
+    await cq.bot.send_invoice(
+        chat_id=cq.message.chat.id,
+        title="دعم CraftMods",
+        description=f"دعم البوت بـ {amount} نجمة. الدعم اختياري ومفيش مقابله منتج.",
+        payload=f"{DONATE_PREFIX}:{amount}:{uuid.uuid4().hex[:12]}",
+        provider_token="",
+        currency="XTR",
+        prices=[LabeledPrice(label=f"دعم {amount} نجمة", amount=amount)],
+    )
 
 
 SERVER_HEAD = "سيرفر جاهز 🖥\nاختار نسخة ماينكرافت:"
@@ -231,6 +270,9 @@ async def buy(cq: CallbackQuery):
 @router.pre_checkout_query()
 async def pre_checkout(pq: PreCheckoutQuery):
     """Telegram gives us 10 seconds. Answer at once; build nothing here."""
+    if (pq.invoice_payload or "").startswith(DONATE_PREFIX + ":"):
+        await pq.answer(ok=True)
+        return
     if not (config.SALES_ENABLED or pq.from_user.id == config.ADMIN_ID):
         await pq.answer(ok=False, error_message="البيع لسه مقفول")
         return
@@ -245,6 +287,9 @@ async def paid(message: Message):
     sp = message.successful_payment
     parts = (sp.invoice_payload or "").split(":")
     charge = sp.telegram_payment_charge_id
+    if (sp.invoice_payload or "").startswith(DONATE_PREFIX + ":"):
+        await _record_donation(message, sp, charge)
+        return
     order = {"at": int(time.time()), "user_id": message.chat.id, "charge_id": charge,
              "payload": sp.invoice_payload, "stars": sp.total_amount, "currency": sp.currency}
     _order_note(order)
@@ -264,6 +309,21 @@ async def paid(message: Message):
 
 def _mark(charge, event, **extra):
     _order_note(dict({"event": event, "charge_id": charge, "at": int(time.time())}, **extra))
+
+
+async def _record_donation(message, sp, charge):
+    """A donation has nothing to deliver: record it, thank the person, done."""
+    order = {"at": int(time.time()), "kind": "donation", "user_id": message.chat.id,
+             "charge_id": charge, "payload": sp.invoice_payload,
+             "stars": sp.total_amount, "currency": sp.currency}
+    _order_note(order)
+    log.info("[pay] donation user=%s stars=%s charge=%s",
+             message.chat.id, sp.total_amount, charge)
+    await _tell_owner(message.bot,
+                      f"❤️ دعم جديد\nالمستخدم: {message.chat.id}\nالنجوم: {sp.total_amount}\n"
+                      f"رقم العملية: {charge}")
+    await message.answer(f"شكرًا جدًا ❤️\nوصل دعمك: {sp.total_amount} نجمة.\n"
+                         f"رقم العملية: <code>{charge}</code>")
 
 
 def _deliver(chat_id, version, loader, style, charge):
