@@ -148,9 +148,23 @@ DONATE_TEXT = ("<b>ادعم البوت ❤️</b>\n\n"
                "اختار المبلغ اللي يناسبك:")
 
 
+DONATE_LOCKED = ("الدعم لسه مقفول مؤقتًا 🙏\n"
+                 "بنختبر أول عملية دفع كاملة الأول، وبعدها هيتفتح للجميع.")
+
+
+def _donate_open(chat_id):
+    """Donations stay closed until one real payment is proven end to end; the
+    owner's account is the only one allowed through, same as the buy button."""
+    return config.SALES_ENABLED or int(chat_id) == config.ADMIN_ID
+
+
 @router.callback_query(F.data == "donate")
 async def donate(cq: CallbackQuery):
     await _ack(cq)
+    if not _donate_open(cq.message.chat.id):
+        log.info("[donate] blocked user=%s (no proven payment yet)", cq.message.chat.id)
+        await cq.answer(DONATE_LOCKED, show_alert=True)
+        return
     rows = [[(f"⭐ {a} نجمة", f"don:{a}")] for a in DONATE_AMOUNTS]
     rows.append([("🔙 رجوع", "menu")])
     await cq.message.edit_text(DONATE_TEXT, reply_markup=_kb(rows))
@@ -165,6 +179,10 @@ async def donate_amount(cq: CallbackQuery):
         return
     if amount not in DONATE_AMOUNTS:
         await _ack(cq, "مبلغ غير معروف", show_alert=True)
+        return
+    if not _donate_open(cq.message.chat.id):
+        log.info("[donate] blocked user=%s amount=%s", cq.message.chat.id, amount)
+        await _ack(cq, DONATE_LOCKED, show_alert=True)
         return
     await _ack(cq)
     await cq.bot.send_invoice(
@@ -281,6 +299,10 @@ async def buy(cq: CallbackQuery):
 async def pre_checkout(pq: PreCheckoutQuery):
     """Telegram gives us 10 seconds. Answer at once; build nothing here."""
     if (pq.invoice_payload or "").startswith(DONATE_PREFIX + ":"):
+        if not _donate_open(pq.from_user.id):
+            log.info("[donate] blocked checkout user=%s", pq.from_user.id)
+            await pq.answer(ok=False, error_message="الدعم لسه مقفول مؤقتًا")
+            return
         await pq.answer(ok=True)
         return
     if not (config.SALES_ENABLED or pq.from_user.id == config.ADMIN_ID):
