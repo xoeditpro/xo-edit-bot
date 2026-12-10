@@ -121,6 +121,28 @@ async def setdesc(message: Message):
     await message.answer("✅" if ok else "❌")
 
 
+@router.message(Command("setshort"))
+async def setshort(message: Message):
+    """Owner-only: set the bot short description (the profile line) and read both back."""
+    if message.from_user.id != config.ADMIN_ID:
+        await message.answer(i18n.t(message.chat.id, "admin_only"))
+        return
+    body = (message.text or "").partition(" ")[2]
+    if not body.strip():
+        await message.answer("usage: /setshort <text>")
+        return
+    ok = False
+    try:
+        ok = await message.bot.set_my_short_description(short_description=body)
+        short = await message.bot.get_my_short_description()
+        desc = await message.bot.get_my_description()
+        log.info("[desc] short_set=%s short_readback=%r desc_readback=%r", ok,
+                 short.short_description or "", desc.description or "")
+    except Exception as e:
+        log.info("[desc] short failed %s %s", type(e).__name__, e)
+    await message.answer("✅" if ok else "❌")
+
+
 @router.message(Command("help"))
 async def help_cmd(message: Message):
     await message.answer(i18n.t(message.chat.id, "menu"), reply_markup=keyboards.main_menu(message.chat.id))
