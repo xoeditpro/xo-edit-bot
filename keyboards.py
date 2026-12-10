@@ -78,14 +78,6 @@ def versions(chat_id, vers):
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
 
-def bedrock_soon(chat_id):
-    return InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text=i18n.t(chat_id, "ed_java"), callback_data="onb:java",
-                              style="primary")],
-        [InlineKeyboardButton(text=i18n.t(chat_id, "back"), callback_data="menu")],
-    ])
-
-
 def list_page(chat_id, section, page, pages):
     nav = []
     if page > 0:

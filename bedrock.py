@@ -56,7 +56,8 @@ async def open_section(cq: CallbackQuery):
     await _ack(cq, i18n.t(chat_id, "building"))
     size = config.PAGE
     rows, total = await curseforge.search(section, offset=page * size, limit=size)
-    log.info("[blist] %s page=%s n=%s total=%s", section, page, len(rows), total)
+    log.info("[blist] %s page=%s n=%s total=%s first=%s", section, page, len(rows), total,
+             (rows[0].get("id") if rows else None))
     if not rows:
         await _show(cq, i18n.t(chat_id, "no_results"), keyboards_back(chat_id))
         return

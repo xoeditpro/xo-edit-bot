@@ -76,6 +76,13 @@ SCHEMA = [
     "CREATE INDEX IF NOT EXISTS tickets_status ON tickets (status)",
     "CREATE INDEX IF NOT EXISTS tm_ticket ON ticket_messages (ticket_id)",
     "CREATE INDEX IF NOT EXISTS ta_ticket ON ticket_attachments (ticket_id)",
+    """CREATE TABLE IF NOT EXISTS user_prefs (
+        chat_id BIGINT PRIMARY KEY,
+        edition TEXT,
+        version TEXT,
+        lang TEXT,
+        updated_at TEXT
+    )""",
     """CREATE TABLE IF NOT EXISTS ticket_blocks (
         user_id BIGINT PRIMARY KEY,
         reason TEXT,

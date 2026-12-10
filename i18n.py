@@ -36,8 +36,9 @@ T = {
         "sec_datapacks": "🔧 داتاباكس",
         "empty_maps": "🗺️ قسم الخرائط لسه فاضي.\nمفيش مصدر مجاني موثوق للخرائط، فمش هحط حاجة مزيّفة. هيتضاف من لوحة الإدارة.",
         "empty_skins": "🧍 قسم السكنات لسه فاضي.\nهيتضاف من لوحة الإدارة.",
-        "addons": ("🐉 إضافات البيدروك بتتضاف دلوقتي 🛠\n"
-                   "أول ما تخلص هتلاقيها هنا، ومش هعرضلك قسم فاضي."),
+        "addons": ("🐉 الإضافات دي خاصة بنسخة Bedrock.\n"
+                   "دوس \"⚙️ نسختي\" واختار Bedrock عشان تلاقي الإضافات والخرائط والسكنات "
+                   "وتكستر باك من CurseForge."),
         "building": "⏳ بجيب الصفحة...",
         "no_results": "مفيش نتائج هنا.",
         "maybe_you_mean": "مفيش نتيجة بالظبط، يمكن تقصد:",
@@ -107,8 +108,9 @@ T = {
         "sec_datapacks": "🔧 Datapacks",
         "empty_maps": "🗺️ Maps is empty for now.\nThere is no trustworthy free source, so nothing fake goes in. It will be filled from the admin panel.",
         "empty_skins": "🧍 Skins is empty for now.\nIt will be filled from the admin panel.",
-        "addons": ("🐉 Bedrock add-ons are not available yet.\n"
-                   "They need a CurseForge key, which is still being applied for."),
+        "addons": ("🐉 Add-ons belong to the Bedrock edition.\n"
+                   "Open \"⚙️ My edition\", pick Bedrock, and you get add-ons, maps, skins and "
+                   "texture packs from CurseForge."),
         "building": "⏳ Loading...",
         "no_results": "Nothing here.",
         "maybe_you_mean": "No exact match. Did you mean:",

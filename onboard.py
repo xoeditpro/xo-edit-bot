@@ -4,6 +4,7 @@ import logging
 from aiogram import F, Router
 from aiogram.types import CallbackQuery, Message
 
+import curseforge
 import i18n
 import keyboards
 import modrinth
@@ -63,7 +64,7 @@ async def pick_java(cq: CallbackQuery):
         await cq.answer()
     except Exception:
         pass
-    prefs.set_choice(chat_id, edition="java")
+    await prefs.set_choice(chat_id, edition="java")
     log.info("[onb] edition=java chat=%s", chat_id)
     vers = await java_versions()
     log.info("[onb] versions offered chat=%s n=%s newest=%s", chat_id, len(vers),
@@ -81,9 +82,14 @@ async def pick_bedrock(cq: CallbackQuery):
         await cq.answer()
     except Exception:
         pass
-    prefs.set_choice(chat_id, edition="bedrock")
-    log.info("[onb] edition=bedrock chat=%s (honest placeholder shown)", chat_id)
-    await _show(cq, i18n.t(chat_id, "bedrock_soon"), keyboards.bedrock_soon(chat_id))
+    await prefs.set_choice(chat_id, edition="bedrock")
+    if not curseforge.enabled():
+        # Only a genuinely missing key can keep Bedrock closed, and it says so.
+        log.info("[onb] edition=bedrock chat=%s but CF_API_KEY is not set", chat_id)
+        await _show(cq, i18n.t(chat_id, "bedrock_unavailable"), keyboards.editions(chat_id))
+        return
+    log.info("[onb] edition=bedrock chat=%s -> bedrock menu", chat_id)
+    await _show(cq, i18n.t(chat_id, "bedrock_menu"), keyboards.main_menu(chat_id))
 
 
 @router.callback_query(F.data.startswith("onb:v:"))
@@ -94,6 +100,6 @@ async def pick_version(cq: CallbackQuery):
         await cq.answer(i18n.t(chat_id, "version_set", v=version))
     except Exception:
         pass
-    prefs.set_choice(chat_id, edition="java", version=version)
+    await prefs.set_choice(chat_id, edition="java", version=version)
     log.info("[onb] version=%s chat=%s", version, chat_id)
     await _show(cq, i18n.t(chat_id, "menu"), keyboards.main_menu(chat_id))

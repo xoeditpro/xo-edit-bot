@@ -17,6 +17,7 @@ import modrinth
 import bedrock
 import catalog
 import onboard
+import prefs
 import pack
 import shop
 import ticket_admin
@@ -41,6 +42,7 @@ async def main():
     bot = make_bot()
     dp = Dispatcher()
     await db.connect()
+    await prefs.load()
     dp.include_router(pack.router)
     dp.include_router(onboard.router)
     dp.include_router(bedrock.router)
