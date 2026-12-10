@@ -18,6 +18,7 @@ import asyncio
 
 import arquery
 import config
+import fuzzy
 import i18n
 import translate
 import keyboards
@@ -306,7 +307,24 @@ async def run_search(message: Message, query):
         if not hits and translated:
             hits, total = await modrinth.search(ptype, query=query, limit=config.PAGE)
     if not hits:
-        await message.answer(i18n.t(chat_id, "no_results"))
+        # Modrinth matches tokens, not spellings: "vienMiner" finds nothing even
+        # though VeinMiner exists. Fall back to the names we ship locally.
+        cands = fuzzy.suggest(query)
+        if not cands:
+            await message.answer(i18n.t(chat_id, "no_results"))
+            return
+        sec = arquery.SECTION_NAME.get(cands[0].get("project_type") or "mod", "mods")
+        ars = await _summaries(chat_id, cands)
+        lines = [f"🤔 <b>{i18n.t(chat_id, 'maybe_you_mean')}</b>\n"]
+        for i, c in enumerate(cands):
+            lines.append(modrinth.item_line(c, i + 1, ar=ars[i] if i < len(ars) else "",
+                                            desc_chars=120))
+        rows = keyboards.items(chat_id, cands, sec, 0)
+        rows.append([keyboards.InlineKeyboardButton(text=i18n.t(chat_id, "back"),
+                                                    callback_data="menu")])
+        await message.answer("\n".join(lines),
+                             reply_markup=keyboards.InlineKeyboardMarkup(inline_keyboard=rows),
+                             disable_web_page_preview=True)
         return
     head = f"🔍 <b>{html.escape(query)}</b> — {i18n.t(chat_id, 'results_n', total=f'{total:,}')}"
     if translated and english != query:
