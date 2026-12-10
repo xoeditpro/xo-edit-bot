@@ -91,6 +91,7 @@ async def start(message: Message):
     chat_id = message.chat.id
     await message.answer(i18n.t(chat_id, "welcome"))
     p = prefs.get(chat_id)
+    log.info("[start] chat=%s edition=%s version=%s", chat_id, p.get("edition"), p.get("version"))
     if p.get("edition") == "bedrock":
         await message.answer(i18n.t(chat_id, "bedrock_soon"),
                              reply_markup=keyboards.bedrock_soon(chat_id))
@@ -141,6 +142,7 @@ async def open_section(cq: CallbackQuery):
     ver = prefs.version(chat_id)
     hits, total = await modrinth.search(project_type, offset=page * size, limit=size,
                                         game_version=ver)
+    log.info("[list] %s v=%s n=%s total=%s", section, ver, len(hits), total)
     if not hits and ver:
         # Nothing for this version: say so, then show everything instead of a
         # dead page.
