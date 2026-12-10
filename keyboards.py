@@ -11,9 +11,11 @@ def main_menu(chat_id):
     rows = []
     for key in MENU_ORDER:
         rows.append([InlineKeyboardButton(text=i18n.t(chat_id, f"sec_{key}"),
-                                          callback_data=f"sec:{key}:0")])
-    rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "server_ready"), callback_data="srv:start")])
-    rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "search"), callback_data="search:menu"),
+                                          callback_data=f"sec:{key}:0", style="primary")])
+    rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "server_ready"),
+                                      callback_data="srv:start", style="primary")])
+    rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "search"),
+                                      callback_data="search:menu", style="primary"),
                  InlineKeyboardButton(text="🌐 AR/EN", callback_data="lang:toggle")])
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
