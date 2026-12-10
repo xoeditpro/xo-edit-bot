@@ -19,7 +19,8 @@ import catalog
 import onboard
 import pack
 import shop
-import tickets
+import ticket_admin
+import ticket_flow
 import translate
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -44,12 +45,17 @@ async def main():
     dp.include_router(onboard.router)
     dp.include_router(bedrock.router)
     dp.include_router(shop.router)
+    dp.include_router(ticket_flow.router)
+    dp.include_router(ticket_admin.router)
     dp.include_router(catalog.router)
-    dp.include_router(tickets.router)
-    log.info("routers: pack_cb=%d catalog_cb=%d catalog_msg=%d",
+    log.info("routers: pack_cb=%d catalog_cb=%d catalog_msg=%d ticket_cb=%d ticket_msg=%d",
              len(pack.router.callback_query.handlers),
              len(catalog.router.callback_query.handlers),
-             len(catalog.router.message.handlers))
+             len(catalog.router.message.handlers),
+             len(ticket_flow.router.callback_query.handlers)
+             + len(ticket_admin.router.callback_query.handlers),
+             len(ticket_flow.router.message.handlers)
+             + len(ticket_admin.router.message.handlers))
 
     me = await bot.get_me()
     log.info("me: %s", me.username)

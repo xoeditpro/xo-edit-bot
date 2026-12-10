@@ -27,3 +27,14 @@ SERVER_PRICE_STARS = int(os.environ.get("SERVER_PRICE_STARS", "10") or "10")
 SALES_ENABLED = (os.environ.get("SALES_ENABLED", "").strip().lower() in ("1", "true", "yes", "on"))
 # Hosting link that goes into the setup guide. Empty means the guide leaves it out.
 AFFILIATE_URL = os.environ.get("AFFILIATE_URL", "").strip()
+
+# --- البلاغات (tickets) ---
+TICKET_MIN_CHARS = int(os.environ.get("TICKET_MIN_CHARS", "10"))
+TICKET_MAX_CHARS = int(os.environ.get("TICKET_MAX_CHARS", "2000"))
+TICKET_MAX_ATTACH = int(os.environ.get("TICKET_MAX_ATTACH", "3"))
+TICKET_COOLDOWN_SEC = int(os.environ.get("TICKET_COOLDOWN_SEC", "60"))
+TICKET_PER_HOUR = int(os.environ.get("TICKET_PER_HOUR", "5"))
+TICKET_PER_DAY = int(os.environ.get("TICKET_PER_DAY", "15"))
+TICKET_VIDEO_MAX_SEC = int(os.environ.get("TICKET_VIDEO_MAX_SEC", "60"))
+TICKET_FILE_MAX_MB = int(os.environ.get("TICKET_FILE_MAX_MB", "50"))
+TICKET_PAGE = int(os.environ.get("TICKET_PAGE", "6"))
