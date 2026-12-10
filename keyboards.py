@@ -13,7 +13,9 @@ def main_menu(chat_id):
         rows.append([InlineKeyboardButton(text=i18n.t(chat_id, f"sec_{key}"),
                                           callback_data=f"sec:{key}:0", style="primary")])
     rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "server_ready"),
-                                      callback_data="srv:start", style="primary")])
+                                      callback_data="srv:start", style="primary"),
+                 InlineKeyboardButton(text=i18n.t(chat_id, "donate"),
+                                      callback_data="donate", style="primary")])
     rows.append([InlineKeyboardButton(text=i18n.t(chat_id, "search"),
                                       callback_data="search:menu", style="primary"),
                  InlineKeyboardButton(text="🌐 AR/EN", callback_data="lang:toggle")])
