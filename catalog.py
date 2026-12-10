@@ -294,15 +294,17 @@ async def run_search(message: Message, query):
     chat_id = message.chat.id
     if not query:
         return
+    ptype = arquery.project_type(query)
+    section = arquery.SECTION_NAME.get(ptype, "mods")
     english, translated = arquery.to_query(query)
     if arquery.is_browse(query):
         # "مودات" on its own means "show me mods", not a text to match.
-        hits, total = await modrinth.search("mod", limit=config.PAGE, sort="downloads")
+        hits, total = await modrinth.search(ptype, limit=config.PAGE, sort="downloads")
         translated = False
     else:
-        hits, total = await modrinth.search("mod", query=english, limit=config.PAGE)
+        hits, total = await modrinth.search(ptype, query=english, limit=config.PAGE)
         if not hits and translated:
-            hits, total = await modrinth.search("mod", query=query, limit=config.PAGE)
+            hits, total = await modrinth.search(ptype, query=query, limit=config.PAGE)
     if not hits:
         await message.answer(i18n.t(chat_id, "no_results"))
         return
@@ -313,7 +315,7 @@ async def run_search(message: Message, query):
     ars = await _summaries(chat_id, hits)
     for i, hit in enumerate(hits):
         lines.append(modrinth.item_line(hit, i + 1, ar=ars[i]))
-    rows = keyboards.items(chat_id, hits, "mods", 0)
+    rows = keyboards.items(chat_id, hits, section, 0)
     rows.append([keyboards.InlineKeyboardButton(text=i18n.t(chat_id, "back"), callback_data="menu")])
     await message.answer("\n".join(lines),
                          reply_markup=keyboards.InlineKeyboardMarkup(inline_keyboard=rows),
