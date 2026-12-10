@@ -89,9 +89,9 @@ async def _summaries(chat_id, hits):
 @router.message(CommandStart())
 async def start(message: Message):
     chat_id = message.chat.id
-    await message.answer(i18n.t(chat_id, "welcome"))
     p = prefs.get(chat_id)
     log.info("[start] chat=%s edition=%s version=%s", chat_id, p.get("edition"), p.get("version"))
+    await message.answer(i18n.t(chat_id, "welcome"))
     if p.get("edition") == "bedrock":
         await message.answer(i18n.t(chat_id, "bedrock_soon"),
                              reply_markup=keyboards.bedrock_soon(chat_id))
