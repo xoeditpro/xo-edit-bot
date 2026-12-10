@@ -6,6 +6,18 @@ T = {
                     "مكتبة محتوى ماينكرافت: مودات، حزم خامات، شيدرز، داتاباكس، مودباكس.\n"
                     "كل حاجة هنا حقيقية من Modrinth — مفيش حاجة مزيّفة."),
         "menu": "اختار قسم:",
+        "choose_edition": "أهلاً 👋\nاختار نسختك الأول عشان أوريك المحتوى المناسب:",
+        "current_choice": "نسختك الحالية: {ed} {v}\n",
+        "ed_java": "☕ Java (كمبيوتر)",
+        "ed_bedrock": "📱 Bedrock (موبايل / ويندوز)",
+        "choose_version": "اختار نسخة ماينكرافت:",
+        "version_set": "تمام، نسختك {v}",
+        "bedrock_soon": ("📱 نسخة Bedrock\n\n"
+                         "محتوى Bedrock (إضافات، خرائط، سكنات، تكستر باك) بيتضاف دلوقتي 🛠\n"
+                         "لسه مش جاهز، ومش هعرضلك مكتبة فاضية. اختار Java دلوقتي، وأول ما Bedrock يخلص "
+                         "هتلاقيه في نفس المكان."),
+        "my_choice": "⚙️ نسختي",
+        "no_version_results": "مفيش حاجة للنسخة {v} هنا، دي نتائج كل النسخ.",
         "sec_mods": "🧩 مودات",
         "sec_maps": "🗺️ خرائط",
         "sec_resourcepacks": "🎨 حزم خامات",
@@ -16,8 +28,8 @@ T = {
         "sec_datapacks": "🔧 داتاباكس",
         "empty_maps": "🗺️ قسم الخرائط لسه فاضي.\nمفيش مصدر مجاني موثوق للخرائط، فمش هحط حاجة مزيّفة. هيتضاف من لوحة الإدارة.",
         "empty_skins": "🧍 قسم السكنات لسه فاضي.\nهيتضاف من لوحة الإدارة.",
-        "addons": ("🐉 إضافات البيدروك مش متاحة لسه.\n"
-                   "محتاجة مفتاح CurseForge ولسه في الطلب."),
+        "addons": ("🐉 إضافات البيدروك بتتضاف دلوقتي 🛠\n"
+                   "أول ما تخلص هتلاقيها هنا، ومش هعرضلك قسم فاضي."),
         "building": "⏳ بجيب الصفحة...",
         "no_results": "مفيش نتائج هنا.",
         "maybe_you_mean": "مفيش نتيجة بالظبط، يمكن تقصد:",
@@ -45,8 +57,6 @@ T = {
         "ask_platform": "نسخة اللعبة إيه؟",
         "java": "☕ Java Edition",
         "bedrock": "📱 Bedrock",
-        "bedrock_soon": ("البيدروك مش متاح في البوت لسه 🙏\n"
-                         "دلوقتي بجهز مودات نسخة Java بس (ملفات .jar)."),
         "ask_version": "اختار نسخة ماينكرافت:",
         "ask_loader": "تمام، ماينكرافت {v}.\nاختار اللودر:",
         "ask_style": "آخر خطوة: نوع الباك؟",
@@ -59,6 +69,18 @@ T = {
                     "A Minecraft content library: mods, texture packs, shaders, datapacks, modpacks.\n"
                     "Everything here is real and comes from Modrinth."),
         "menu": "Pick a section:",
+        "choose_edition": "Welcome 👋\nWhich edition are you playing?",
+        "current_choice": "Your current choice: {ed} {v}\n",
+        "ed_java": "☕ Java (PC)",
+        "ed_bedrock": "📱 Bedrock (phone / Windows)",
+        "choose_version": "Pick your Minecraft version:",
+        "version_set": "Set to {v}",
+        "bedrock_soon": ("📱 Bedrock\n\n"
+                         "Bedrock content (addons, maps, skins, texture packs) is being added right now 🛠\n"
+                         "It is not ready yet, and I will not show you an empty library. Pick Java for now; "
+                         "Bedrock will appear in the same place when it is done."),
+        "my_choice": "⚙️ My edition",
+        "no_version_results": "Nothing for {v} here; showing every version.",
         "sec_mods": "🧩 Mods",
         "sec_maps": "🗺️ Maps",
         "sec_resourcepacks": "🎨 Texture Packs",
@@ -98,8 +120,6 @@ T = {
         "ask_platform": "Which edition?",
         "java": "☕ Java Edition",
         "bedrock": "📱 Bedrock",
-        "bedrock_soon": ("Bedrock is not available in this bot yet 🙏\n"
-                         "Right now it builds Java mods only (.jar files)."),
         "ask_version": "Pick a Minecraft version:",
         "ask_loader": "Minecraft {v}.\nPick the loader:",
         "ask_style": "Last step: what kind of pack?",
