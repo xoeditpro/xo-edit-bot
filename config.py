@@ -18,7 +18,7 @@ DATABASE_URL = os.environ.get("DATABASE_URL", "").strip() or (
     f"postgresql://{PGUSER}:{PGPASSWORD}@{PGHOST}/{PGDATABASE}?sslmode=require"
     if PGHOST and PGUSER and PGPASSWORD else "")
 
-PAGE = 6          # items per page
+PAGE = 10         # items per page (10 keeps the keyboard readable and cuts paging 40%)
 
 # --- سيرفر جاهز (Telegram Stars) ---
 # Price in Stars, read from the environment so it changes without a deploy.
