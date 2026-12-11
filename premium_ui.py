@@ -45,6 +45,25 @@ async def _ack(cq, *a, **kw):
         return None
 
 
+async def _edit_or_send(cq, text, kb, tag):
+    """عدّل الرسالة، ولو التعديل فشل ابعت شاشة جديدة عشان المستخدم يشوفها."""
+    try:
+        await cq.message.edit_text(text, reply_markup=kb, disable_web_page_preview=True)
+        return True
+    except Exception as e:
+        msg = str(e)
+        if "message is not modified" in msg:
+            return True
+        log.info("[pm] %s edit failed: %s", tag, msg[:160])
+        try:
+            await cq.bot.send_message(cq.message.chat.id, text, reply_markup=kb,
+                                      disable_web_page_preview=True)
+            return True
+        except Exception as e2:
+            log.info("[pm] %s send failed %s", tag, type(e2).__name__)
+            return False
+
+
 def _manual_open():
     """التحويل اليدوي بيتفتح بس لو المفتاح مفتوح والتعليمات موجودة."""
     return bool(config.PREMIUM_MANUAL_ENABLED and config.PREMIUM_MANUAL_NOTE.strip())
@@ -94,14 +113,7 @@ async def home(cq: CallbackQuery, is_premium: bool = False, member=None):
     m = member if member is not None else await premium.member(cq.from_user.id)
     text = home_text(cq.message.chat.id, m)
     kb = home_kb(cq.message.chat.id, m)
-    try:
-        await cq.message.edit_text(text, reply_markup=kb, disable_web_page_preview=True)
-    except Exception:
-        try:
-            await cq.bot.send_message(cq.message.chat.id, text, reply_markup=kb,
-                                      disable_web_page_preview=True)
-        except Exception as e:
-            log.info("[pm] home send failed %s", type(e).__name__)
+    await _edit_or_send(cq, text, kb, "home")
 
 
 def _buy_open(chat_id):
@@ -186,10 +198,7 @@ async def profile(cq: CallbackQuery):
     rows = [[_b(pt.t(chat_id, "pm_fav"), "pm:fav")],
             [_b(pt.t(chat_id, "pm_menu"), "pm:home")],
             [_b(pt.t(chat_id, "pm_back"), "menu")]]
-    try:
-        await cq.message.edit_text(text, reply_markup=_kb(rows), disable_web_page_preview=True)
-    except Exception as e:
-        log.info("[pm] profile edit failed %s", type(e).__name__)
+    await _edit_or_send(cq, text, _kb(rows), "profile")
 
 
 @router.callback_query(F.data.startswith("pm:gate"))
@@ -203,10 +212,7 @@ async def gate(cq: CallbackQuery):
     rows = [[_b(pt.t(chat_id, "pm_gate_see"), "pm:home", style="primary")],
             [_b(pt.t(chat_id, "pm_gate_buy"), "pm:buy", style="success")],
             [_b(pt.t(chat_id, "pm_back"), "menu")]]
-    try:
-        await cq.message.edit_text(text, reply_markup=_kb(rows), disable_web_page_preview=True)
-    except Exception as e:
-        log.info("[pm] gate edit failed %s", type(e).__name__)
+    await _edit_or_send(cq, text, _kb(rows), "gate")
 
 
 # --------------------------------------------------------------- تحويل يدوي
@@ -386,7 +392,4 @@ async def fav_list(cq: CallbackQuery):
     if not prem:
         kb_rows.append([_b(pt.t(chat_id, "pm_gate_see"), "pm:gate", style="primary")])
     kb_rows.append([_b(pt.t(chat_id, "pm_back"), "pm:home")])
-    try:
-        await cq.message.edit_text(text, reply_markup=_kb(kb_rows), disable_web_page_preview=True)
-    except Exception as e:
-        log.info("[pm] fav list failed %s", type(e).__name__)
+    await _edit_or_send(cq, text, _kb(kb_rows), "fav")
