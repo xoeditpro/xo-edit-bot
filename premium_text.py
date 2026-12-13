@@ -50,6 +50,9 @@ T = {
                        "رقم العضوية: <code>{mid}</code>\n"
                        "تقدر تلاقي كل حاجة من 👑 عضوية Premium."),
         "pm_paid_dup": "الدفعة دي اتفعلت قبل كده، ومفيش خصم تاني.",
+        "pm_paid_problem": ("وصلت الدفعة ✅ بس حصلت مشكلة في التفعيل التلقائي.\n"
+                            "الدفعة متسجلة على حسابك، والعضوية هتتفعل يدوي في أقرب وقت.\n"
+                            "لو التأخير طال، كلّم الدعم من /paysupport."),
         "pm_restore_ok": "✅ لقيت عضويتك: Premium مدى الحياة، رقم <code>{mid}</code>.",
         "pm_restore_none": "مفيش عضوية Premium على الحساب ده.",
         "pm_gate": ("🔒 <b>هذه الميزة متاحة لأعضاء Premium فقط</b>\n\n"
@@ -119,6 +122,10 @@ T = {
         "pm_already": "You are already a Premium member 👑",
         "pm_paid_ok": "🎉 Premium is active, lifetime. Membership <code>{mid}</code>.",
         "pm_paid_dup": "That payment was already activated.",
+        "pm_paid_problem": ("Payment received, but automatic activation hit a problem.\n"
+                            "The charge is recorded on your account and Premium will be "
+                            "activated manually shortly.\n"
+                            "If it takes long, contact support with /paysupport."),
         "pm_restore_ok": "✅ Found it: Premium lifetime, <code>{mid}</code>.",
         "pm_restore_none": "No Premium membership on this account.",
         "pm_gate": ("🔒 <b>This feature is for Premium members only</b>\n\n{why}\n\n"

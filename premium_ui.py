@@ -278,29 +278,73 @@ async def pre_checkout(pq):
     await pq.answer(ok=True)
 
 
+async def _paid_failed(message, sp, why=""):
+    """الفلوس وصلت والتفعيل فشل: تنبيه منفصل للأدمن برقم العملية، ورسالة للمستخدم.
+
+    من غير البتاع ده، الدفعة بتتسجل والعميل بيفضل مجاني والأدمن ما يعرفش.
+    """
+    chat_id = message.chat.id
+    charge = sp.telegram_payment_charge_id
+    amount = sp.total_amount
+    log.info("[pm] stars paid ACTIVATION FAILED user=%s stars=%s charge=%s why=%s",
+             chat_id, amount, charge, why or "activate_returned_none")
+    try:
+        recorded = await premium.record_charge(chat_id, charge, amount, sp.currency)
+        log.info("[pm] failed charge recorded=%s charge=%s", recorded, charge)
+    except Exception as e:
+        log.info("[pm] failed charge record error %s charge=%s", type(e).__name__, charge)
+    try:
+        await message.bot.send_message(
+            config.ADMIN_ID,
+            "⚠️ <b>دفعة Stars وصلت والتفعيل فشل</b>\n"
+            f"المستخدم: <code>{chat_id}</code>\n"
+            f"النجوم: {amount}\n"
+            f"رقم العملية: <code>{html.escape(str(charge))}</code>\n"
+            "افتح 👑 إدارة الاشتراكات وفعّل العضوية يدوي.",
+            reply_markup=_kb([[_b("👑 إدارة الاشتراكات", "pma:panel")]]))
+    except Exception as e:
+        log.info("[pm] admin notify failed %s", type(e).__name__)
+    try:
+        await message.answer(pt.t(chat_id, "pm_paid_problem"))
+    except Exception as e:
+        log.info("[pm] user notice failed %s", type(e).__name__)
+
+
 async def on_paid(message):
     """بيتنادى بعد نجاح الدفع فقط، ومش بيتفعل مرتين لنفس الدفعة."""
     sp = message.successful_payment
+    try:
+        await _on_paid(message, sp)
+    except Exception as e:
+        # أي عطل مش متوقع بعد ما الفلوس اتحصّلت لازم يوصل للأدمن مش يتوه في اللوج بس
+        await _paid_failed(message, sp, why=type(e).__name__)
+
+
+async def _on_paid(message, sp):
     chat_id = message.chat.id
     charge = sp.telegram_payment_charge_id
     if await premium.charge_seen(charge):
         await message.answer(pt.t(chat_id, "pm_paid_dup"))
         return
-    row = await premium.activate(chat_id, method="stars", amount=sp.total_amount,
+    amount = sp.total_amount
+    row = await premium.activate(chat_id, method="stars", amount=amount,
                                 currency=sp.currency)
-    await premium.record_charge(chat_id, charge, sp.total_amount, sp.currency)
-    mid = (row or {}).get("membership_id") or "-"
+    if not row:
+        await _paid_failed(message, sp)
+        return
+    await premium.record_charge(chat_id, charge, amount, sp.currency)
+    mid = row.get("membership_id") or "-"
     log.info("[pm] stars paid user=%s stars=%s charge=%s mid=%s",
-             chat_id, sp.total_amount, charge, mid)
-    await message.answer(pt.t(chat_id, "pm_paid_ok", mid=html.escape(mid)),
-                         reply_markup=_kb([[_b(pt.t(chat_id, "pm_menu"), "pm:home")]]))
+             chat_id, amount, charge, mid)
     try:
         await message.bot.send_message(
             config.ADMIN_ID,
-            f"💳 عضوية Premium جديدة\nالمستخدم: {chat_id}\nالنجوم: {sp.total_amount}\n"
+            f"💳 عضوية Premium جديدة\nالمستخدم: {chat_id}\nالنجوم: {amount}\n"
             f"رقم العملية: {charge}\nرقم العضوية: {mid}")
     except Exception as e:
         log.info("[pm] admin notify failed %s", type(e).__name__)
+    await message.answer(pt.t(chat_id, "pm_paid_ok", mid=html.escape(mid)),
+                         reply_markup=_kb([[_b(pt.t(chat_id, "pm_menu"), "pm:home")]]))
 
 
 # ------------------------------------------------------------------ المفضلة
