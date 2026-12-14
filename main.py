@@ -9,6 +9,7 @@ from aiogram.client.session.aiohttp import AiohttpSession
 from aiogram.enums import ParseMode
 from aiogram.client.telegram import TelegramAPIServer
 from aiogram.types import Update
+import aiohttp
 from aiohttp import web
 
 import config
@@ -36,6 +37,33 @@ def make_bot():
         session = AiohttpSession(api=TelegramAPIServer.from_base(config.API_BASE))
     return Bot(token=config.BOT_TOKEN, session=session,
                default=DefaultBotProperties(parse_mode=ParseMode.HTML))
+
+
+async def keepalive_loop():
+    """Ask our own public URL so the free instance does not spin down.
+
+    Render counts only requests that arrive through its proxy, so this goes to
+    the public hostname and not to 127.0.0.1. A failed tick is logged and the
+    next one retries; nothing here is allowed to raise into the app.
+    """
+    if not config.KEEPALIVE_ENABLED or not config.KEEPALIVE_URL:
+        return
+    tick = 0
+    while True:
+        await asyncio.sleep(max(60, config.KEEPALIVE_SEC))
+        tick += 1
+        try:
+            timeout = aiohttp.ClientTimeout(total=90)
+            async with aiohttp.ClientSession(timeout=timeout) as session:
+                async with session.get(config.KEEPALIVE_URL) as resp:
+                    code = resp.status
+            if code != 200:
+                log.info("[ka] tick=%s status=%s", tick, code)
+            elif tick % 6 == 0:
+                log.info("[ka] warm tick=%s status=%s every=%ss",
+                         tick, code, config.KEEPALIVE_SEC)
+        except Exception as e:
+            log.info("[ka] tick=%s failed %s", tick, type(e).__name__)
 
 
 async def main():
@@ -95,6 +123,9 @@ async def main():
     # The Bedrock pages people land on should already be Arabic, and the work is
     # only needed until the database has it, so it never holds up startup.
     asyncio.create_task(bedrock.warm())
+    asyncio.create_task(keepalive_loop())
+    log.info("keepalive: url=%s every=%ss on=%s", config.KEEPALIVE_URL,
+             config.KEEPALIVE_SEC, config.KEEPALIVE_ENABLED)
 
     async def health(request):
         return web.Response(text="CraftMods alive")

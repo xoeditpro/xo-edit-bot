@@ -56,3 +56,12 @@ TICKET_PER_DAY = int(os.environ.get("TICKET_PER_DAY", "15"))
 TICKET_VIDEO_MAX_SEC = int(os.environ.get("TICKET_VIDEO_MAX_SEC", "60"))
 TICKET_FILE_MAX_MB = int(os.environ.get("TICKET_FILE_MAX_MB", "50"))
 TICKET_PAGE = int(os.environ.get("TICKET_PAGE", "6"))
+
+# --- keep-alive ---
+# Render's free instance stops after 15 minutes without an incoming request. The
+# bot asks its own public URL every few minutes so the next person who opens it
+# does not sit through a cold start. Off only if KEEPALIVE_ENABLED is cleared.
+KEEPALIVE_URL = os.environ.get("KEEPALIVE_URL", "https://xo-edit-bot.onrender.com/").strip()
+KEEPALIVE_SEC = int(os.environ.get("KEEPALIVE_SEC", "600"))
+KEEPALIVE_ENABLED = (os.environ.get("KEEPALIVE_ENABLED", "1").strip().lower()
+                     in ("1", "true", "yes", "on"))
