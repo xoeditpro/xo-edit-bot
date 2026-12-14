@@ -1,0 +1,42 @@
+name: keepalive
+
+# Keeps the free Render instance warm.
+#
+# Why this exists: the free instance spins down after 15 minutes without an
+# incoming request, and a request that arrives at a stopped instance gets a 502
+# until the instance is up. On 2026-12-14 the old keep-alive stopped waking it
+# and the bot was unreachable for about four hours.
+#
+# Rules this workflow follows:
+# - GET, not HEAD: HEAD does not start a stopped instance.
+# - It waits: a cold start can take ~50s, so each attempt allows 90s.
+# - It retries: a 502 or a timeout is "not up yet", not "failed".
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Wake the bot and wait for it
+        run: |
+          url="https://xo-edit-bot.onrender.com/"
+          for i in $(seq 1 8); do
+            code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 90 "$url" || echo "000")
+            echo "attempt $i: $code"
+            if [ "$code" = "200" ]; then
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "no 200 after 8 attempts" >&2
+          exit 1
